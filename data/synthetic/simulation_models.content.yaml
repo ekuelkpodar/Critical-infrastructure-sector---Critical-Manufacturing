@@ -1,0 +1,75 @@
+table: simulation_models
+# Every model below runs on FICTIONAL, abstract systems. No real facility, company, supplier, network or location is
+# represented, and all quantities are abstract units. Parameter names and ranges are defined in
+# services/simulation/atlas_simulation/models.py.
+items:
+  - slug: supply-disruption
+    name: Component supply interruption and recovery (Monte Carlo)
+    category: Monte Carlo simulation
+    summary: A fictional tier-1 component supplier that feeds a fictional assembly plant loses part of its output for an uncertain time. Compare how buffer stock, a qualified second source, surge capacity and recovery planning change how much of the plant's demand is met.
+    details:
+      method: "Fictional Supplier A (a tier-1 component maker) ships one abstract component to Fictional Assembly Plant 1. An optional second source stands for a qualified alternate supplier that is unaffected by the disruption. None of these represent real companies or sites. Monte Carlo simulation over a daily inventory balance of components at the fictional assembly plant. Each run draws the disruption start, depth and duration and daily component demand from probability distributions, then tracks component inventory and unmet demand."
+      assumptions:
+        - One fictional component and one aggregate assembly demand; demand is normally distributed around a constant mean.
+        - A disruption (for example an equipment failure, fire or cyber incident at the supplier, described only abstractly) removes a share of the primary supplier's output; the second source is unaffected.
+        - Reserve inventory represents buffer stock held at the plant, in days of demand.
+        - Recovery is linear over the recovery period; recovery planning maturity shortens the drawn duration.
+        - No prices, no logistics detail, no real facilities - quantities are abstract units.
+        - "Reserve inventory: days of component demand held as buffer stock (just-in-time plants hold little)."
+        - "Share of primary production lost: how deep the supplier's output drop is."
+        - "Share of supply from an unaffected second source: dual sourcing."
+        - "Surge capacity at the second source: how much extra the alternate can ship during the disruption."
+        - "Recovery planning maturity: 0 means no plan, 1 means a rehearsed plan."
+      outputs: [Service level (share of assembly demand met), "Component inventory trajectory with 5th-95th percentile band", Days with unmet demand (line stoppage risk), Time to rebuild inventory]
+      limitations: "Illustrative only. Real supply chains involve contracts, transport, part substitution, allocation between customers and market responses that are not modelled. Results describe the fictional model, not any real supplier or plant."
+    sources: [applied-insight-synthetic]
+    related: ["guidance:multi-sourcing-and-dual-sourcing", "guidance:inventory-and-buffer-strategy", "guidance:supplier-risk-management", "course:manufacturing-supply-chains-and-tiering"]
+    last_verified: 2026-12-19
+  - slug: inventory-dynamics
+    name: Parts distributor bullwhip dynamics (system dynamics)
+    category: System dynamics
+    summary: A stock-and-flow model of a fictional replacement-parts distributor shows how delivery delays and a sudden change in demand create swings in inventory and orders - the bullwhip effect - and how ordering policy damps them.
+    details:
+      method: "Fictional Parts Distributor B stocks one abstract part for fictional repair shops and orders from a fictional manufacturer that delivers after a fixed delay. It represents no real company. System dynamics: two stocks (parts inventory and the supply line of parts on order) integrated with a fixed time step; orders follow an anchor-and-adjust rule."
+      assumptions:
+        - Deterministic; a single step change in demand from repair shops.
+        - Orders arrive after a fixed delivery delay.
+        - The distributor corrects a fraction of the inventory gap each day and may or may not account for parts already on order (the supply line).
+        - Demand is forecast by exponential smoothing.
+        - "Attention paid to orders already placed: low values reproduce the classic bullwhip, where parts are reordered because earlier orders have not yet arrived."
+        - "Time to correct an inventory gap: shorter times mean more aggressive reordering."
+      outputs: [Parts inventory over time, Orders placed versus demand, Peak-to-trough inventory swing, Order amplification, Unmet demand]
+      limitations: "A teaching model of the bullwhip effect, not a forecast of any real parts market."
+    sources: [applied-insight-synthetic]
+    related: ["course:manufacturing-supply-chains-and-tiering", "guidance:inventory-and-buffer-strategy"]
+    last_verified: 2026-12-19
+  - slug: network-redundancy
+    name: Multi-tier supply network redundancy (network science)
+    category: Network science
+    summary: A randomly generated fictional multi-tier supply network - suppliers, component plants, assembly plants and dealers - shows how added redundant links change the share of dealers that can still be supplied when random links are interrupted.
+    details:
+      method: "Four layers generated from the random seed. In the model's controls and diagram the layers are labelled Supplier, Plant, Hub and Customer; in this manufacturing scenario they stand for fictional raw material and component suppliers, fictional component plants, fictional assembly plants and fictional dealers. The network resembles no real network. Graph analysis with random link failures (percolation). Reachability from any supplier to each dealer is evaluated across many random trials, for a baseline network and for the same network with added redundant links."
+      assumptions:
+        - Failures are random and independent. The model does not rank, search for or optimise which links to remove, and it identifies no critical node in any real system.
+        - A dealer is served if any path from any supplier remains.
+        - Redundancy adds extra links (for example second-source agreements or alternate routings) with a set probability per node.
+      outputs: [Share of dealers served versus share of links interrupted, Comparison of baseline and added-redundancy networks, Network diagram]
+      limitations: "Connectivity only; capacities, flows, lead times and qualification of alternate suppliers are not modelled."
+    sources: [applied-insight-synthetic]
+    related: ["guidance:multi-sourcing-and-dual-sourcing", "course:cross-sector-dependencies-for-manufacturing"]
+    last_verified: 2026-12-19
+  - slug: recovery-queue
+    name: Machining and assembly backlog recovery (discrete-event simulation)
+    category: Discrete-event simulation
+    summary: After an outage, a fictional machining and assembly line works through a backlog of customer orders. Explore how crews, workforce availability, outage length and surge crews affect how quickly the backlog clears.
+    details:
+      method: "Fictional Line C at a fictional plant machines and assembles one abstract product to order. The outage is abstract - it could stand for a power loss, an equipment failure or a cyber incident requiring systems to be restored. No real plant schedule is represented. Discrete-event simulation (SimPy): orders arrive at random, wait for a limited number of crews (machining and assembly cells working in parallel), and are processed; an outage halts processing for a period."
+      assumptions:
+        - Exponential inter-arrival and processing times.
+        - Workforce availability after the outage scales the number of crews; surge crews (for example overtime or borrowed staff) can be added during recovery.
+        - First-in, first-out processing.
+      outputs: [Order backlog over time, Average and 95th percentile waiting time, Time until the backlog returns to normal]
+      limitations: "A queueing illustration; it does not represent any real plant, product mix or schedule, and ignores changeovers, scrap and material shortages."
+    sources: [applied-insight-synthetic]
+    related: ["guidance:cyber-recovery-and-restoration", "guidance:workforce-resilience", "course:business-continuity-for-manufacturers", "course:ransomware-resilience-for-factories"]
+    last_verified: 2026-12-19

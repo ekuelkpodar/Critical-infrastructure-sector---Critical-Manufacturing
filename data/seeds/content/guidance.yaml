@@ -1,0 +1,740 @@
+table: guidance_topics
+# Protective principles and organizational checklists for physical security, emergency preparedness
+# and resilience in the Critical Manufacturing sector (CISA Sector 04). Educational only. Checklists
+# support discussion and planning; completing one does not demonstrate legal or contractual
+# compliance. Nothing here describes how to defeat security measures or the security posture of any
+# real organisation or site.
+sources:
+  - {slug: fema-nims, name: National Incident Management System, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/nims", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ready-business, name: Ready Business, publisher: U.S. Department of Homeland Security / FEMA, url: "https://www.ready.gov/business", license: U.S. Government work (public domain), access_method: manual}
+items:
+  # ================================================================ physical security
+  - slug: perimeter-and-access-control
+    name: Perimeter and access control
+    module: physical-security
+    category: Access
+    summary: Making sure only authorized people and vehicles enter the plant and its sensitive areas, with access matched to each person's role.
+    details:
+      principles:
+        - Define a clear perimeter and layered zones of increasing protection, such as control rooms, server rooms, tool cribs and engineering areas
+        - Grant access by role and need, and remove it promptly when no longer needed
+        - Verify identity before granting entry
+        - Coordinate physical access with cyber access for the same people and systems
+      checklist:
+        - Are entry points limited, identified and managed during every shift?
+        - Are sensitive areas such as control rooms, network closets and prototype areas restricted?
+        - Are credentials issued, reviewed and revoked through a defined process tied to HR changes?
+        - Are vehicle entries verified against expected deliveries and visitors?
+        - Are access records retained and reviewed periodically?
+      training_points:
+        - Wearing and protecting identification credentials
+        - Not allowing others to follow through controlled doors
+        - Reporting lost credentials and propped-open doors immediately
+    sources: [cisa-critical-manufacturing, cisa-cpg]
+    related: ["guidance:visitor-and-contractor-management", "guidance:protecting-high-value-equipment", "guidance:export-controlled-areas", "control:least-privilege", "control:account-lifecycle-management", "control:periodic-access-reviews"]
+    last_verified: 2026-12-19
+
+  - slug: visitor-and-contractor-management
+    name: Visitor and contractor management
+    module: physical-security
+    category: Access
+    summary: Controlling and supporting the many outside people who come on site — suppliers, service technicians, integrators, auditors and customers — so they can do their work safely without uncontrolled access.
+    details:
+      principles:
+        - Know who is on site, why and for how long
+        - Escort or supervise visitors in areas matched to their purpose
+        - Treat contractor and vendor access to machines and control systems as both a safety and a security matter
+        - Include safety orientation in every visit
+      checklist:
+        - Are visitors pre-registered, identified and signed in and out?
+        - Are visitor badges visually distinct and collected on departure?
+        - Do contractors receive site safety, lockout/tagout and security briefings?
+        - Is vendor laptop, USB and remote-support use governed by a policy?
+        - Are photography and recording rules communicated, especially near proprietary processes?
+      training_points:
+        - Politely challenging unescorted or unbadged people
+        - Who to call when a visitor needs help or behaves unusually
+        - Protecting drawings and process information when hosting tours
+    sources: [cisa-critical-manufacturing, osha-loto]
+    related: ["guidance:perimeter-and-access-control", "guidance:intellectual-property-protection", "threat:third-party-remote-access", "control:remote-access-governance", "control:supplier-governance", "safety:lockout-tagout"]
+    last_verified: 2026-12-19
+
+  - slug: protecting-high-value-equipment
+    name: Protecting critical and high-value equipment
+    module: physical-security
+    category: Assets
+    summary: Identifying the machines, tooling, control systems and utilities whose loss would stop production for a long time, and protecting them proportionately.
+    details:
+      principles:
+        - Know which assets are critical, including those with long replacement lead times
+        - Combine physical protection, monitoring and spares planning
+        - Protect control cabinets, engineering workstations and network equipment as well as large machinery
+        - Plan protection with operations and maintenance so it does not hinder safe work
+      checklist:
+        - Is there a list of critical equipment and its replacement lead time?
+        - Are control cabinets, network closets and engineering workstations secured?
+        - Are custom tooling, dies, moulds and fixtures tracked and stored securely?
+        - Are utilities such as substations, compressors and cooling systems included?
+        - Is critical equipment considered in business continuity plans?
+      training_points:
+        - Why some machines and tools cannot be quickly replaced
+        - Reporting damage, tampering or unexplained changes
+        - Locking cabinets and enclosures after work
+    sources: [cisa-critical-manufacturing, nist-sp-800-82r3]
+    related: ["guidance:long-lead-time-equipment-spares", "guidance:business-continuity-planning", "threat:physical-and-cyber-physical-sabotage", "control:asset-inventory", "facility:transformer-and-switchgear-plant", "technology:cnc-controllers"]
+    last_verified: 2026-12-19
+
+  - slug: shipping-and-receiving-security
+    name: Shipping and receiving security
+    module: physical-security
+    category: Logistics
+    summary: Making sure incoming materials and parts are what was ordered, and outgoing products leave only with authorized carriers and correct paperwork.
+    details:
+      principles:
+        - Verify every delivery and pick-up against expected orders
+        - Separate receiving areas from production and sensitive areas
+        - Inspect incoming parts for damage, tampering and signs of counterfeit or nonconforming material
+        - Keep records that support traceability
+      checklist:
+        - Are carriers and drivers verified before loading or unloading?
+        - Are seals checked and recorded on inbound and outbound shipments?
+        - Are incoming inspection and quarantine processes defined for suspect parts?
+        - Are export-controlled items flagged before shipment?
+        - Are dock areas monitored and secured outside operating hours?
+      training_points:
+        - Recognizing unexpected or suspicious deliveries
+        - Escalating seal or paperwork discrepancies
+        - Why traceability records matter for quality and security
+    sources: [cisa-critical-manufacturing, bis-ear]
+    related: ["guidance:cargo-and-in-transit-security", "threat:counterfeit-and-nonconforming-parts", "technology:quality-management-systems", "regulation:ear-export-administration-regulations", "category:logistics-and-distribution"]
+    last_verified: 2026-12-19
+
+  - slug: insider-risk-programs
+    name: Insider risk programs
+    module: physical-security
+    category: People
+    summary: A fair, coordinated approach to preventing, detecting and responding to harm caused — intentionally or accidentally — by people with authorized access.
+    details:
+      principles:
+        - Focus on behaviours and access, not on profiling people
+        - Coordinate HR, security, IT, OT, legal and management
+        - Respect privacy and follow applicable law and policy
+        - Build a supportive culture where concerns can be raised early
+      checklist:
+        - Is there a documented insider risk policy with defined roles?
+        - Is access reviewed when people change roles or leave?
+        - Are there confidential channels for reporting concerns?
+        - Are departing employees' access and company property recovered promptly?
+        - Is data movement from engineering and design systems monitored proportionately?
+      training_points:
+        - What concerning behaviours look like and how to report them
+        - How the organization protects those who report in good faith
+        - Handling proprietary designs and export-controlled data
+    sources: [cisa-critical-manufacturing, nist-sp-800-171]
+    related: ["threat:insider-threat", "threat:intellectual-property-theft", "guidance:intellectual-property-protection", "control:behavioral-analytics", "control:account-lifecycle-management", "control:least-privilege"]
+    last_verified: 2026-12-19
+
+  - slug: intellectual-property-protection
+    name: Intellectual property protection
+    module: physical-security
+    category: Information
+    summary: Protecting designs, process recipes, machine programs, tooling and other trade secrets that give manufacturers their competitive edge.
+    details:
+      principles:
+        - Identify and label sensitive technical information
+        - Limit access to those who need it, in both physical and digital form
+        - Protect information shared with suppliers through contracts and controlled exchange
+        - Treat controlled unclassified information and export-controlled data according to applicable requirements
+      checklist:
+        - Are crown-jewel designs, CNC programs, recipes and specifications identified?
+        - Are engineering, PLM and CAD systems access-controlled and logged?
+        - Are supplier data exchanges governed by agreements and secure methods?
+        - Are prototypes and proprietary tooling physically protected?
+        - Is there a process for responding to suspected theft or leakage?
+      training_points:
+        - Recognizing requests for technical information that seem unusual
+        - Safe handling of drawings, removable media and cloud sharing
+        - Obligations when handling controlled unclassified or export-controlled data
+    sources: [nist-sp-800-171, dod-cmmc, bis-ear]
+    related: ["threat:intellectual-property-theft", "technology:plm", "technology:cad-cam-cae", "regulation:nist-sp-800-171", "regulation:cmmc", "guidance:export-controlled-areas", "guidance:insider-risk-programs"]
+    last_verified: 2026-12-19
+
+  - slug: workplace-violence-prevention
+    name: Workplace violence prevention
+    module: physical-security
+    category: People
+    summary: Preventing, recognizing and responding to threats and violence in the workplace across all shifts.
+    details:
+      principles:
+        - Zero tolerance for threats, harassment and violence, applied consistently
+        - Multidisciplinary threat assessment involving HR, security and management
+        - Clear reporting routes on every shift
+        - Coordination with local law enforcement for emergency response
+      checklist:
+        - Is there a written workplace violence prevention policy?
+        - Are employees and supervisors trained to recognize warning signs?
+        - Is there a process to assess and manage reported threats?
+        - Are emergency notification and lockdown or shelter procedures practised?
+        - Is support available to employees after an incident?
+      training_points:
+        - Recognizing and reporting warning behaviours
+        - How to respond in an emergency on any shift
+        - Supporting colleagues after a traumatic event
+    sources: [fema-preparedness, cisa-critical-manufacturing]
+    related: ["guidance:emergency-action-plans", "guidance:insider-risk-programs", "guidance:crisis-communications"]
+    last_verified: 2026-12-19
+
+  - slug: security-awareness-physical
+    name: Physical security awareness
+    module: physical-security
+    category: Culture
+    summary: Helping everyone on site — including temporary workers and contractors — recognize and report security concerns as part of everyday work.
+    details:
+      principles:
+        - Security is everyone's job, not only the security team's
+        - Make reporting simple and free of blame
+        - Connect physical and cyber awareness, since many incidents combine both
+        - Refresh awareness regularly and after incidents
+      checklist:
+        - Is security awareness part of onboarding for all workers, including temporary staff?
+        - Are there easy reporting channels on every shift?
+        - Are lessons from reported concerns shared back with the workforce?
+        - Are suspicious USB devices, cables or equipment covered in awareness material?
+      training_points:
+        - Spotting tailgating, unattended items and unfamiliar devices on machines
+        - Reporting unusual questions about plant operations
+        - Recognizing phishing and pretext phone calls that target plant staff
+    sources: [cisa-critical-manufacturing, cisa-cpg]
+    related: ["threat:phishing-and-social-engineering", "control:security-training", "guidance:perimeter-and-access-control", "guidance:insider-risk-programs"]
+    last_verified: 2026-12-19
+
+  - slug: cargo-and-in-transit-security
+    name: Cargo and in-transit security
+    module: physical-security
+    category: Logistics
+    summary: Protecting high-value parts, materials and finished goods while they move between suppliers, plants, warehouses and customers.
+    details:
+      principles:
+        - Choose vetted carriers and logistics partners
+        - Use tamper-evident seals and chain-of-custody records
+        - Share shipment details only with those who need them
+        - Plan for theft, diversion and delay as supply chain risks
+      checklist:
+        - Are carriers vetted and contractually bound to security expectations?
+        - Are high-value or sensitive shipments tracked and monitored?
+        - Are shipment schedules and routes treated as need-to-know?
+        - Are procedures in place for reporting and responding to cargo loss or theft?
+        - Are export documentation and screening complete before departure?
+      training_points:
+        - Protecting shipment information in emails and phone calls
+        - Verifying driver and carrier identity
+        - Reporting seal and delivery discrepancies
+    sources: [cisa-critical-manufacturing, bis-ear]
+    related: ["guidance:shipping-and-receiving-security", "guidance:logistics-resilience", "category:logistics-and-distribution", "threat:counterfeit-and-nonconforming-parts"]
+    last_verified: 2026-12-19
+
+  - slug: export-controlled-areas
+    name: Export-controlled areas and technology
+    module: physical-security
+    category: Information
+    summary: Controlling physical and digital access to technology, items and technical data that are subject to U.S. export control regulations such as the EAR and ITAR.
+    details:
+      principles:
+        - Know which products, technical data and software are export-controlled
+        - Recognize that sharing controlled technical data with a foreign person can be an export even inside the U.S.
+        - Combine physical areas, IT access controls and procedures
+        - Seek qualified export compliance advice for classification and licensing questions
+      checklist:
+        - Are export-controlled items and data identified and labelled?
+        - Are access controls in place for controlled areas and data repositories?
+        - Are visitors and new employees screened according to company export compliance procedures?
+        - Are shipments and data transfers screened before release?
+        - Is there an export compliance program with trained staff?
+      training_points:
+        - What "deemed export" means at a basic level
+        - How to recognize controlled drawings and data
+        - Who to ask before sharing technical information externally
+    sources: [bis-ear, ddtc-itar]
+    related: ["regulation:ear-export-administration-regulations", "regulation:itar", "guidance:intellectual-property-protection", "segment:aerospace", "sector:defense-industrial-base"]
+    last_verified: 2026-12-19
+
+  # ================================================================ emergency preparedness
+  - slug: emergency-action-plans
+    name: Emergency action plans
+    module: emergency-preparedness
+    category: Planning
+    summary: Written plans that tell everyone what to do in an emergency — how to raise the alarm, evacuate or shelter, account for people and safely shut down equipment.
+    details:
+      principles:
+        - Plan for the hazards actually present at the site
+        - Include safe shutdown of machines, furnaces and utilities
+        - Make roles and assembly points clear on every shift
+        - Keep plans current and practised
+      checklist:
+        - Does the plan cover alarm, evacuation, shelter-in-place and accountability?
+        - Are critical shutdown tasks assigned and practised?
+        - Are evacuation routes marked and kept clear?
+        - Are contact lists current, including after-hours?
+        - Is the plan reviewed after drills, incidents and facility changes?
+      training_points:
+        - Recognizing alarm signals
+        - Evacuation routes and assembly points
+        - Who has shutdown duties and when they must leave
+    sources: [fema-preparedness, ready-business]
+    related: ["guidance:exercises-and-drills", "guidance:fire-prevention-and-response", "guidance:medical-emergencies", "guidance:community-and-responder-coordination"]
+    last_verified: 2026-12-19
+
+  - slug: fire-prevention-and-response
+    name: Fire prevention and response
+    module: emergency-preparedness
+    category: Hazards
+    summary: Preventing fires and responding effectively when they start, including the special challenges of metal fires, combustible dust, flammable liquids and lithium-ion batteries.
+    details:
+      principles:
+        - Control ignition sources and fuel loads
+        - Match fire protection and extinguishing agents to the hazards present
+        - Coordinate with local fire services on special hazards
+        - Inspect and maintain fire protection systems
+      checklist:
+        - Is there a written fire prevention plan covering major fire hazards?
+        - Are extinguishing agents suitable for combustible metals and battery fires where present?
+        - Are hot work permits and fire watches enforced?
+        - Are sprinklers, alarms and extinguishers inspected and maintained?
+        - Has the local fire service toured the site and reviewed special hazards?
+      training_points:
+        - Why water can make some metal fires worse
+        - Using extinguishers only when trained and safe to do so
+        - Reporting housekeeping and dust accumulation problems
+    sources: [nfpa, osha-combustible-dust, fema-preparedness]
+    related: ["safety:combustible-metal-dust", "safety:hot-work-and-welding", "facility:battery-cell-plant", "guidance:community-and-responder-coordination", "incident:renesas-naka-fab-fire-2021"]
+    last_verified: 2026-12-19
+
+  - slug: severe-weather-and-natural-hazards
+    name: Severe weather and natural hazards
+    module: emergency-preparedness
+    category: Hazards
+    summary: Preparing plants, people and supply chains for hurricanes, floods, tornadoes, winter storms, extreme heat, wildfires and earthquakes.
+    details:
+      principles:
+        - Understand the natural hazards for each location
+        - Protect people first, then critical equipment and data
+        - Prepare supply chains as well as sites
+        - Use official forecasts and warnings to trigger actions
+      checklist:
+        - Have site-specific natural hazards been assessed?
+        - Are there triggers for preparation, shutdown and shelter?
+        - Are critical equipment and spares protected from flooding?
+        - Are suppliers' exposures to natural hazards understood?
+        - Are recovery priorities agreed before an event?
+      training_points:
+        - Shelter locations and actions for each hazard
+        - How warnings are communicated on site
+        - Roles in pre-event shutdown and post-event restart
+    sources: [fema-preparedness, ready-business]
+    related: ["incident:tohoku-earthquake-supply-chain-2011", "guidance:power-loss-response", "guidance:supplier-risk-management", "guidance:business-continuity-planning", "safety:heat-stress"]
+    last_verified: 2026-12-19
+
+  - slug: power-loss-response
+    name: Power loss response
+    module: emergency-preparedness
+    category: Hazards
+    summary: Responding safely to power outages and restoring operations without damaging equipment or endangering people.
+    details:
+      principles:
+        - Know which processes become hazardous on power loss, such as molten metal, furnaces and cooling systems
+        - Prioritize backup power for life safety and critical safety systems
+        - Restart deliberately, not all at once
+        - Coordinate with the electric utility
+      checklist:
+        - Are hazards on power loss identified for each process?
+        - Are backup generators and UPS systems tested under load?
+        - Are restart procedures documented, including checks of safety systems and control-system state?
+        - Are utility contacts and outage communication paths known?
+      training_points:
+        - Immediate actions on power loss for each area
+        - Why equipment must be checked before restart
+        - Who authorizes restart
+    sources: [fema-preparedness, eia]
+    related: ["guidance:energy-resilience", "sector:energy", "control:safe-operational-recovery", "safety:molten-metal-safety", "safety:lockout-tagout"]
+    last_verified: 2026-12-19
+
+  - slug: hazardous-materials-response
+    name: Hazardous materials response
+    module: emergency-preparedness
+    category: Hazards
+    summary: Preparing for spills and releases of chemicals used in manufacturing, such as acids, solvents, coolants, refrigerants and industrial gases.
+    details:
+      principles:
+        - Know what hazardous materials are on site and where
+        - Match response capability to the hazards — evacuate rather than respond when not trained
+        - Share information with local emergency planning committees and responders
+        - Keep safety data sheets accessible
+      checklist:
+        - Is there an accurate chemical inventory and safety data sheet library?
+        - Are spill kits and containment appropriate for the materials present?
+        - Are employees' response roles defined according to their training level?
+        - Are required community right-to-know reports submitted?
+        - Are responders familiar with the site's hazardous materials?
+      training_points:
+        - Reading labels and safety data sheets
+        - When to evacuate and who to notify
+        - Using spill kits only within training limits
+    sources: [osha-hazcom, epa-epcra, fema-preparedness]
+    related: ["regulation:epa-tri-epcra-313", "safety:process-safety-management", "material:industrial-gases-for-metals", "sector:chemical", "guidance:community-and-responder-coordination"]
+    last_verified: 2026-12-19
+
+  - slug: medical-emergencies
+    name: Medical emergencies
+    module: emergency-preparedness
+    category: People
+    summary: Getting prompt, effective help to injured or ill workers — from amputations and burns to cardiac events and heat illness.
+    details:
+      principles:
+        - Make first aid and emergency response available on every shift
+        - Plan for the serious injuries most likely at the site
+        - Ensure responders can reach every area quickly
+        - Support workers and witnesses after serious incidents
+      checklist:
+        - Are trained first-aid responders available on all shifts?
+        - Are first aid supplies, AEDs and eyewash/shower stations available and inspected?
+        - Are emergency services directions and access points clear?
+        - Are confined space and elevated rescue plans in place where needed?
+      training_points:
+        - How to summon help and give location information
+        - Basic first aid and bleeding control
+        - Recognizing heat illness and chemical exposure symptoms
+    sources: [fema-preparedness, niosh]
+    related: ["safety:heat-stress", "safety:confined-spaces", "guidance:emergency-action-plans"]
+    last_verified: 2026-12-19
+
+  - slug: crisis-communications
+    name: Crisis communications
+    module: emergency-preparedness
+    category: Communication
+    summary: Communicating clearly and accurately with employees, customers, suppliers, regulators, responders and the public during an emergency or cyber incident.
+    details:
+      principles:
+        - Prepare roles, messages and channels in advance
+        - Communicate facts, avoid speculation and correct errors quickly
+        - Plan for loss of normal channels such as email during a cyber incident
+        - Coordinate legal, regulatory and customer notification obligations
+      checklist:
+        - Is there a crisis communication plan with designated spokespeople?
+        - Are out-of-band communication methods available if IT systems are down?
+        - Are customer and supplier contacts maintained for disruption notices?
+        - Are notification requirements to regulators, customers and insurers understood?
+      training_points:
+        - Directing media and external questions to designated spokespeople
+        - Using backup communication methods
+        - Not sharing unverified information on social media
+    sources: [fema-preparedness, cisa-stopransomware]
+    related: ["control:communications-planning", "threat:ransomware", "guidance:cyber-recovery-and-restoration", "incident:norsk-hydro-ransomware-2019"]
+    last_verified: 2026-12-19
+
+  - slug: pandemic-and-workforce-disruption
+    name: Pandemic and workforce disruption
+    module: emergency-preparedness
+    category: People
+    summary: Keeping essential production running safely when illness, travel restrictions or other events reduce the available workforce.
+    details:
+      principles:
+        - Identify essential roles and the skills they need
+        - Cross-train and document critical tasks
+        - Protect worker health with layered measures
+        - Coordinate with public health authorities
+      checklist:
+        - Are essential functions and minimum staffing levels defined?
+        - Are critical skills cross-trained and documented?
+        - Is there a plan to adapt shifts, spacing and hygiene measures?
+        - Are remote-work and remote-access arrangements secure?
+      training_points:
+        - Reporting illness and staying home when sick
+        - Covering for colleagues in essential roles
+        - Securely using remote access when working off site
+    sources: [fema-preparedness, ready-business]
+    related: ["guidance:workforce-resilience", "guidance:business-continuity-planning", "threat:third-party-remote-access", "category:workforce-and-training"]
+    last_verified: 2026-12-19
+
+  - slug: exercises-and-drills
+    name: Exercises and drills
+    module: emergency-preparedness
+    category: Practice
+    summary: Practising emergency, security and cyber incident plans so that people know their roles and gaps are found before a real event.
+    details:
+      principles:
+        - Start with discussion-based tabletop exercises, then progress to drills
+        - Include operations, maintenance, IT, OT, security and leadership
+        - Include scenarios that combine physical and cyber events
+        - Turn lessons learned into tracked improvements
+      checklist:
+        - Is there a schedule of drills and exercises across shifts?
+        - Have cyber incident and ransomware scenarios been exercised with plant staff?
+        - Are local responders and key suppliers invited to participate?
+        - Are after-action findings tracked to completion?
+      training_points:
+        - Taking part in drills seriously
+        - Reporting problems noticed during exercises
+        - Understanding one's role in incident response
+    sources: [fema-preparedness, cisa-critical-manufacturing]
+    related: ["control:recovery-exercises", "control:incident-response-plans", "guidance:emergency-action-plans", "guidance:cyber-recovery-and-restoration"]
+    last_verified: 2026-12-19
+
+  - slug: community-and-responder-coordination
+    name: Community and responder coordination
+    module: emergency-preparedness
+    category: Communication
+    summary: Building working relationships with local fire services, law enforcement, emergency managers, hospitals and neighbours before an emergency happens.
+    details:
+      principles:
+        - Share hazard information responders need, through appropriate channels
+        - Use common incident management structures
+        - Plan mutual aid with neighbouring facilities where useful
+        - Be a good neighbour by communicating openly about risks and plans
+      checklist:
+        - Have local responders visited the site and reviewed special hazards?
+        - Is the site's emergency plan coordinated with the local emergency plan?
+        - Does the site understand how incident command will work with responders?
+        - Are contacts for local emergency management current?
+      training_points:
+        - How the site works with responders during an incident
+        - Role of the site liaison to incident command
+    sources: [fema-nims, fema-preparedness, epa-epcra]
+    related: ["guidance:hazardous-materials-response", "guidance:fire-prevention-and-response", "sector:emergency-services", "control:coordination-with-safety-and-authorities"]
+    last_verified: 2026-12-19
+
+  # ================================================================ resilience
+  - slug: business-continuity-planning
+    name: Business continuity planning
+    module: resilience
+    category: Continuity
+    summary: Planning how to keep delivering critical products, or restore them quickly, after a disruption such as a fire, cyberattack, supplier failure or natural disaster.
+    details:
+      principles:
+        - Base plans on a business impact analysis of products, customers and dependencies
+        - Set recovery priorities and objectives before an event
+        - Include suppliers, utilities, IT and OT systems
+        - Test and update plans regularly
+      checklist:
+        - Is there a current business impact analysis?
+        - Are recovery time objectives agreed for critical products and systems?
+        - Are dependencies on suppliers, utilities and software identified?
+        - Are continuity plans tested and updated after changes?
+        - Are customer obligations and communications planned?
+      training_points:
+        - Understanding the plant's critical products and customers
+        - Roles during continuity operations
+        - Where continuity plans and contacts are kept
+    sources: [iso-22301, fema-preparedness, ready-business]
+    related: ["GUIDED_BY regulation:iso-22301", "control:business-continuity", "guidance:supplier-risk-management", "guidance:cyber-recovery-and-restoration", "guidance:long-lead-time-equipment-spares"]
+    last_verified: 2026-12-19
+
+  - slug: supplier-risk-management
+    name: Supplier risk management
+    module: resilience
+    category: Supply chain
+    summary: Understanding and managing risks in a supply base that can span many tiers — from raw materials through castings, forgings and electronics to major systems.
+    details:
+      principles:
+        - Map critical suppliers beyond the first tier where possible
+        - Assess financial, operational, geographic, quality and cyber risks
+        - Build risk expectations into contracts and supplier development
+        - Monitor continuously and plan responses
+      checklist:
+        - Are critical suppliers and single points of failure identified?
+        - Are sub-tier dependencies known for critical parts?
+        - Are supplier cybersecurity and quality expectations defined in contracts?
+        - Is there early warning for supplier distress or disruption?
+        - Are alternative sources or mitigation plans documented?
+      training_points:
+        - Recognizing signs of supplier distress
+        - Escalating quality or delivery anomalies
+        - Sharing sensitive information with suppliers appropriately
+    sources: [nist-sp-800-161, cisa-critical-manufacturing]
+    related: ["control:supplier-governance", "threat:software-supply-chain-compromise", "threat:counterfeit-and-nonconforming-parts", "category:tier-2-3-component-suppliers", "guidance:multi-sourcing-and-dual-sourcing", "incident:toyota-supplier-cyberattack-2022"]
+    last_verified: 2026-12-19
+
+  - slug: multi-sourcing-and-dual-sourcing
+    name: Multi-sourcing and dual-sourcing
+    module: resilience
+    category: Supply chain
+    summary: Qualifying more than one source for critical parts and materials so that one supplier's disruption does not stop production.
+    details:
+      principles:
+        - Prioritize parts with single sources, long lead times or concentrated geography
+        - Balance resilience against cost, quality and qualification effort
+        - Consider geographic diversity, not just different company names
+        - Keep secondary sources active enough to be ready
+      checklist:
+        - Which critical parts have only one qualified source?
+        - Do alternative sources share the same sub-tier suppliers or regions?
+        - What qualification is required to switch sources, for example in aerospace or automotive programs?
+        - Are second sources given enough volume to stay ready?
+      training_points:
+        - Why qualification of alternative sources takes time
+        - How engineering, quality and purchasing work together on sourcing
+    sources: [nist-mep, applied-insight-editorial]
+    related: ["guidance:supplier-risk-management", "guidance:critical-minerals-resilience", "regulation:iatf-16949", "regulation:as9100", "incident:automotive-chip-shortage-2021"]
+    last_verified: 2026-12-19
+
+  - slug: inventory-and-buffer-strategy
+    name: Inventory and buffer strategy
+    module: resilience
+    category: Supply chain
+    summary: Deciding where to hold extra stock of critical parts and materials so that short disruptions do not stop production, while keeping lean principles where they make sense.
+    details:
+      principles:
+        - Hold buffers for parts that are critical, scarce or slow to replace
+        - Revisit just-in-time assumptions for high-risk items
+        - Use data on lead times and disruption history to size buffers
+        - Review buffers regularly as risks change
+      checklist:
+        - Which parts would stop production fastest if unavailable?
+        - Are safety stock levels reviewed against current lead times and risks?
+        - Are buffer locations themselves exposed to the same hazards?
+        - Is inventory visible across sites and partners?
+      training_points:
+        - How buffer stock protects customers
+        - Reporting inventory discrepancies promptly
+    sources: [nist-mep, applied-insight-editorial]
+    related: ["guidance:multi-sourcing-and-dual-sourcing", "guidance:logistics-resilience", "technology:erp", "incident:automotive-chip-shortage-2021", "product:semiconductors-in-manufacturing"]
+    last_verified: 2026-12-19
+
+  - slug: long-lead-time-equipment-spares
+    name: Long-lead-time equipment and critical spares
+    module: resilience
+    category: Assets
+    summary: Planning for equipment whose replacement takes a long time — such as large transformers, specialized machine tools, furnaces, presses and custom tooling — by holding spares or arranging alternatives.
+    details:
+      principles:
+        - Identify equipment whose failure would cause a long outage
+        - Hold critical spares or agreements for rapid replacement
+        - Maintain drawings, configurations and software backups needed to rebuild
+        - Consider sharing arrangements across sites
+      checklist:
+        - Is there a critical spares list based on lead time and impact?
+        - Are spares stored, inspected and ready for use?
+        - Are control-system configurations and machine programs backed up and recoverable?
+        - Are obsolescence risks for controllers and drives tracked?
+      training_points:
+        - Why some equipment cannot be replaced quickly
+        - Reporting early signs of equipment deterioration
+    sources: [cisa-critical-manufacturing, applied-insight-editorial]
+    related: ["product:power-transformers", "product:cnc-machine-tools", "guidance:protecting-high-value-equipment", "threat:legacy-and-unsupported-systems", "control:technology-lifecycle-management", "control:secure-backups"]
+    last_verified: 2026-12-19
+
+  - slug: critical-minerals-resilience
+    name: Critical minerals resilience
+    module: resilience
+    category: Supply chain
+    summary: Managing dependence on minerals and metals — such as rare earth elements, cobalt, lithium, graphite and tungsten — whose supply may be concentrated in a few countries.
+    details:
+      principles:
+        - Know which products depend on critical minerals and in what form
+        - Track official government assessments of mineral supply risk
+        - Combine diversification, recycling, substitution and stockpiling options
+        - Engage suppliers on sourcing transparency
+      checklist:
+        - Are critical mineral dependencies in products and processes identified?
+        - Are official sources such as USGS mineral commodity information monitored?
+        - Are recycling or recovery options for scrap and end-of-life products considered?
+        - Are substitute materials evaluated for high-risk inputs?
+      training_points:
+        - Why some materials face concentrated supply
+        - Role of recycling and scrap management in resilience
+    sources: [usgs-mcs, usgs-nmic, doe-critical-materials]
+    related: ["material:rare-earth-elements", "material:cobalt", "material:lithium", "material:graphite", "material:tungsten", "category:recycling-and-recovery", "guidance:multi-sourcing-and-dual-sourcing"]
+    last_verified: 2026-12-19
+
+  - slug: energy-resilience
+    name: Energy resilience
+    module: resilience
+    category: Infrastructure
+    summary: Securing reliable electricity, natural gas and other energy supplies for energy-intensive processes such as melting, smelting, heat treatment and testing.
+    details:
+      principles:
+        - Understand energy dependencies for each process
+        - Plan for outages, curtailment and price shocks
+        - Consider on-site generation, storage and efficiency improvements
+        - Coordinate with utilities on supply and restoration priorities
+      checklist:
+        - Are energy-critical processes and their tolerance for outages identified?
+        - Are backup power and fuel supplies sized and maintained?
+        - Are utility contracts and curtailment provisions understood?
+        - Are energy efficiency opportunities assessed?
+      training_points:
+        - Energy-related emergency procedures
+        - How energy conservation supports resilience
+    sources: [eia, doe-amo, epa-energy-star-industry]
+    related: ["sector:energy", "guidance:power-loss-response", "technology:building-and-energy-management", "facility:electric-arc-furnace-mill", "facility:aluminum-smelter"]
+    last_verified: 2026-12-19
+
+  - slug: cyber-recovery-and-restoration
+    name: Cyber recovery and restoration
+    module: resilience
+    category: Continuity
+    summary: Preparing to restore IT and OT systems safely after a cyber incident such as ransomware, so production can resume without reintroducing the threat or creating safety hazards.
+    details:
+      principles:
+        - Keep offline, tested backups of IT systems, OT configurations and machine programs
+        - Plan for manual or degraded operations where safe
+        - Restore in a deliberate order with safety and integrity checks
+        - Coordinate with authorities and share lessons
+      checklist:
+        - Are backups of PLC, HMI, CNC and historian configurations offline and tested?
+        - Is there a restoration priority list agreed by operations and IT?
+        - Have restoration procedures been exercised?
+        - Are contacts for incident response support and government reporting known?
+        - Is safety verified before restarting equipment?
+      training_points:
+        - Recognizing and reporting signs of a cyber incident
+        - Roles during restoration
+        - Why equipment must not be restarted before checks
+    sources: [cisa-stopransomware, nist-sp-800-61, nist-sp-800-82r3]
+    related: ["threat:ransomware", "control:offline-backups", "control:restoration-testing", "control:safe-operational-recovery", "incident:norsk-hydro-ransomware-2019", "incident:jaguar-land-rover-cyberattack-2025"]
+    last_verified: 2026-12-19
+
+  - slug: workforce-resilience
+    name: Workforce resilience
+    module: resilience
+    category: People
+    summary: Ensuring the plant has enough people with the right skills — including scarce skills in maintenance, controls engineering, welding and machining — to operate and recover.
+    details:
+      principles:
+        - Identify critical skills and single points of knowledge
+        - Capture and transfer knowledge from experienced workers
+        - Partner with schools, apprenticeships and training programs
+        - Support worker wellbeing and retention
+      checklist:
+        - Are critical roles and skills mapped with backups?
+        - Is tacit knowledge documented in procedures and training?
+        - Are apprenticeship and training partnerships in place?
+        - Are OT cybersecurity skills developed among engineering and maintenance staff?
+      training_points:
+        - Mentoring and knowledge sharing
+        - Cross-training opportunities
+    sources: [nist-mep, manufacturing-usa]
+    related: ["category:workforce-and-training", "guidance:pandemic-and-workforce-disruption", "control:security-training"]
+    last_verified: 2026-12-19
+
+  - slug: logistics-resilience
+    name: Logistics resilience
+    module: resilience
+    category: Supply chain
+    summary: Preparing for disruptions to the transport networks that move raw materials, parts and finished products — such as port congestion, canal blockages, carrier failures and border delays.
+    details:
+      principles:
+        - Map transport routes and chokepoints for critical flows
+        - Maintain alternative routes, modes and carriers
+        - Improve visibility of in-transit inventory
+        - Coordinate with logistics partners on contingency plans
+      checklist:
+        - Are critical inbound and outbound routes and chokepoints identified?
+        - Are alternative carriers, ports and modes pre-qualified?
+        - Is in-transit inventory visible?
+        - Are contingency plans agreed with logistics providers?
+      training_points:
+        - How transport disruptions affect production schedules
+        - Escalating shipment delays early
+    sources: [census-trade, applied-insight-editorial]
+    related: ["incident:ever-given-suez-2021", "sector:transportation-systems", "category:logistics-and-distribution", "guidance:cargo-and-in-transit-security", "guidance:inventory-and-buffer-strategy"]
+    last_verified: 2026-12-19

@@ -1,0 +1,1028 @@
+# Segment profiles for the Critical Manufacturing Atlas (CISA Sector 04): the four subsectors
+# (Primary Metals, Machinery, Electrical Equipment, Transportation Equipment) and twelve segments.
+# Educational, industry-level descriptions. No statistics are stated here: quantitative figures are
+# served from statistical_observations with provenance.
+table: segments
+items:
+- slug: primary-metals
+  name: Primary Metals Intelligence
+  category: Subsector
+  naics:
+  - '331'
+  summary: Primary metals manufacturing turns ore and scrap into steel, aluminum, copper and other metals, then rolls, draws, extrudes and casts them. It is the materials foundation of the whole Critical Manufacturing Sector.
+  details:
+    what_it_is: The CISA Primary Metals subsector, statistically NAICS 331. It covers iron and steel mills and ferroalloy plants, steel products made from purchased steel, alumina refining and aluminum production and processing, nonferrous metal smelting, refining and mill products, and ferrous and nonferrous foundries.
+    why_it_matters: 'Steel, aluminum and copper are inputs to almost everything the rest of the sector makes: machinery, transformers, motors, cable, vehicles, aircraft, ships and railcars. They are also essential to the Energy, Transportation Systems, Defense Industrial Base and Commercial Facilities sectors. Primary metal plants are energy-intensive, capital-intensive and slow to build or restart, so loss of production or of specialised grades can affect many downstream industries for a long time.'
+    major_product_families:
+    - 'Iron and steel: slab, plate, structural shapes, hot- and cold-rolled sheet, coated sheet, bar and rod'
+    - Steel pipe, tube and wire from purchased steel
+    - Electrical steel for transformers and motors
+    - 'Aluminum: primary and secondary ingot, sheet, plate, foil and extrusions'
+    - 'Copper and copper alloys: rod, wire, tube, sheet and strip'
+    - 'Specialty nonferrous metals: nickel and titanium alloys, precious metals, zinc and lead products'
+    - Ferroalloys
+    - Iron, steel, aluminum and other nonferrous castings
+    value_chain:
+    - 'Raw materials: iron ore, ferrous and nonferrous scrap, metallurgical coal and coke, bauxite and alumina, copper concentrate, alloying elements, industrial gases and electricity'
+    - 'Primary production: ironmaking and steelmaking, aluminum smelting, nonferrous smelting and refining, and scrap remelting'
+    - 'Casting and forming: continuous casting, ingot casting, and foundry casting of shaped parts'
+    - 'Rolling, drawing, extruding, forging and finishing: sheet, plate, shapes, wire, tube and extrusions'
+    - Service centers and distributors that cut, slit and deliver metal to customers
+    - 'Downstream manufacturing: machinery, electrical equipment, vehicles, aircraft, ships, construction and energy infrastructure'
+    - 'End of life: scrap collection and recycling back into primary production'
+    key_uses:
+    - Structural steel for buildings, bridges and infrastructure
+    - Flat-rolled steel and aluminum for vehicles and appliances
+    - Electrical steel and copper for transformers, motors and generators
+    - Copper and aluminum conductors for power and communication cable
+    - Pipe and tube for energy and water systems
+    - Specialty alloys for aircraft engines, turbines and defense systems
+    - Castings for engines, pumps, valves and heavy equipment
+    trends:
+    - Growing role of electric arc furnace steelmaking based on scrap and direct reduced iron
+    - Lower-carbon ironmaking routes, including hydrogen-based direct reduction, under research and demonstration
+    - Demand for electrical steel and conductors driven by grid expansion and vehicle electrification
+    - Attention to domestic supply of aluminum, specialty alloys and critical minerals
+    - Automation, sensors and process data analytics in melt shops and rolling mills
+    - Trade measures and supply chain reviews affecting metals markets
+    sustainability: 'Primary metals production is among the most energy- and emissions-intensive industrial activities. Recycling is a major lever: steel, aluminum and copper can be remelted repeatedly, and scrap-based routes generally need much less energy than producing metal from ore. Other levers include efficiency, electrification, cleaner electricity, process gas recovery, lower-carbon ironmaking and controls on air emissions, slag, dust and wastewater.'
+    sections:
+    - 'How metal moves through the economy :: A useful way to read this subsector is to follow one metal. Iron ore and scrap become steel slab, slab becomes coil, coil is slit by a service center, stamped into a vehicle body panel or formed into a transformer core, and eventually returns as scrap. Each step is usually a different company, and each is a potential point of disruption.'
+    - 'Supply chain dependencies :: Primary metals depend on mined and imported inputs such as bauxite, alloying elements and some critical minerals, on reliable and affordable electricity and natural gas, on industrial gases, refractories and graphite electrodes, and on rail, barge and truck transport for bulk materials. Large, long-lead equipment such as furnaces, mill stands and transformers is difficult to replace quickly.'
+    - 'Cybersecurity considerations :: Melt shops, casters and rolling mills are run by distributed control systems, PLCs and safety systems that coordinate very high temperatures, molten metal, heavy moving equipment and large electrical loads. Defensive priorities include knowing every connected asset, separating plant control networks from business IT, controlling and monitoring vendor remote access, protecting engineering workstations and recipes, and practising recovery so that a business IT incident does not force a halt in production. Content here is educational and describes threats only at category level.'
+    - 'Workforce :: Metals plants rely on operators, maintenance technicians, electricians, metallurgists and control engineers with deep process knowledge. Hazards include molten metal, heat stress, combustible metal dust, confined spaces, cranes and rigging, noise and respirable silica in foundries, so safety training and experience transfer to newer workers are critical.'
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - usgs-mcs
+  - usgs-nmic
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS industry:331
+  - BELONGS_TO sector:critical-manufacturing
+  - segment:iron-and-steel
+  - segment:aluminum
+  - segment:nonferrous-metals
+  - segment:foundries
+  - DEPENDS_ON_CATEGORY material:iron-ore
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - DEPENDS_ON_CATEGORY material:metallurgical-coal-and-coke
+  - DEPENDS_ON_CATEGORY material:bauxite-and-alumina
+  - DEPENDS_ON_CATEGORY material:copper
+  - DEPENDS_ON_CATEGORY material:industrial-gases-for-metals
+  - PRODUCES_CATEGORY product:structural-steel-and-plate
+  - PRODUCES_CATEGORY product:flat-rolled-steel
+  - PRODUCES_CATEGORY product:steel-pipe-and-tube
+  - PRODUCES_CATEGORY product:aluminum-sheet-and-extrusions
+  - PRODUCES_CATEGORY product:copper-wire-and-cable
+  - PRODUCES_CATEGORY product:metal-castings
+  - facility:integrated-steel-mill
+  - facility:electric-arc-furnace-mill
+  - facility:aluminum-smelter
+  - facility:rolling-and-extrusion-mill
+  - facility:ferrous-foundry
+  - facility:nonferrous-foundry
+  - technology:distributed-control-system
+  - technology:plc
+  - technology:data-historian
+  - SUPPLIES_CATEGORY segment:machinery
+  - SUPPLIES_CATEGORY segment:electrical-equipment
+  - SUPPLIES_CATEGORY segment:transportation-equipment
+  - SUPPLIES_CATEGORY sector:energy
+  - SUPPLIES_CATEGORY sector:defense-industrial-base
+  - SUPPLIES_CATEGORY sector:commercial-facilities
+  - DEPENDS_ON_CATEGORY sector:energy
+  - DEPENDS_ON_CATEGORY sector:transportation-systems
+  last_verified: 2026-12-19
+- slug: machinery
+  name: Machinery Intelligence
+  category: Subsector
+  naics:
+  - '333'
+  summary: Machinery manufacturing makes the machines that other industries use to farm, build, mine, produce power and make things. It turns metals and components into productive capacity for the whole economy.
+  details:
+    what_it_is: The CISA Machinery subsector, statistically NAICS 333. It covers agricultural, construction and mining machinery; industrial machinery for specific industries; commercial and service machinery; HVAC and commercial refrigeration equipment; metalworking machinery such as machine tools, dies and molds; engines, turbines and power transmission equipment; and general-purpose machinery such as pumps, compressors, conveyors, cranes and fluid power equipment.
+    why_it_matters: Machinery is how other sectors produce. Farms depend on tractors and harvesters, construction and mining on heavy equipment, utilities on turbines and pumps, buildings and data centers on HVAC, and every factory on machine tools, conveyors and compressors. Many machines are built to order with long lead times, and some, such as large turbines or specialised machine tools, have few suppliers, so shortages can delay infrastructure projects and defense production.
+    major_product_families:
+    - 'Agricultural machinery: tractors, combines, planters, sprayers'
+    - 'Construction machinery: excavators, loaders, dozers, cranes, paving equipment'
+    - Mining and oil and gas field machinery
+    - Industrial machinery for food, semiconductor, paper, printing, textile and plastics production
+    - HVAC, heat pumps and commercial refrigeration equipment
+    - 'Metalworking machinery: CNC machine tools, cutting tools, dies, molds, jigs and fixtures'
+    - Engines, turbines, gears, bearings and power transmission equipment
+    - Pumps, compressors, conveyors, cranes, hoists, forklifts and fluid power components
+    value_chain:
+    - 'Inputs: steel, castings, forgings, bearings, hydraulic components, engines, motors, drives, controllers, sensors and electronics'
+    - 'Component manufacturing: machining, fabrication, welding, heat treatment and coating'
+    - 'Subassembly: powertrains, hydraulic systems, cabs, control panels'
+    - Final assembly, testing and software configuration
+    - Distribution through dealers and distributors, with financing and rental
+    - Installation, commissioning, operator training and aftermarket service, parts and remanufacturing
+    key_uses:
+    - Food production and agriculture
+    - Construction and infrastructure
+    - Mining and energy extraction
+    - Power generation
+    - Building climate control and refrigeration, including data centers
+    - Discrete and process manufacturing of all kinds
+    - Material handling in warehouses, ports and airports
+    trends:
+    - Connected machines with telematics, remote monitoring and predictive maintenance
+    - Automation, robotics and autonomous operation of farm, mining and material handling equipment
+    - Electrification and alternative powertrains for off-road machinery
+    - Heat pump adoption and refrigerant transitions in HVAC
+    - Reshoring and capacity investment in machine tools and tooling
+    - Software-defined machines and growing attention to product cybersecurity and secure updates
+    sustainability: Machinery shapes the energy use of every sector that operates it, so efficiency of motors, pumps, compressors and HVAC equipment has large downstream effects. Makers also address emissions from engines, refrigerant choice, durability, remanufacturing and recyclability of machines at end of life.
+    sections:
+    - 'Machines that make machines :: Metalworking machinery, especially machine tools, dies and molds, is a strategic capability: without it a country cannot readily make engines, weapons systems, vehicles or new production equipment. Specialised tooling is often made by small, highly skilled firms.'
+    - 'Supply chain dependencies :: Machinery makers depend on castings, forgings, bearings, gears, hydraulic components, engines, motors, drives, electronics and semiconductors from many tiers of suppliers. A shortage of a single low-cost component can stop a final assembly line. Dealers and service networks are also part of the chain, because machines must be maintained for decades.'
+    - 'Cybersecurity considerations :: Modern machines contain embedded controllers, connectivity and software, and the plants that make them use CNC controllers, robots, PLCs and manufacturing execution systems. Defensive priorities include protecting design data and intellectual property, managing remote access by service providers, securing CNC and robot programs, maintaining an inventory of plant assets, and applying secure-by-design principles and software bills of materials to connected products.'
+    - 'Workforce :: The subsector relies on machinists, welders, assemblers, field service technicians, controls engineers and designers. Key safety practices include machine guarding, lockout/tagout, safe robot integration, ergonomics, noise control and safe crane and forklift operation.'
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - nist-mep
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS industry:333
+  - BELONGS_TO sector:critical-manufacturing
+  - segment:agricultural-construction-mining-machinery
+  - segment:industrial-and-metalworking-machinery
+  - segment:engines-turbines-power-transmission
+  - DEPENDS_ON_CATEGORY segment:primary-metals
+  - DEPENDS_ON_CATEGORY product:metal-castings
+  - DEPENDS_ON_CATEGORY product:forgings
+  - DEPENDS_ON_CATEGORY product:bearings
+  - DEPENDS_ON_CATEGORY product:electric-motors
+  - DEPENDS_ON_CATEGORY product:semiconductors-in-manufacturing
+  - PRODUCES_CATEGORY product:cnc-machine-tools
+  - PRODUCES_CATEGORY product:agricultural-tractors-and-combines
+  - PRODUCES_CATEGORY product:construction-equipment
+  - PRODUCES_CATEGORY product:mining-equipment
+  - PRODUCES_CATEGORY product:hvac-equipment
+  - PRODUCES_CATEGORY product:pumps-and-compressors
+  - PRODUCES_CATEGORY product:gas-turbines
+  - PRODUCES_CATEGORY product:hydraulic-and-pneumatic-systems
+  - PRODUCES_CATEGORY product:gears-and-power-transmission
+  - facility:precision-machine-shop
+  - facility:heavy-equipment-assembly-plant
+  - facility:engine-and-turbine-plant
+  - technology:cnc-controllers
+  - technology:industrial-robots-and-cobots
+  - technology:mes
+  - technology:predictive-maintenance
+  - SUPPLIES_CATEGORY sector:food-and-agriculture
+  - SUPPLIES_CATEGORY sector:energy
+  - SUPPLIES_CATEGORY sector:commercial-facilities
+  - SUPPLIES_CATEGORY sector:defense-industrial-base
+  - SUPPLIES_CATEGORY segment:transportation-equipment
+  last_verified: 2026-12-19
+- slug: electrical-equipment
+  name: Electrical Equipment Intelligence
+  category: Subsector
+  naics:
+  - '335'
+  summary: 'Electrical equipment manufacturing makes the products that generate, move, control, store and use electric power: transformers, switchgear, motors, generators, batteries, cable, lighting and household appliances.'
+  details:
+    what_it_is: The CISA Electrical Equipment, Appliance and Component subsector, statistically NAICS 335. It covers electric lighting equipment, household appliances, electrical equipment such as transformers, motors, generators, switchgear, relays and industrial controls, and other components including batteries, communication and energy wire and cable, wiring devices, and carbon and graphite products.
+    why_it_matters: The electric grid, factories, buildings, communications networks and electrified transport all depend on this subsector. Large power transformers and high-voltage switchgear are custom-engineered, have long lead times and few suppliers, so they are a recognised resilience concern for the Energy Sector. Batteries and motors are central to vehicle electrification and grid storage, and graphite electrodes are needed for electric arc furnace steelmaking.
+    major_product_families:
+    - Power, distribution and specialty transformers
+    - Switchgear, circuit breakers, switchboards, relays and industrial controls
+    - Electric motors and generators
+    - 'Batteries: lithium-ion, lead-acid and other chemistries'
+    - Power and communication wire and cable, including fiber optic cable
+    - Wiring devices
+    - Electric lighting equipment and fixtures
+    - Major and small household appliances
+    - Carbon and graphite products such as arc furnace electrodes
+    value_chain:
+    - 'Materials: electrical steel, copper, aluminum, insulating materials, battery minerals such as lithium, nickel, cobalt, manganese and graphite, and rare earth magnets'
+    - 'Components: cores, windings, bushings, cells, electronics, enclosures'
+    - 'Manufacturing and assembly: winding, stacking, cell formation, cable extrusion, appliance assembly'
+    - Testing, certification and factory acceptance
+    - Distribution through electrical distributors, utilities and retailers
+    - Installation, operation and maintenance by utilities, contractors and facility operators
+    - Recycling of copper, steel and battery materials
+    key_uses:
+    - Electric power transmission and distribution
+    - Industrial motors, drives and controls
+    - Backup power for hospitals, data centers and critical facilities
+    - Electric vehicles and grid-scale energy storage
+    - Building electrical systems and lighting
+    - Household appliances
+    trends:
+    - Grid expansion and modernisation raising demand for transformers, switchgear and cable
+    - Battery cell and pack manufacturing growth for vehicles and storage
+    - Higher-efficiency motors and variable-speed drives
+    - Digital, connected protection and control equipment
+    - Constraints and policy attention around electrical steel, transformers and battery critical minerals
+    - LED lighting and smart, connected appliances
+    sustainability: Electrical equipment enables decarbonisation by connecting renewable generation, electrifying transport and heating, and improving motor and lighting efficiency. Manufacturing concerns include insulating fluids and gases, battery production solvents and materials, and responsible sourcing and recycling of copper and battery minerals.
+    sections:
+    - 'Why transformers matter :: Transformers change voltage so that power can be transmitted efficiently over long distances and then delivered safely to users. The largest units are built to order, are heavy and difficult to transport, and are expensive and slow to replace, which is why spare equipment strategies and domestic manufacturing capability are discussed in grid resilience planning.'
+    - 'Supply chain dependencies :: The subsector depends on grain-oriented and non-oriented electrical steel, copper and aluminum conductors, insulating materials, semiconductors for drives and controls, and battery minerals and materials that are often processed in a small number of countries. See the Materials and Supply Chain modules for qualitative dependency maps.'
+    - 'Cybersecurity considerations :: Protective relays, controllers, drives, battery management systems and smart appliances are increasingly networked and software-driven. Two perspectives matter: securing the factories that make the equipment, and making products secure by design so that utilities and users can operate them safely. Defensive practices include secure development, signed firmware updates, vulnerability disclosure, software bills of materials and strong defaults.'
+    - 'Workforce :: Work includes coil winding, cell manufacturing, high-voltage testing and assembly. Electrical safety and arc-flash protection, battery fire safety, ergonomics and safe handling of heavy components are core safety topics.'
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - doe-amo
+  - doe-critical-materials
+  - usgs-mcs
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS industry:335
+  - BELONGS_TO sector:critical-manufacturing
+  - segment:grid-electrical-equipment
+  - segment:batteries-and-energy-storage
+  - DEPENDS_ON_CATEGORY segment:primary-metals
+  - DEPENDS_ON_CATEGORY material:electrical-steel
+  - DEPENDS_ON_CATEGORY material:copper
+  - DEPENDS_ON_CATEGORY material:lithium
+  - DEPENDS_ON_CATEGORY material:graphite
+  - DEPENDS_ON_CATEGORY material:rare-earth-elements
+  - DEPENDS_ON_CATEGORY product:semiconductors-in-manufacturing
+  - PRODUCES_CATEGORY product:power-transformers
+  - PRODUCES_CATEGORY product:switchgear-and-circuit-breakers
+  - PRODUCES_CATEGORY product:electric-motors
+  - PRODUCES_CATEGORY product:generators
+  - PRODUCES_CATEGORY product:lithium-ion-batteries
+  - PRODUCES_CATEGORY product:copper-wire-and-cable
+  - PRODUCES_CATEGORY product:electric-lighting
+  - PRODUCES_CATEGORY product:household-appliances
+  - facility:transformer-and-switchgear-plant
+  - facility:motor-and-generator-plant
+  - facility:battery-cell-plant
+  - technology:plc
+  - technology:scada
+  - technology:quality-management-systems
+  - SUPPLIES_CATEGORY sector:energy
+  - SUPPLIES_CATEGORY sector:communications
+  - SUPPLIES_CATEGORY sector:commercial-facilities
+  - SUPPLIES_CATEGORY segment:transportation-equipment
+  - SUPPLIES_CATEGORY segment:machinery
+  last_verified: 2026-12-19
+- slug: transportation-equipment
+  name: Transportation Equipment Intelligence
+  category: Subsector
+  naics:
+  - '336'
+  summary: Transportation equipment manufacturing makes the cars, trucks, aircraft, spacecraft, railcars, ships and parts that move people and goods. It is the largest assembler in the sector and draws on metals, machinery and electrical components from all the other subsectors.
+  details:
+    what_it_is: The CISA Transportation Equipment subsector, statistically NAICS 336. It covers motor vehicles, motor vehicle bodies and trailers, motor vehicle parts, aerospace products and parts, railroad rolling stock, ship and boat building, and other transportation equipment such as motorcycles and military armored vehicles.
+    why_it_matters: Vehicles, aircraft, railcars and ships are the physical assets of the Transportation Systems Sector, and many are also platforms for the Defense Industrial Base. Production depends on deep, tiered supply chains running on tight schedules, so a disruption at a single supplier, port or software system can halt assembly far away. These products also carry strict safety certification requirements, which makes quality and parts integrity central.
+    major_product_families:
+    - 'Light vehicles: cars, SUVs, pickups and vans, including electric and hybrid models'
+    - Heavy trucks, buses, truck bodies and trailers
+    - 'Motor vehicle parts: engines, transmissions, electronics, brakes, steering, seating and stampings'
+    - Aircraft, aircraft engines, structures and avionics
+    - Guided missiles, space vehicles and propulsion units
+    - Locomotives, freight and passenger railcars
+    - Ships, naval vessels and boats
+    - Motorcycles, bicycles and military armored vehicles
+    value_chain:
+    - 'Materials: steel, aluminum, copper, titanium, composites, plastics, glass and battery materials'
+    - 'Tier 3 and Tier 2 suppliers: castings, forgings, fasteners, electronic components, semiconductors'
+    - 'Tier 1 system suppliers: powertrains, electronics, seats, brakes, airframe sections, avionics'
+    - OEM final assembly, integration, software installation and testing
+    - 'Certification and compliance: vehicle safety standards, aircraft type and production certification'
+    - Distribution, dealers, fleet operators and airlines
+    - Aftermarket parts, maintenance, repair and overhaul, and end-of-life recycling
+    key_uses:
+    - Personal and commercial road transport
+    - Freight trucking and logistics
+    - Commercial aviation and space launch
+    - Rail freight and passenger transport
+    - Maritime commerce and naval power
+    - Defense ground, air and sea platforms
+    trends:
+    - Vehicle electrification and battery supply chain build-out
+    - Software-defined vehicles, connectivity and over-the-air updates
+    - Advanced driver assistance and automation
+    - Lightweighting with aluminum, high-strength steel and composites
+    - Supply chain resilience after semiconductor shortages and logistics disruptions
+    - Additive manufacturing and digital engineering in aerospace
+    - Sustainable aviation and lower-emission propulsion research
+    sustainability: The subsector's largest environmental effect is through the fuel use and emissions of the vehicles it makes, so efficiency standards and electrification are central. Manufacturing concerns include paint shop emissions, energy use, battery and composite end-of-life management, and high recycling rates for vehicle steel and aluminum.
+    sections:
+    - 'Just-in-time and its trade-offs :: Vehicle assembly plants have long used lean, just-in-time production, receiving parts in sequence shortly before they are needed. This lowers inventory but means a shortage of one component, or an IT outage at a supplier, can stop the line within hours or days. Recent disruptions have led many firms to reassess buffers, dual sourcing and visibility into lower tiers.'
+    - 'Supply chain dependencies :: The subsector depends on all three other subsectors - metals, machinery and electrical equipment - and on semiconductors, plastics and chemicals, rubber, glass, logistics and energy. Aerospace and shipbuilding depend on specialty alloys, large forgings and castings and a limited number of qualified suppliers.'
+    - 'Cybersecurity considerations :: Assembly plants are highly automated, with robots, PLCs, MES and supplier systems tightly linked, so ransomware or third-party compromise can stop production. Products themselves are increasingly connected and software-defined. Defensive priorities include segmentation of plant networks, supplier and remote access risk management, protection of design and certification data, counterfeit-part prevention, and product cybersecurity across the vehicle or aircraft life cycle.'
+    - 'Workforce :: The subsector employs assemblers, welders, painters, technicians, engineers and inspectors. Safety topics include robot and machine safety, ergonomics, powered industrial trucks, hot work, noise, and high-voltage safety for electric vehicle production.'
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - nhtsa
+  - faa-aircraft-cert
+  - applied-insight-editorial
+  related:
+  - CLASSIFIED_AS industry:336
+  - BELONGS_TO sector:critical-manufacturing
+  - segment:motor-vehicles-and-parts
+  - segment:aerospace
+  - segment:rail-and-shipbuilding
+  - DEPENDS_ON_CATEGORY segment:primary-metals
+  - DEPENDS_ON_CATEGORY segment:machinery
+  - DEPENDS_ON_CATEGORY segment:electrical-equipment
+  - DEPENDS_ON_CATEGORY product:semiconductors-in-manufacturing
+  - DEPENDS_ON_CATEGORY product:flat-rolled-steel
+  - DEPENDS_ON_CATEGORY product:lithium-ion-batteries
+  - DEPENDS_ON_CATEGORY material:titanium
+  - DEPENDS_ON_CATEGORY material:carbon-fiber-composites
+  - PRODUCES_CATEGORY product:light-vehicles
+  - PRODUCES_CATEGORY product:heavy-trucks
+  - PRODUCES_CATEGORY product:ev-traction-systems
+  - PRODUCES_CATEGORY product:automotive-electronics-and-sensors
+  - PRODUCES_CATEGORY product:aircraft-engines
+  - PRODUCES_CATEGORY product:aircraft-structures-and-airframes
+  - PRODUCES_CATEGORY product:avionics-and-flight-controls
+  - PRODUCES_CATEGORY product:locomotives-and-railcars
+  - PRODUCES_CATEGORY product:ships-and-naval-vessels
+  - facility:vehicle-assembly-plant
+  - facility:automotive-parts-plant
+  - facility:aerospace-assembly-plant
+  - facility:aerospace-components-plant
+  - facility:railcar-plant
+  - facility:shipyard
+  - technology:industrial-robots-and-cobots
+  - technology:mes
+  - technology:plm
+  - technology:machine-vision
+  - SUPPLIES_CATEGORY sector:transportation-systems
+  - SUPPLIES_CATEGORY sector:defense-industrial-base
+  - SUPPLIES_CATEGORY sector:emergency-services
+  last_verified: 2026-12-19
+- slug: iron-and-steel
+  name: Iron and Steel
+  category: Segment
+  naics:
+  - '3311'
+  - '3312'
+  summary: Iron and steel mills make steel from iron ore or scrap, and downstream plants turn purchased steel into pipe, tube, wire and cold-rolled products.
+  details:
+    what_it_is: Steelmaking by two main routes - the blast furnace and basic oxygen furnace route that starts from iron ore and coke, and the electric arc furnace route that melts scrap and other iron units - plus ferroalloy production and the rolling, drawing and pipe-making of purchased steel (NAICS 3311 and 3312).
+    why_it_matters: Steel is the most widely used structural metal. Buildings, bridges, pipelines, power plants, transformers, vehicles, ships, railcars and machinery all depend on it, and some grades such as electrical steel and armor plate have few domestic sources.
+    major_product_families:
+    - Slab, billet and bloom
+    - Hot-rolled, cold-rolled and coated sheet
+    - Plate and structural shapes
+    - Bar, rod and wire
+    - Pipe and tube
+    - Electrical steel
+    - Ferroalloys
+    value_chain:
+    - Iron ore, pellets, coke, scrap and direct reduced iron
+    - Ironmaking (blast furnace or direct reduction)
+    - Steelmaking (basic oxygen or electric arc furnace) and secondary metallurgy
+    - Continuous casting
+    - Hot rolling, cold rolling, coating and finishing
+    - Pipe, tube and wire making from purchased steel
+    - Service centers and end users
+    key_uses:
+    - Construction and infrastructure
+    - Automotive and appliances
+    - Energy pipelines and power equipment
+    - Machinery and heavy equipment
+    - Shipbuilding and defense
+    trends:
+    - Shift toward electric arc furnace capacity
+    - Hydrogen-based direct reduction and other low-carbon ironmaking under development
+    - Advanced high-strength steels for vehicles
+    - Electrical steel demand from grid and electric vehicles
+    - Digital process control and quality analytics
+    sustainability: Steelmaking emits large amounts of carbon dioxide, mainly from ore reduction with coke. Scrap recycling, electric arc furnaces powered by cleaner electricity, efficiency, process gas use and new ironmaking technologies are the main decarbonisation paths, alongside slag reuse and dust capture.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - usgs-mcs
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:primary-metals
+  - CLASSIFIED_AS industry:3311
+  - CLASSIFIED_AS industry:3312
+  - DEPENDS_ON_CATEGORY material:iron-ore
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - DEPENDS_ON_CATEGORY material:metallurgical-coal-and-coke
+  - DEPENDS_ON_CATEGORY material:manganese
+  - DEPENDS_ON_CATEGORY material:chromium
+  - PRODUCES_CATEGORY product:structural-steel-and-plate
+  - PRODUCES_CATEGORY product:flat-rolled-steel
+  - PRODUCES_CATEGORY product:steel-pipe-and-tube
+  - PRODUCES_CATEGORY material:electrical-steel
+  - facility:integrated-steel-mill
+  - facility:electric-arc-furnace-mill
+  - facility:rolling-and-extrusion-mill
+  - technology:distributed-control-system
+  - SUPPLIES_CATEGORY sector:energy
+  - SUPPLIES_CATEGORY sector:commercial-facilities
+  last_verified: 2026-12-19
+- slug: aluminum
+  name: Aluminum
+  category: Segment
+  naics:
+  - '3313'
+  summary: The aluminum segment refines bauxite into alumina, smelts primary aluminum, recycles scrap into secondary aluminum, and rolls and extrudes it into sheet, foil and shapes.
+  details:
+    what_it_is: Alumina refining, primary aluminum smelting by electrolysis, secondary smelting and alloying of scrap, and rolling, drawing and extruding of aluminum (NAICS 3313).
+    why_it_matters: Aluminum is light, strong and conductive. It is essential for aircraft, vehicles, packaging, transmission lines and defense applications. Primary smelting needs very large amounts of reliable electricity, so supply is sensitive to power costs and availability.
+    major_product_families:
+    - Alumina
+    - Primary and secondary ingot, billet and slab
+    - Sheet, plate and can stock
+    - Foil
+    - Extrusions, rod, bar and tube
+    - Aluminum wire and conductor
+    value_chain:
+    - Bauxite mining (outside the sector)
+    - Alumina refining
+    - Primary smelting or scrap remelting
+    - Casting of ingot, billet and slab
+    - Rolling, extrusion and drawing
+    - Fabrication and end use
+    - Collection and recycling of scrap
+    key_uses:
+    - Aerospace structures
+    - Vehicle bodies and components
+    - Beverage cans and packaging
+    - Overhead power conductors
+    - Building and construction products
+    trends:
+    - Growth in recycled content and closed-loop scrap programs
+    - Lower-carbon smelting technologies under development
+    - Lightweighting demand from electric vehicles
+    - Supply security attention for primary aluminum
+    sustainability: Primary smelting is electricity-intensive and emits process gases; recycled aluminum needs only a fraction of the energy of primary metal. Decarbonisation relies on cleaner electricity, improved cell technology, more scrap use and management of refining residues.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - usgs-mcs
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:primary-metals
+  - CLASSIFIED_AS industry:3313
+  - DEPENDS_ON_CATEGORY material:bauxite-and-alumina
+  - DEPENDS_ON_CATEGORY sector:energy
+  - PRODUCES_CATEGORY product:aluminum-sheet-and-extrusions
+  - facility:aluminum-smelter
+  - facility:rolling-and-extrusion-mill
+  - SUPPLIES_CATEGORY segment:aerospace
+  - SUPPLIES_CATEGORY segment:motor-vehicles-and-parts
+  - safety:molten-metal-safety
+  - safety:combustible-metal-dust
+  last_verified: 2026-12-19
+- slug: nonferrous-metals
+  name: Nonferrous Metals (except Aluminum)
+  category: Segment
+  naics:
+  - '3314'
+  summary: This segment smelts, refines, recycles and forms copper, nickel, titanium, zinc, lead, precious metals and other nonferrous metals.
+  details:
+    what_it_is: Nonferrous metal smelting and refining, copper rolling, drawing, extruding and alloying, and the forming and secondary recovery of other nonferrous metals (NAICS 3314).
+    why_it_matters: Copper carries electricity in almost every grid, building, motor and vehicle. Nickel, cobalt and titanium alloys are essential for jet engines, turbines and defense systems. Many of these metals rely on imported ores or concentrates and on a limited number of processors.
+    major_product_families:
+    - Refined copper, copper rod, wire and tube
+    - Brass and bronze mill products
+    - Nickel and nickel-alloy products
+    - Titanium sponge and mill products
+    - Zinc and lead products
+    - Precious and platinum-group metals
+    - Secondary metals recovered from scrap and batteries
+    value_chain:
+    - Ores, concentrates and scrap
+    - Smelting and refining
+    - Alloying
+    - Rolling, drawing and extruding
+    - Wire, cable and component manufacturing
+    - Recovery and recycling
+    key_uses:
+    - Electrical wire, cable and windings
+    - Plumbing and heat exchangers
+    - Aircraft engines and airframes
+    - Batteries and catalysts
+    - Electronics and connectors
+    trends:
+    - Rising copper demand from electrification and grid expansion
+    - Critical-minerals policy attention to nickel, cobalt and platinum-group metals
+    - Battery recycling and urban mining
+    - Titanium and superalloy capacity for aerospace and defense
+    sustainability: Smelting can release sulfur dioxide and metal emissions that are tightly regulated. Recycling of copper, lead and precious metals is well established and reduces mining and energy demand.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - usgs-mcs
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:primary-metals
+  - CLASSIFIED_AS industry:3314
+  - DEPENDS_ON_CATEGORY material:copper
+  - DEPENDS_ON_CATEGORY material:nickel
+  - DEPENDS_ON_CATEGORY material:cobalt
+  - DEPENDS_ON_CATEGORY material:titanium
+  - DEPENDS_ON_CATEGORY material:zinc
+  - DEPENDS_ON_CATEGORY material:platinum-group-metals
+  - PRODUCES_CATEGORY product:copper-wire-and-cable
+  - facility:rolling-and-extrusion-mill
+  - SUPPLIES_CATEGORY segment:grid-electrical-equipment
+  - SUPPLIES_CATEGORY segment:aerospace
+  - guidance:critical-minerals-resilience
+  last_verified: 2026-12-19
+- slug: foundries
+  name: Foundries
+  category: Segment
+  naics:
+  - '3315'
+  summary: Foundries pour molten iron, steel, aluminum and other metals into molds to make castings - shaped parts used in engines, pumps, valves, vehicles and heavy equipment.
+  details:
+    what_it_is: Ferrous foundries making iron and steel castings, including investment castings, and nonferrous foundries making aluminum, copper-alloy and other castings, including die castings (NAICS 3315).
+    why_it_matters: 'Castings are hidden inside most machines: engine blocks, pump and valve bodies, gear housings, railcar couplers and turbine components. Many foundries are small and specialised, and some large or high-integrity castings have very few qualified sources, which makes them a recurring bottleneck for defense and energy equipment.'
+    major_product_families:
+    - Gray, ductile and malleable iron castings
+    - Steel sand and investment castings
+    - Aluminum die, sand and permanent-mold castings
+    - Copper-alloy, zinc, magnesium and titanium castings
+    value_chain:
+    - Pattern and tooling design
+    - Mold and core making
+    - Melting and pouring
+    - Cooling, shakeout and cleaning
+    - Heat treatment and inspection
+    - Machining and delivery to OEMs
+    key_uses:
+    - Engines and powertrains
+    - Pumps, valves and compressors
+    - Construction, mining and agricultural machinery
+    - Rail, ship and defense components
+    - Aerospace and turbine parts
+    trends:
+    - Simulation and digital design of castings
+    - 3D-printed sand molds and patterns
+    - Lightweight aluminum castings for electric vehicles, including large structural castings
+    - Workforce and capacity constraints for high-integrity castings
+    sustainability: Foundries use substantial energy for melting and generate sand, slag and dust. Sand reclamation, energy-efficient melting, scrap-based charge materials and dust and emissions control are key practices.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - osha-silica
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:primary-metals
+  - CLASSIFIED_AS industry:3315
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - PRODUCES_CATEGORY product:metal-castings
+  - facility:ferrous-foundry
+  - facility:nonferrous-foundry
+  - safety:molten-metal-safety
+  - safety:respirable-crystalline-silica
+  - safety:heat-stress
+  - SUPPLIES_CATEGORY segment:machinery
+  - SUPPLIES_CATEGORY segment:motor-vehicles-and-parts
+  last_verified: 2026-12-19
+- slug: agricultural-construction-mining-machinery
+  name: Agricultural, Construction and Mining Machinery
+  category: Segment
+  naics:
+  - '3331'
+  summary: This segment makes tractors, combines, excavators, loaders, mining machinery and oil and gas field equipment.
+  details:
+    what_it_is: Farm machinery, lawn and garden equipment, construction machinery, mining machinery and oil and gas field machinery (NAICS 3331).
+    why_it_matters: These machines feed the country, build its infrastructure and extract its minerals and energy. Downtime during planting, harvest or a construction season has immediate costs, so parts availability and dealer service networks are part of the infrastructure.
+    major_product_families:
+    - Tractors, combines, planters and sprayers
+    - Excavators, loaders, dozers and backhoes
+    - Mining shovels, drills, continuous miners and crushers
+    - Drilling rigs and oil field equipment
+    - Lawn and garden tractors
+    value_chain:
+    - Steel, castings, forgings, engines, hydraulics and electronics
+    - Fabrication, machining and welding
+    - Assembly and testing
+    - Dealer networks, rental fleets and financing
+    - Field service, parts and remanufacturing
+    key_uses:
+    - Crop production
+    - Road, building and utility construction
+    - Surface and underground mining
+    - Oil and gas drilling and production
+    trends:
+    - Precision agriculture and autonomous equipment
+    - Telematics and fleet management
+    - Electric and hybrid compact machinery
+    - Right-to-repair and software access debates
+    sustainability: Engine emissions standards, fuel efficiency and machine electrification are the main topics, along with remanufacturing of engines and components.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:machinery
+  - CLASSIFIED_AS industry:3331
+  - PRODUCES_CATEGORY product:agricultural-tractors-and-combines
+  - PRODUCES_CATEGORY product:construction-equipment
+  - PRODUCES_CATEGORY product:mining-equipment
+  - DEPENDS_ON_CATEGORY product:hydraulic-and-pneumatic-systems
+  - DEPENDS_ON_CATEGORY product:reciprocating-engines
+  - facility:heavy-equipment-assembly-plant
+  - SUPPLIES_CATEGORY sector:food-and-agriculture
+  - technology:iiot-sensors
+  last_verified: 2026-12-19
+- slug: industrial-and-metalworking-machinery
+  name: Industrial and Metalworking Machinery
+  category: Segment
+  naics:
+  - '3332'
+  - '3333'
+  - '3334'
+  - '3335'
+  - '3339'
+  summary: This segment makes the production equipment of other industries - machine tools, dies and molds, industrial machinery, HVAC equipment, pumps, compressors, conveyors and cranes.
+  details:
+    what_it_is: Industrial machinery for specific industries, commercial and service machinery, HVAC and commercial refrigeration equipment, metalworking machinery, and other general-purpose machinery such as pumps, compressors, material handling, welding, packaging and fluid power equipment (NAICS 3332, 3333, 3334, 3335 and 3339).
+    why_it_matters: Every factory, warehouse, water plant, hospital and data center relies on this equipment. Machine tools and tooling are a strategic capability for defense and for rebuilding manufacturing capacity, and semiconductor machinery is vital to chip production.
+    major_product_families:
+    - CNC machining centers, lathes, grinders and presses
+    - Dies, molds, jigs, fixtures and cutting tools
+    - Food, semiconductor, paper, printing and plastics machinery
+    - HVAC, heat pumps and commercial refrigeration
+    - Pumps, compressors and fluid power components
+    - Conveyors, cranes, hoists, forklifts and elevators
+    - Welding, packaging and industrial furnace equipment
+    value_chain:
+    - Castings, bearings, motors, drives, controllers and sensors
+    - Precision machining and fabrication
+    - Assembly, controls integration and software
+    - Factory acceptance testing
+    - Installation, commissioning and service
+    key_uses:
+    - Discrete manufacturing and machining
+    - Process industries
+    - Building climate control and refrigeration
+    - Logistics and material handling
+    - Semiconductor fabrication
+    trends:
+    - Connected, sensor-equipped machines and predictive maintenance
+    - Integration of robotics, machine vision and additive manufacturing
+    - Heat pumps and low-global-warming-potential refrigerants
+    - Reshoring of tooling and machine tool capacity
+    sustainability: Motors, pumps, compressors and HVAC systems account for a large share of industrial and building energy use, so efficient designs and controls have large system-wide benefits.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - nist-mep
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:machinery
+  - CLASSIFIED_AS industry:3332
+  - CLASSIFIED_AS industry:3333
+  - CLASSIFIED_AS industry:3334
+  - CLASSIFIED_AS industry:3335
+  - CLASSIFIED_AS industry:3339
+  - PRODUCES_CATEGORY product:cnc-machine-tools
+  - PRODUCES_CATEGORY product:pumps-and-compressors
+  - PRODUCES_CATEGORY product:hvac-equipment
+  - PRODUCES_CATEGORY product:hydraulic-and-pneumatic-systems
+  - product:industrial-robots
+  - facility:precision-machine-shop
+  - technology:cnc-controllers
+  - technology:cad-cam-cae
+  - safety:machine-guarding
+  last_verified: 2026-12-19
+- slug: engines-turbines-power-transmission
+  name: Engines, Turbines and Power Transmission
+  category: Segment
+  naics:
+  - '3336'
+  summary: This segment makes turbines for power generation, stationary and marine engines, gearboxes, bearings, couplings and other power transmission equipment.
+  details:
+    what_it_is: Turbines and turbine generator sets, speed changers and gears, mechanical power transmission equipment, and engines other than vehicle and aircraft engines (NAICS 3336).
+    why_it_matters: Gas, steam, hydro and wind turbines generate much of the nation's electricity, and engines power backup generators, ships, locomotives and off-road equipment. Large turbines and gearboxes are engineered to order with long lead times, so they matter for grid reliability and recovery after disasters.
+    major_product_families:
+    - Gas and steam turbines
+    - Wind turbines and hydraulic turbines
+    - Diesel and natural gas stationary and marine engines
+    - Industrial gearboxes and speed reducers
+    - Bearings, couplings, clutches and chains
+    value_chain:
+    - Superalloys, forgings, castings and precision components
+    - Machining, balancing and assembly
+    - Testing
+    - Installation and commissioning at power plants and industrial sites
+    - Long-term service agreements and overhauls
+    key_uses:
+    - Electric power generation
+    - Backup and emergency power
+    - Marine and rail propulsion
+    - Industrial drives and machinery
+    trends:
+    - Hydrogen-capable gas turbines and fuel flexibility
+    - Larger wind turbines and offshore wind supply chains
+    - Remote monitoring and digital twins for turbines
+    - Supply constraints for large forgings and castings
+    sustainability: Turbine efficiency and fuel choice strongly affect power-sector emissions; wind turbines and their recycling, especially blades, are a growing focus.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - eia
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:machinery
+  - CLASSIFIED_AS industry:3336
+  - PRODUCES_CATEGORY product:gas-turbines
+  - PRODUCES_CATEGORY product:steam-turbines
+  - PRODUCES_CATEGORY product:wind-turbines
+  - PRODUCES_CATEGORY product:reciprocating-engines
+  - PRODUCES_CATEGORY product:gears-and-power-transmission
+  - PRODUCES_CATEGORY product:bearings
+  - DEPENDS_ON_CATEGORY product:forgings
+  - facility:engine-and-turbine-plant
+  - SUPPLIES_CATEGORY sector:energy
+  - guidance:long-lead-time-equipment-spares
+  - technology:digital-twins
+  last_verified: 2026-12-19
+- slug: grid-electrical-equipment
+  name: Grid and Electrical Equipment
+  category: Segment
+  naics:
+  - '3353'
+  - '3359'
+  summary: This segment makes transformers, switchgear, motors, generators, relays, controls, cable, wiring devices and graphite electrodes.
+  details:
+    what_it_is: Electrical equipment (transformers, motors and generators, switchgear, relays and industrial controls) and other electrical components such as wire and cable, wiring devices and carbon and graphite products (NAICS 3353 and most of 3359). Batteries are covered in a separate segment.
+    why_it_matters: This equipment forms the physical backbone of the electric grid and of every industrial electrical system. Large power transformers in particular are a long-standing resilience concern because they are custom-built, hard to transport and slow to replace.
+    major_product_families:
+    - Large power and distribution transformers
+    - Switchgear, circuit breakers and switchboards
+    - Protective relays, motor controls and drives
+    - Electric motors and generators
+    - Power and communication cable
+    - Wiring devices
+    - Graphite electrodes
+    value_chain:
+    - Electrical steel, copper, aluminum, insulating materials and electronics
+    - Core and coil manufacturing, assembly
+    - High-voltage and factory acceptance testing
+    - Transport and installation by utilities and contractors
+    - Operation, maintenance and refurbishment
+    key_uses:
+    - Transmission and distribution grids
+    - Generation plants
+    - Industrial plants and data centers
+    - Commercial buildings
+    trends:
+    - Demand growth from grid expansion, data centers and electrification
+    - Lead-time pressures for transformers and switchgear
+    - Digital substations and intelligent electronic devices
+    - Alternatives to high-global-warming-potential insulating gases
+    sustainability: Efficiency of transformers and motors reduces losses across the grid; manufacturers also manage insulating oils and gases and recycle copper and steel at end of life.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:electrical-equipment
+  - CLASSIFIED_AS industry:3353
+  - CLASSIFIED_AS industry:3359
+  - PRODUCES_CATEGORY product:power-transformers
+  - PRODUCES_CATEGORY product:switchgear-and-circuit-breakers
+  - PRODUCES_CATEGORY product:electric-motors
+  - PRODUCES_CATEGORY product:generators
+  - PRODUCES_CATEGORY product:copper-wire-and-cable
+  - DEPENDS_ON_CATEGORY material:electrical-steel
+  - DEPENDS_ON_CATEGORY material:copper
+  - facility:transformer-and-switchgear-plant
+  - facility:motor-and-generator-plant
+  - SUPPLIES_CATEGORY sector:energy
+  - guidance:long-lead-time-equipment-spares
+  - safety:electrical-safety-and-arc-flash
+  last_verified: 2026-12-19
+- slug: batteries-and-energy-storage
+  name: Batteries and Energy Storage
+  category: Segment
+  naics:
+  - '33591'
+  summary: This segment makes batteries - from lead-acid starter batteries to lithium-ion cells and packs for electric vehicles, electronics and grid storage.
+  details:
+    what_it_is: Battery manufacturing (NAICS 33591), including cell production, module and pack assembly, and the related materials chain of cathodes, anodes, electrolytes and separators, some of which is classified elsewhere.
+    why_it_matters: Batteries are central to vehicle electrification, grid reliability, backup power for critical facilities, and defense systems. Their materials - lithium, nickel, cobalt, manganese and graphite - are critical minerals with concentrated global processing.
+    major_product_families:
+    - Lithium-ion cells, modules and packs
+    - Lead-acid batteries
+    - Primary (non-rechargeable) batteries
+    - Stationary and grid storage systems
+    - Battery management systems
+    value_chain:
+    - Mining and refining of battery minerals
+    - Cathode and anode active material production
+    - Electrode manufacturing, cell assembly and formation
+    - Module and pack assembly with battery management electronics
+    - Integration into vehicles, storage systems and devices
+    - Collection, reuse and recycling
+    key_uses:
+    - Electric vehicles
+    - Grid-scale and behind-the-meter storage
+    - Uninterruptible and backup power
+    - Consumer electronics and tools
+    - Defense and aerospace
+    trends:
+    - Rapid build-out of cell and pack manufacturing
+    - New chemistries such as lithium iron phosphate and solid-state research
+    - Domestic and allied sourcing of battery materials
+    - Recycling and second-life applications
+    sustainability: Battery production is energy-intensive and uses solvents and minerals with significant environmental and social footprints. Recycling, responsible sourcing and cleaner electricity in production are key levers.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - doe-critical-materials
+  - usgs-mcs
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:electrical-equipment
+  - CLASSIFIED_AS industry:33591
+  - PRODUCES_CATEGORY product:lithium-ion-batteries
+  - DEPENDS_ON_CATEGORY material:lithium
+  - DEPENDS_ON_CATEGORY material:nickel
+  - DEPENDS_ON_CATEGORY material:cobalt
+  - DEPENDS_ON_CATEGORY material:graphite
+  - DEPENDS_ON_CATEGORY material:manganese
+  - facility:battery-cell-plant
+  - SUPPLIES_CATEGORY segment:motor-vehicles-and-parts
+  - SUPPLIES_CATEGORY sector:energy
+  - guidance:critical-minerals-resilience
+  last_verified: 2026-12-19
+- slug: motor-vehicles-and-parts
+  name: Motor Vehicles and Parts
+  category: Segment
+  naics:
+  - '3361'
+  - '3362'
+  - '3363'
+  summary: This segment builds cars, trucks, bodies and trailers and the many tiers of parts that go into them.
+  details:
+    what_it_is: Motor vehicle manufacturing, motor vehicle bodies and trailers, and motor vehicle parts (NAICS 3361, 3362 and 3363).
+    why_it_matters: Motor vehicles move most people and freight, and emergency, utility and military fleets depend on them. The automotive supply chain is deep and tightly scheduled, so disruptions spread quickly, as the semiconductor shortages of recent years showed.
+    major_product_families:
+    - Passenger cars, SUVs, pickups and vans
+    - Heavy trucks and buses
+    - Truck bodies, trailers and recreational vehicles
+    - Engines, transmissions and electric drive units
+    - Electronics, sensors and wiring harnesses
+    - Brakes, steering, seats and stampings
+    value_chain:
+    - Steel, aluminum, plastics, glass and battery materials
+    - Tier 3 and Tier 2 parts and components
+    - Tier 1 systems and modules
+    - OEM body, paint and final assembly
+    - Dealers, fleets and aftermarket
+    - End-of-life recycling
+    key_uses:
+    - Personal mobility
+    - Freight and delivery
+    - Public transit and school buses
+    - Emergency and utility fleets
+    trends:
+    - Electrification and battery supply chain build-out
+    - Software-defined vehicles and over-the-air updates
+    - Driver assistance and automation
+    - Supply chain resilience and visibility into lower tiers
+    sustainability: Vehicle use dominates life-cycle emissions; manufacturing focuses on paint shop emissions, energy efficiency and recycling, while vehicle steel and aluminum are widely recovered at end of life.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - nhtsa
+  - iatf-16949
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:transportation-equipment
+  - CLASSIFIED_AS industry:3361
+  - CLASSIFIED_AS industry:3362
+  - CLASSIFIED_AS industry:3363
+  - PRODUCES_CATEGORY product:light-vehicles
+  - PRODUCES_CATEGORY product:heavy-trucks
+  - PRODUCES_CATEGORY product:ev-traction-systems
+  - PRODUCES_CATEGORY product:automotive-electronics-and-sensors
+  - DEPENDS_ON_CATEGORY product:semiconductors-in-manufacturing
+  - DEPENDS_ON_CATEGORY product:lithium-ion-batteries
+  - facility:vehicle-assembly-plant
+  - facility:automotive-parts-plant
+  - incident:automotive-chip-shortage-2021
+  - SUPPLIES_CATEGORY sector:transportation-systems
+  last_verified: 2026-12-19
+- slug: aerospace
+  name: Aerospace
+  category: Segment
+  naics:
+  - '3364'
+  summary: This segment makes aircraft, aircraft engines and parts, guided missiles, space vehicles and their propulsion systems.
+  details:
+    what_it_is: Aerospace product and parts manufacturing (NAICS 3364), from complete aircraft and engines to structures, avionics, landing gear, missiles and spacecraft.
+    why_it_matters: Aerospace serves commercial aviation, national defense and space. Products must meet rigorous certification and quality requirements, and the supply base for specialty alloys, forgings, castings and qualified parts is narrow, so disruptions and counterfeit or nonconforming parts are serious risks.
+    major_product_families:
+    - Commercial and military aircraft
+    - Turbofan and other aircraft engines
+    - Airframe structures and assemblies
+    - Avionics and flight controls
+    - Missiles, launch vehicles and spacecraft
+    value_chain:
+    - Titanium, nickel superalloys, aluminum and composites
+    - Forgings, castings and precision machined parts
+    - Subassemblies and systems
+    - Final assembly, integration and flight test
+    - Certification and delivery
+    - Maintenance, repair and overhaul
+    key_uses:
+    - Commercial air transport
+    - Defense aviation and missile systems
+    - Space launch and satellites
+    - Business and general aviation
+    trends:
+    - Additive manufacturing of engine and structural parts
+    - Digital engineering, model-based definition and digital twins
+    - Sustainable aviation fuels and new propulsion research
+    - Supply chain capacity and quality pressures
+    sustainability: Aircraft fuel burn dominates environmental impact; manufacturers pursue lighter structures, more efficient engines and lower-emission propulsion research, and manage composite and specialty-metal waste.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - faa-aircraft-cert
+  - as9100
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:transportation-equipment
+  - CLASSIFIED_AS industry:3364
+  - PRODUCES_CATEGORY product:aircraft-engines
+  - PRODUCES_CATEGORY product:aircraft-structures-and-airframes
+  - PRODUCES_CATEGORY product:avionics-and-flight-controls
+  - DEPENDS_ON_CATEGORY material:titanium
+  - DEPENDS_ON_CATEGORY material:carbon-fiber-composites
+  - DEPENDS_ON_CATEGORY product:forgings
+  - facility:aerospace-assembly-plant
+  - facility:aerospace-components-plant
+  - technology:additive-manufacturing
+  - SUPPLIES_CATEGORY sector:defense-industrial-base
+  - SUPPLIES_CATEGORY sector:transportation-systems
+  - threat:counterfeit-and-nonconforming-parts
+  last_verified: 2026-12-19
+- slug: rail-and-shipbuilding
+  name: Rail and Shipbuilding
+  category: Segment
+  naics:
+  - '3365'
+  - '3366'
+  - '3369'
+  summary: This segment builds locomotives, railcars, ships, naval vessels and boats, along with other transportation equipment such as military armored vehicles.
+  details:
+    what_it_is: Railroad rolling stock, ship and boat building and repair, and other transportation equipment (NAICS 3365, 3366 and 3369).
+    why_it_matters: Railcars and ships carry bulk freight and energy commodities, and shipyards build and maintain naval fleets. Shipyards and railcar plants are large, specialised and few in number, making their capacity and workforce strategically important.
+    major_product_families:
+    - Locomotives
+    - Freight and passenger railcars
+    - Naval vessels and commercial ships
+    - Barges, ferries and workboats
+    - Recreational boats
+    - Military armored vehicles and motorcycles
+    value_chain:
+    - Steel plate, castings, engines, electrical systems and electronics
+    - Fabrication of hull blocks or car bodies
+    - Outfitting and integration
+    - Testing and sea or track trials
+    - Maintenance, overhaul and modernisation
+    key_uses:
+    - Rail freight and passenger service
+    - Maritime commerce
+    - Naval defense
+    - Inland waterways
+    trends:
+    - Alternative-fuel and electrified propulsion
+    - Digital shipyard and modular construction
+    - Workforce development for skilled trades
+    - Maintenance backlogs and capacity investment
+    sustainability: Lower-emission locomotives and vessels, ballast and coating management, and steel recycling at ship and railcar end of life are the main topics.
+  sources:
+  - cisa-critical-manufacturing
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:transportation-equipment
+  - CLASSIFIED_AS industry:3365
+  - CLASSIFIED_AS industry:3366
+  - CLASSIFIED_AS industry:3369
+  - PRODUCES_CATEGORY product:locomotives-and-railcars
+  - PRODUCES_CATEGORY product:ships-and-naval-vessels
+  - DEPENDS_ON_CATEGORY product:structural-steel-and-plate
+  - DEPENDS_ON_CATEGORY product:reciprocating-engines
+  - facility:railcar-plant
+  - facility:shipyard
+  - SUPPLIES_CATEGORY sector:transportation-systems
+  - SUPPLIES_CATEGORY sector:defense-industrial-base
+  - safety:hot-work-and-welding
+  last_verified: 2026-12-19

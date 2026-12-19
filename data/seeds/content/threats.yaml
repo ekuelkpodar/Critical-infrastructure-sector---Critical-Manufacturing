@@ -1,0 +1,699 @@
+table: threat_categories
+items:
+  - slug: ransomware
+    name: Ransomware
+    category: Extortion and disruption
+    summary: Ransomware is malicious software that makes systems or data unusable, usually by encrypting them, so that criminals can demand payment. Many groups also steal data first and threaten to publish it. Manufacturers are frequent victims because downtime is costly and supply chains are tightly linked.
+    details:
+      business_consequences:
+        - Production stoppage when order, scheduling, MES or label printing systems are lost, even if machines themselves are unaffected
+        - Just-in-time and just-in-sequence supplier outages that cascade to OEM assembly plants and their other suppliers
+        - Loss of traceability and quality records needed to ship regulated parts
+        - Exposure of design data, customer information and employee records
+        - Recovery costs, contractual penalties, lost sales and reputational harm
+      defensive_principles:
+        - Assume business IT could be lost and design plant operations to continue, or to stop safely and in an orderly way, without it
+        - Limit how far an intrusion can spread through IT/OT separation, segmentation and least privilege
+        - Make recovery dependable through backups an intruder cannot reach, including controller programs and machine configurations
+        - Decide in advance who may isolate networks, stop lines or notify customers
+      prevention:
+        - Require multifactor authentication for remote access, email, supplier portals and privileged accounts
+        - Remediate known exploited vulnerabilities on internet-facing systems promptly
+        - Separate IT and OT networks and broker the data flows between them
+        - Reduce exposure to malicious email and web content and train staff to report it
+        - Limit administrative privileges and protect privileged credentials
+      detection:
+        - Centralise logs and alert on unusual authentication and administrative activity
+        - Monitor for unexpected large-scale file changes or outbound data transfers
+        - Watch the IT/OT boundary for traffic that does not match approved flows
+        - Use endpoint protection capable of flagging suspicious behaviour where operationally suitable
+      incident_response:
+        - Activate the incident response plan and establish clear leadership early
+        - Isolate affected systems while involving production, maintenance and safety staff in any decision that affects equipment
+        - Notify affected customers and suppliers through pre-agreed channels so they can plan around disruption
+        - Preserve evidence, engage legal, insurance and specialist responders, and report to CISA or the FBI
+      recovery:
+        - Restore from offline, tested backups in a prioritised order agreed beforehand, starting with systems needed to build and ship
+        - Rebuild or verify systems before reconnecting them
+        - Reset credentials that may have been exposed
+        - Restart lines under normal start-up, lockout/tagout and quality release procedures
+        - Review lessons learned and update plans
+      workforce_education:
+        - How to recognise and report suspicious messages and system behaviour
+        - What to do, and not do, when a ransom note or unusual lockout appears
+        - Manual and fallback procedures for production tracking, labelling, receiving and shipping
+      guidance:
+        - CISA StopRansomware Guide
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-61 incident response recommendations
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+    sources: [cisa-stopransomware, cisa-cpg, nist-sp-800-61, nist-ir-8183]
+    related:
+      - threat:phishing-and-social-engineering
+      - threat:it-ot-convergence-exposure
+      - threat:third-party-remote-access
+      - "MITIGATED_BY control:offline-backups"
+      - "MITIGATED_BY control:it-ot-separation"
+      - "MITIGATED_BY control:multifactor-authentication"
+      - "MITIGATED_BY control:incident-response-plans"
+      - "MITIGATED_BY control:restoration-testing"
+      - "MITIGATED_BY control:business-continuity"
+      - incident:norsk-hydro-ransomware-2019
+      - incident:honda-ransomware-2020
+      - incident:jaguar-land-rover-cyberattack-2025
+      - technology:erp
+      - technology:mes
+      - guidance:cyber-recovery-and-restoration
+    last_verified: 2026-12-19
+
+  - slug: it-ot-convergence-exposure
+    name: IT/OT convergence exposure
+    category: Access and exposure
+    summary: As factories connect machines, production systems, enterprise IT and cloud services, problems that start in business networks can reach the shop floor, and OT devices can become reachable from places they were never designed to face.
+    details:
+      business_consequences:
+        - Malware or intrusions spreading from office systems to engineering workstations, HMIs and controllers
+        - Precautionary shutdowns of plants when the boundary between IT and OT cannot be trusted
+        - Exposure of controllers or HMIs to the internet through misconfiguration or forgotten connections
+        - Disruption of integrated data flows that production planning and quality depend on
+      defensive_principles:
+        - Design connectivity deliberately, with defined zones and conduits rather than flat networks
+        - Broker data between IT and OT through a demilitarised zone instead of direct connections
+        - Prefer outbound-only and read-only data flows from OT
+        - Keep the ability to separate OT from IT quickly and still operate safely
+      prevention:
+        - Maintain an architecture diagram and an inventory of every IT/OT and OT/cloud connection
+        - Deny by default at the IT/OT boundary and allow only approved, documented flows
+        - Avoid exposing OT devices to the internet; check external exposure regularly
+        - Review integration and smart factory projects for security architecture before go-live
+      detection:
+        - Monitor traffic at the IT/OT boundary and within OT for unapproved protocols and connections
+        - Alert on new devices and on IT tools appearing in OT zones
+        - Compare actual flows against the documented architecture periodically
+      incident_response:
+        - Have a pre-approved procedure to isolate OT from IT, with production and safety staff involved
+        - Determine whether OT is affected before deciding whether to stop production
+        - Coordinate IT and OT responders under a single incident lead
+      recovery:
+        - Reconnect IT and OT in stages after verifying both sides
+        - Correct architectural weaknesses identified during the incident
+        - Update the inventory and diagrams to reflect the recovered state
+      workforce_education:
+        - Why engineering and maintenance staff should not create ad hoc connections between networks
+        - How integrators and project teams request new data flows
+        - Recognising signs that IT problems are affecting OT
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series (zones and conduits)
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+    sources: [nist-sp-800-82r3, isa-62443, cisa-cpg, nist-ir-8183]
+    related:
+      - threat:ransomware
+      - threat:cloud-and-saas-dependency
+      - "MITIGATED_BY control:it-ot-separation"
+      - "MITIGATED_BY control:network-segmentation"
+      - "MITIGATED_BY control:controlled-communication"
+      - "MITIGATED_BY control:industrial-network-monitoring"
+      - incident:norsk-hydro-ransomware-2019
+      - incident:german-steel-mill-2014
+      - technology:smart-factory-integration
+      - technology:edge-computing
+      - technology:industrial-networks
+    last_verified: 2026-12-19
+
+  - slug: third-party-remote-access
+    name: Third-party and remote access risk
+    category: Access and exposure
+    summary: Machine builders, robot and CNC vendors, integrators, maintenance contractors and suppliers often need remote access to plant equipment. Poorly governed access can give unauthorised parties a path into production systems.
+    details:
+      business_consequences:
+        - Unauthorised access to controllers, robots or engineering workstations through vendor connections
+        - Compromise of a service provider affecting many of its manufacturing customers at once
+        - Changes made remotely without the knowledge of on-site staff
+        - Difficulty proving who did what during an investigation
+      defensive_principles:
+        - Provide one managed, monitored path for remote access instead of many vendor-specific ones
+        - Grant access only when needed, for a defined purpose and duration
+        - Hold third parties to written security expectations
+        - Keep on-site staff informed and in control of remote work on equipment
+      prevention:
+        - Require individual accounts and multifactor authentication for every remote user
+        - Use approval workflows and time-limited access for vendor sessions
+        - Discover and remove unmanaged modems, cellular gateways and remote tools embedded in equipment
+        - Include security requirements in purchase and service contracts
+      detection:
+        - Log and review remote sessions, especially to engineering and safety systems
+        - Alert on remote connections outside approved windows or from unusual locations
+        - Compare third-party account lists with active contracts regularly
+      incident_response:
+        - Be able to disable a vendor's access immediately
+        - Contact the vendor through known channels to establish whether their environment is affected
+        - Check equipment the vendor could reach for unauthorised changes
+      recovery:
+        - Restore affected configurations from known-good backups
+        - Re-establish vendor access only after controls are confirmed
+        - Update contracts and access procedures based on lessons learned
+      workforce_education:
+        - Procedures for approving and supervising vendor sessions
+        - Why staff should not install remote access tools on plant computers
+        - How to verify that a caller claiming to be a vendor is genuine
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-161 cybersecurity supply chain risk management
+    sources: [nist-sp-800-82r3, cisa-cpg, nist-sp-800-161]
+    related:
+      - threat:software-supply-chain-compromise
+      - threat:unauthorized-control-changes
+      - "MITIGATED_BY control:secure-remote-access-architecture"
+      - "MITIGATED_BY control:remote-access-governance"
+      - "MITIGATED_BY control:multifactor-authentication"
+      - "MITIGATED_BY control:supplier-governance"
+      - incident:toyota-supplier-cyberattack-2022
+      - technology:remote-access-systems
+      - technology:industrial-robots-and-cobots
+      - guidance:visitor-and-contractor-management
+    last_verified: 2026-12-19
+
+  - slug: software-supply-chain-compromise
+    name: Software and firmware supply chain compromise
+    category: Supply chain
+    summary: Software, firmware, libraries, updates and engineering tools can be tampered with, or contain hidden weaknesses, before they reach a manufacturer. Because plants rely on many vendors, a single compromised product can affect many sites.
+    details:
+      business_consequences:
+        - Malicious or vulnerable code introduced into engineering tools, HMIs, controllers or business applications
+        - Widespread impact when a common software or update service is affected
+        - Embedded product risk when compromised components end up in vehicles, machinery or electrical equipment that manufacturers sell
+        - Costly investigation and remediation across many systems
+      defensive_principles:
+        - Know what software and firmware you run and where it came from
+        - Buy from suppliers that follow secure development practices
+        - Verify before installing, and test before deploying to production
+        - Plan for rapid response when a supplier announces a problem
+      prevention:
+        - Request software bills of materials and security information from suppliers
+        - Obtain software and updates only from authenticated vendor sources and verify signatures or hashes
+        - Maintain approved software lists for each class of system
+        - Include secure development and vulnerability disclosure expectations in contracts
+      detection:
+        - Track vendor advisories and CISA alerts for products in the inventory
+        - Monitor for unexpected behaviour after updates
+        - Compare installed software and firmware against approved baselines
+      incident_response:
+        - Identify every location where an affected product is installed
+        - Follow vendor and CISA guidance, coordinating with operations before changing plant systems
+        - Notify downstream customers if products you supply could be affected
+      recovery:
+        - Restore trusted versions from verified sources
+        - Validate equipment behaviour before returning to production
+        - Review supplier relationships and requirements
+      workforce_education:
+        - Why software must come from approved sources
+        - How engineers verify downloads and updates
+        - Recognising unusual update prompts or tools
+      guidance:
+        - NIST SP 800-161 Rev. 1 cybersecurity supply chain risk management
+        - CISA software bill of materials resources
+        - CISA Secure by Design principles
+    sources: [nist-sp-800-161, cisa-sbom, cisa-secure-by-design]
+    related:
+      - threat:third-party-remote-access
+      - threat:counterfeit-and-nonconforming-parts
+      - "MITIGATED_BY control:approved-software-management"
+      - "MITIGATED_BY control:tested-software-updates"
+      - "MITIGATED_BY control:supplier-governance"
+      - "MITIGATED_BY control:application-allowlisting"
+      - technology:cad-cam-cae
+      - technology:iiot-sensors
+      - "GUIDED_BY regulation:cisa-secure-by-design"
+    last_verified: 2026-12-19
+
+  - slug: phishing-and-social-engineering
+    name: Phishing and social engineering
+    category: Human factors
+    summary: Phishing and social engineering trick people into revealing credentials, approving fraudulent payments, opening malicious files or granting access. Increasingly convincing messages, voice and video impersonation, including AI-generated content, make these schemes harder to spot.
+    details:
+      business_consequences:
+        - Stolen credentials used to access email, ERP, supplier portals or remote access
+        - Fraudulent changes to supplier bank details or payment instructions
+        - Initial access for ransomware and data theft
+        - Loss of trust between OEMs and suppliers when impersonation succeeds
+      defensive_principles:
+        - Make secure behaviour easy and reporting quick and blame-free
+        - Combine technical filters with verification procedures for sensitive requests
+        - Protect accounts so stolen passwords alone are not enough
+      prevention:
+        - Use email filtering, link protection and attachment controls
+        - Require phishing-resistant multifactor authentication where possible
+        - Verify payment and bank detail changes through an independent, known contact
+        - Limit the information about staff and systems published externally
+      detection:
+        - Provide a simple button or address for reporting suspicious messages
+        - Alert on unusual sign-ins and mailbox rule changes
+        - Monitor for look-alike domains impersonating the company or its customers
+      incident_response:
+        - Reset compromised credentials and revoke active sessions
+        - Search for and remove similar messages across mailboxes
+        - Warn partners if your identity was used to target them
+      recovery:
+        - Review account activity for follow-on access
+        - Recover or stop fraudulent payments through banking channels quickly
+        - Share lessons learned in awareness training
+      workforce_education:
+        - Recognising pressure tactics, unusual requests and impersonation
+        - Verifying requests from executives, customers and suppliers
+        - Special attention for purchasing, finance, HR and engineering staff with access to valuable information
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0
+    sources: [cisa-cpg, nist-csf-2]
+    related:
+      - threat:ransomware
+      - threat:intellectual-property-theft
+      - "MITIGATED_BY control:security-training"
+      - "MITIGATED_BY control:multifactor-authentication"
+      - "MITIGATED_BY control:incident-escalation"
+      - technology:industrial-ai
+      - guidance:security-awareness-physical
+    last_verified: 2026-12-19
+
+  - slug: insider-threat
+    name: Insider threat
+    category: Human factors
+    summary: Insider threats come from people with legitimate access, such as employees, contractors or partners, who misuse it deliberately or cause harm through error or negligence.
+    details:
+      business_consequences:
+        - Theft of designs, part programs, process recipes or customer data
+        - Sabotage of machines, programs or quality records
+        - Accidental misconfiguration causing downtime or quality escapes
+        - Legal and export-control consequences if controlled data is mishandled
+      defensive_principles:
+        - Give people the access their role needs and no more
+        - Combine HR, security, IT and OT perspectives in a coordinated insider risk programme
+        - Respect privacy and fairness while monitoring sensitive activities
+      prevention:
+        - Apply least privilege and separation of duties for critical changes
+        - Remove access promptly when people change roles or leave
+        - Control removable media and personal devices in sensitive areas
+        - Physically secure engineering rooms, server rooms and export-controlled areas
+      detection:
+        - Monitor large or unusual data downloads from PLM and file shares
+        - Review changes to controller programs, recipes and quality records against approved changes
+        - Encourage staff to raise concerns through confidential channels
+      incident_response:
+        - Involve HR and legal early and preserve evidence carefully
+        - Suspend access in a coordinated way when warranted
+        - Assess which systems and data the person could reach
+      recovery:
+        - Restore affected programs and records from verified backups
+        - Strengthen controls revealed as weak
+        - Support affected staff and teams
+      workforce_education:
+        - Responsibilities for protecting proprietary and controlled information
+        - How and where to report concerns
+        - Why access rules and change procedures exist
+      guidance:
+        - CISA insider threat mitigation resources
+        - NIST SP 800-171 (personnel security and access control families)
+        - NIST Cybersecurity Framework 2.0
+    sources: [cisa-critical-manufacturing, nist-sp-800-171, nist-csf-2]
+    related:
+      - threat:intellectual-property-theft
+      - threat:unauthorized-control-changes
+      - "MITIGATED_BY control:least-privilege"
+      - "MITIGATED_BY control:account-lifecycle-management"
+      - "MITIGATED_BY control:behavioral-analytics"
+      - "MITIGATED_BY control:periodic-access-reviews"
+      - technology:plm
+      - guidance:insider-risk-programs
+      - guidance:export-controlled-areas
+    last_verified: 2026-12-19
+
+  - slug: intellectual-property-theft
+    name: Intellectual property theft and industrial espionage
+    category: Information theft
+    summary: Manufacturers hold valuable designs, process know-how, part programs, supplier pricing and defense-related technical data. Criminals, competitors and state-sponsored actors may try to steal it through cyber intrusion, insiders or supply chain partners.
+    details:
+      business_consequences:
+        - Loss of competitive advantage when designs or process recipes are copied
+        - Counterfeit products appearing in the market
+        - Contract, export-control and CMMC consequences when controlled unclassified or export-controlled data is exposed
+        - Long-term damage that may not be noticed until much later
+      defensive_principles:
+        - Identify and classify your most valuable information and where it lives
+        - Protect it wherever it flows, including to suppliers and customers
+        - Assume patient, well-resourced adversaries and monitor accordingly
+      prevention:
+        - Apply access controls by programme, role and export status
+        - Protect engineering workstations and PLM systems with strong authentication and hardening
+        - Implement NIST SP 800-171 requirements where controlled unclassified information is handled
+        - Share data with partners through controlled, logged channels
+      detection:
+        - Monitor for unusual data volumes, destinations or access times
+        - Watch for persistent, low-profile intrusions through centralised logging and threat information
+        - Track where sensitive files are copied or shared
+      incident_response:
+        - Determine what was accessed and by whom
+        - Meet contractual and regulatory reporting obligations, including for defense contracts
+        - Engage law enforcement where appropriate
+      recovery:
+        - Remove intruder access and reset credentials
+        - Reassess classification and controls for affected data
+        - Inform affected partners where their data was involved
+      workforce_education:
+        - Handling of proprietary, controlled unclassified and export-controlled data
+        - Risks of oversharing at conferences, on social media and with unknown contacts
+        - Secure collaboration practices with suppliers
+      guidance:
+        - NIST SP 800-171
+        - Cybersecurity Maturity Model Certification (CMMC) program
+        - Export Administration Regulations and ITAR (for controlled technical data)
+    sources: [nist-sp-800-171, dod-cmmc, bis-ear, ddtc-itar]
+    related:
+      - threat:insider-threat
+      - threat:phishing-and-social-engineering
+      - "MITIGATED_BY control:least-privilege"
+      - "MITIGATED_BY control:centralized-security-logging"
+      - "MITIGATED_BY control:behavioral-analytics"
+      - "MITIGATED_BY control:regulatory-awareness"
+      - technology:plm
+      - technology:cad-cam-cae
+      - technology:cnc-controllers
+      - "GUIDED_BY regulation:nist-sp-800-171"
+      - "GUIDED_BY regulation:cmmc"
+      - guidance:intellectual-property-protection
+    last_verified: 2026-12-19
+
+  - slug: legacy-and-unsupported-systems
+    name: Legacy and unsupported systems
+    category: Technology and lifecycle
+    summary: Factories commonly run machines, controllers, HMIs and CNC systems for decades, long after their operating systems and software stop receiving security updates. These legacy systems are hard to protect and hard to replace.
+    details:
+      business_consequences:
+        - Known weaknesses that cannot be fixed by patching
+        - Machines that fail or cannot be restored because spare parts, software or skills are no longer available
+        - Disproportionate impact when a common, outdated platform is affected by malware
+        - Capital costs and downtime when emergency replacement becomes unavoidable
+      defensive_principles:
+        - Know which systems are past support and what they do
+        - Compensate for what cannot be patched with isolation, monitoring and strict access
+        - Plan replacement as part of the capital and lifecycle programme rather than waiting for failure
+      prevention:
+        - Record support status and end-of-life dates in the asset inventory
+        - Isolate legacy systems in tightly restricted zones with minimal connectivity
+        - Disable unused services, ports and removable media
+        - Keep verified backups, images and spare hardware for critical legacy equipment
+      detection:
+        - Monitor network traffic to and from legacy systems closely
+        - Alert on new connections or file transfers involving legacy assets
+        - Inspect removable media before use on older machines
+      incident_response:
+        - Have a recovery plan for each critical legacy system, including spare hardware
+        - Coordinate with machine builders or specialist support providers
+        - Isolate affected systems while maintaining safe machine states
+      recovery:
+        - Restore from verified images and program backups
+        - Use the incident to prioritise modernisation
+        - Update compensating controls
+      workforce_education:
+        - Why older machines need special care with USB drives and laptops
+        - How to report unusual behaviour on legacy equipment
+        - Retaining knowledge of how legacy systems are configured and restored
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - ISA/IEC 62443 series
+    sources: [nist-sp-800-82r3, cisa-cpg, isa-62443]
+    related:
+      - threat:it-ot-convergence-exposure
+      - "MITIGATED_BY control:technology-lifecycle-management"
+      - "MITIGATED_BY control:network-segmentation"
+      - "MITIGATED_BY control:risk-based-patch-management"
+      - "MITIGATED_BY control:secure-backups"
+      - technology:cnc-controllers
+      - technology:hmi
+      - technology:plc
+      - guidance:long-lead-time-equipment-spares
+    last_verified: 2026-12-19
+
+  - slug: counterfeit-and-nonconforming-parts
+    name: Counterfeit and nonconforming parts
+    category: Supply chain
+    summary: Counterfeit, falsely certified or nonconforming parts and materials can enter supply chains through unauthorised distributors, falsified records or compromised quality data, with consequences for product safety, reliability and compliance.
+    details:
+      business_consequences:
+        - Quality escapes and field failures in vehicles, aircraft, machinery or electrical equipment
+        - Recalls, warranty costs and regulatory scrutiny
+        - Counterfeit electronic components or controllers that may behave unpredictably or contain hidden functions
+        - Loss of customer trust and certification standing
+      defensive_principles:
+        - Buy from authorised sources and qualified suppliers
+        - Trust but verify supplier certificates and records
+        - Keep traceability from raw material to finished product
+      prevention:
+        - Maintain approved supplier lists and source critical parts from original manufacturers or authorised distributors
+        - Verify material certificates and inspection results, with independent testing where risk warrants
+        - Protect quality and traceability systems from unauthorised changes
+        - Flow quality and counterfeit-avoidance requirements down to sub-tier suppliers
+      detection:
+        - Inspect incoming parts and materials according to risk
+        - Analyse trends in failures, test results and supplier performance
+        - Watch for inconsistencies in documentation, markings and packaging
+      incident_response:
+        - Quarantine suspect inventory and trace where affected parts went
+        - Notify customers and authorities as required by contracts and regulations
+        - Work with suppliers to determine root cause
+      recovery:
+        - Replace or rework affected products
+        - Strengthen supplier qualification and inspection
+        - Update risk assessments for similar parts
+      workforce_education:
+        - Recognising signs of counterfeit or nonconforming parts
+        - Importance of accurate records and escalating doubts
+        - Purchasing practices that avoid unauthorised sources
+      guidance:
+        - AS9100 aerospace quality management (summarised)
+        - IATF 16949 automotive quality management (summarised)
+        - NIST SP 800-161 Rev. 1 cybersecurity supply chain risk management
+    sources: [as9100, iatf-16949, nist-sp-800-161]
+    related:
+      - threat:software-supply-chain-compromise
+      - "MITIGATED_BY control:supplier-governance"
+      - "MITIGATED_BY control:configuration-management"
+      - "MITIGATED_BY control:least-privilege"
+      - technology:quality-management-systems
+      - technology:machine-vision
+      - guidance:supplier-risk-management
+      - "GUIDED_BY regulation:as9100"
+      - "GUIDED_BY regulation:iatf-16949"
+    last_verified: 2026-12-19
+
+  - slug: unauthorized-control-changes
+    name: Unauthorized or unsafe control changes
+    category: Integrity
+    summary: Changes to PLC logic, robot programs, CNC part programs, recipes, setpoints or safety settings made without authorisation or proper review, whether by error, shortcut or malice, can cause downtime, defects, equipment damage or injury.
+    details:
+      business_consequences:
+        - Unexpected machine behaviour, crashes or equipment damage
+        - Quality escapes when process parameters or inspection limits drift from approved values
+        - Safety risk if interlocks or safeguards are altered
+        - Long investigations when no reliable record of changes exists
+      defensive_principles:
+        - Every change to control logic and parameters follows a controlled, documented process
+        - Know what is running and be able to compare it with what was approved
+        - Keep safety functions independent and protected from routine changes
+      prevention:
+        - Route changes through engineering change management with production and safety review
+        - Restrict programming rights and engineering tool access to authorised people and workstations
+        - Use controller protection features such as key switches and passwords where available
+        - Maintain version control and offline backups of programs and configurations
+      detection:
+        - Compare running programs and configurations periodically with approved baselines
+        - Monitor networks for program downloads and configuration changes
+        - Track unexplained shifts in quality, cycle time or alarm behaviour
+      incident_response:
+        - Place affected equipment in a safe state and investigate before restarting
+        - Identify who made the change, when and from where
+        - Treat unexplained changes as potential security incidents
+      recovery:
+        - Restore approved versions and verify machine and safety behaviour
+        - Quarantine and inspect product made during the affected period
+        - Strengthen change controls and access as needed
+      workforce_education:
+        - Why shortcuts in change procedures are dangerous
+        - Never bypass or alter safeguarding
+        - How to report unexpected machine behaviour
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - ISO 13849 and IEC 62061 functional safety of machinery
+    sources: [nist-sp-800-82r3, isa-62443, iec-62061-iso-13849]
+    related:
+      - threat:insider-threat
+      - threat:physical-and-cyber-physical-sabotage
+      - "MITIGATED_BY control:engineering-change-management"
+      - "MITIGATED_BY control:configuration-management"
+      - "MITIGATED_BY control:privileged-access-management"
+      - "MITIGATED_BY control:industrial-anomaly-detection"
+      - "MITIGATED_BY control:safety-system-independence"
+      - technology:plc
+      - technology:cnc-controllers
+      - technology:industrial-robots-and-cobots
+      - safety:functional-safety-of-machinery
+    last_verified: 2026-12-19
+
+  - slug: cloud-and-saas-dependency
+    name: Cloud and SaaS dependency
+    category: Availability
+    summary: Manufacturers increasingly rely on cloud and software-as-a-service platforms for ERP, MES, supplier portals, engineering tools, analytics and machine monitoring. Outages, misconfiguration or compromise of these services can disrupt operations.
+    details:
+      business_consequences:
+        - Inability to receive orders, release schedules or ship when cloud services are unavailable
+        - Machines or connected tools that stop working if they depend on cloud licensing or connectivity
+        - Data exposure through misconfigured cloud storage or accounts
+        - Concentration risk when many suppliers and customers depend on the same provider
+      defensive_principles:
+        - Understand which production processes depend on which external services
+        - Share security responsibilities clearly with providers
+        - Ensure plants can operate, or stop safely, during service outages
+      prevention:
+        - Assess providers' security and resilience before adoption and periodically
+        - Require multifactor authentication and secure configuration of cloud accounts
+        - Design local fallback for production-critical functions
+        - Keep exports or backups of essential data under your control
+      detection:
+        - Monitor service health and provider notifications
+        - Log and review cloud administrative activity
+        - Check regularly for misconfigured storage or public exposure
+      incident_response:
+        - Activate fallback procedures for affected processes
+        - Coordinate with providers on status and recovery
+        - Communicate with customers and suppliers about impacts
+      recovery:
+        - Reconcile data captured manually during outages
+        - Review provider performance and contracts
+        - Improve local resilience where gaps were found
+      workforce_education:
+        - Manual procedures when cloud systems are down
+        - Secure use of cloud and collaboration tools
+        - Not using unapproved cloud services for company data
+      guidance:
+        - NIST Cybersecurity Framework 2.0
+        - ISO 22301 business continuity (summarised)
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [nist-csf-2, iso-22301, cisa-cpg]
+    related:
+      - threat:it-ot-convergence-exposure
+      - threat:denial-of-service
+      - "MITIGATED_BY control:supplier-governance"
+      - "MITIGATED_BY control:business-continuity"
+      - "MITIGATED_BY control:secure-configuration-management"
+      - technology:erp
+      - technology:smart-factory-integration
+      - technology:predictive-maintenance
+      - guidance:business-continuity-planning
+    last_verified: 2026-12-19
+
+  - slug: denial-of-service
+    name: Denial of service and loss of availability
+    category: Availability
+    summary: Denial of service covers events that make networks, systems or services unavailable, whether caused by deliberate traffic floods, malware, network storms, misconfiguration or failures of supporting infrastructure.
+    details:
+      business_consequences:
+        - Loss of communication between controllers, HMIs and supervisory systems, stopping lines
+        - Unavailability of supplier portals, EDI or websites that partners depend on
+        - Machines entering fault or safe-stop states due to network disruption
+        - Missed deliveries and penalties in just-in-time supply chains
+      defensive_principles:
+        - Build resilience and redundancy into critical networks and services
+        - Contain disruptions within zones so they do not spread plant-wide
+        - Plan how operations continue when communication is lost
+      prevention:
+        - Segment networks and limit broadcast domains on industrial networks
+        - Use redundant network paths and power for critical systems
+        - Work with internet and cloud providers on protection for public-facing services
+        - Test network changes before applying them to production
+      detection:
+        - Monitor network performance and error rates on industrial networks
+        - Alert on unusual traffic volumes or patterns
+        - Track availability of critical services
+      incident_response:
+        - Isolate the source of disruptive traffic where possible
+        - Coordinate with providers for external attacks
+        - Bring equipment to a safe state if control communication is lost
+      recovery:
+        - Restore services in priority order
+        - Verify machine and line status before restart
+        - Address root causes such as misconfiguration or capacity limits
+      workforce_education:
+        - Recognising symptoms of network disruption on the shop floor
+        - Escalation routes for network problems affecting production
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - ISA/IEC 62443 series
+    sources: [nist-sp-800-82r3, cisa-cpg, isa-62443]
+    related:
+      - threat:cloud-and-saas-dependency
+      - "MITIGATED_BY control:network-segmentation"
+      - "MITIGATED_BY control:industrial-network-monitoring"
+      - "MITIGATED_BY control:business-continuity"
+      - technology:industrial-networks
+      - technology:scada
+      - technology:private-5g
+    last_verified: 2026-12-19
+
+  - slug: physical-and-cyber-physical-sabotage
+    name: Physical and cyber-physical sabotage
+    category: Cyber-physical
+    summary: Cyber-physical threats are those in which digital means affect physical equipment, or physical access is used to tamper with digital systems. In manufacturing, such events could damage machines, furnaces or products and endanger people.
+    details:
+      business_consequences:
+        - Damage to high-value, long-lead-time equipment such as furnaces, presses, rolling mills or test cells
+        - Injuries if machines move or processes behave unexpectedly
+        - Extended outages while equipment is repaired or replaced
+        - Theft or tampering with equipment, tooling or controlled materials
+      defensive_principles:
+        - Engineer protection in layers, so that safety does not depend on a single system
+        - Keep safety functions independent of basic control and business networks
+        - Integrate physical security, cybersecurity and safety programmes
+      prevention:
+        - Protect control rooms, engineering rooms, network closets and controller cabinets physically
+        - Keep safety systems and hard-wired protections independent and protected
+        - Control physical and remote access to systems capable of affecting equipment
+        - Include cyber scenarios in hazard and risk assessments
+      detection:
+        - Monitor for unexpected changes in machine behaviour or process conditions
+        - Use physical intrusion detection and access logs for sensitive areas
+        - Correlate physical and cyber security events
+      incident_response:
+        - Bring equipment to a safe state and protect people first
+        - Involve safety, engineering, security and, where needed, emergency services and law enforcement
+        - Preserve physical and digital evidence
+      recovery:
+        - Inspect and verify equipment before restart
+        - Restore control and safety configurations from verified sources
+        - Strengthen physical and cyber protections identified as weak
+      workforce_education:
+        - Reporting suspicious people, objects or equipment behaviour
+        - Protecting access badges, keys and credentials
+        - Understanding how safety systems protect against unexpected events
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - ISO 13849 and IEC 62061 functional safety of machinery
+        - CISA Critical Manufacturing Sector resources
+    sources: [nist-sp-800-82r3, iec-62061-iso-13849, cisa-critical-manufacturing]
+    related:
+      - threat:unauthorized-control-changes
+      - threat:insider-threat
+      - "MITIGATED_BY control:safety-system-independence"
+      - "MITIGATED_BY control:human-oversight"
+      - "MITIGATED_BY control:cyber-process-safety-coordination"
+      - "MITIGATED_BY control:safe-operational-recovery"
+      - incident:german-steel-mill-2014
+      - technology:safety-plc-and-machine-safety-systems
+      - technology:distributed-control-system
+      - guidance:protecting-high-value-equipment
+      - guidance:perimeter-and-access-control
+    last_verified: 2026-12-19

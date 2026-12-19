@@ -1,0 +1,1721 @@
+# NAICS 2022 hierarchy for the four Critical Manufacturing subsectors (CISA Sector 04):
+# 331 Primary Metal, 333 Machinery, 335 Electrical Equipment, Appliance, and Component, and
+# 336 Transportation Equipment Manufacturing.
+# Codes and titles checked on 2026-12-19 against the official "2-6 digit 2022 Codes" file
+# published at https://www.census.gov/naics/ . Descriptions and examples are editorial summaries,
+# not the official NAICS definitions.
+system: NAICS2022
+source: census-naics
+last_verified: 2026-12-19
+industries:
+- code: "331"
+  title: Primary Metal Manufacturing
+  level: 3
+  parent: null
+  description: Establishments that smelt and refine metals from ore or scrap, make alloys, roll, draw and extrude metal, and cast metal parts in foundries. Primary metals are the starting material for most of the machinery, electrical equipment and vehicles made in the rest of the Critical Manufacturing Sector.
+  examples:
+  - Steel mills
+  - Aluminum smelting and rolling
+  - Copper wire and rod
+  - Nonferrous metal refining
+  - Iron, steel and aluminum castings
+- code: "3311"
+  title: Iron and Steel Mills and Ferroalloy Manufacturing
+  level: 4
+  parent: "331"
+  description: Plants that make iron and steel, either from iron ore in blast furnaces or by melting scrap and other iron units in electric furnaces, and that make ferroalloys used to give steel its properties.
+  examples:
+  - Integrated steel mills
+  - Electric arc furnace steel mills
+  - Hot-rolled and cold-rolled steel
+  - Ferroalloys such as ferromanganese
+  - Pig iron
+- code: "33111"
+  title: Iron and Steel Mills and Ferroalloy Manufacturing
+  level: 5
+  parent: "3311"
+  description: Plants that make iron and steel, either from iron ore in blast furnaces or by melting scrap and other iron units in electric furnaces, and that make ferroalloys used to give steel its properties.
+  examples:
+  - Integrated steel mills
+  - Electric arc furnace steel mills
+  - Hot-rolled and cold-rolled steel
+  - Ferroalloys such as ferromanganese
+  - Pig iron
+- code: "331110"
+  title: Iron and Steel Mills and Ferroalloy Manufacturing
+  level: 6
+  parent: "33111"
+  description: Plants that make iron and steel, either from iron ore in blast furnaces or by melting scrap and other iron units in electric furnaces, and that make ferroalloys used to give steel its properties.
+  examples:
+  - Integrated steel mills
+  - Electric arc furnace steel mills
+  - Hot-rolled and cold-rolled steel
+  - Ferroalloys such as ferromanganese
+  - Pig iron
+- code: "3312"
+  title: Steel Product Manufacturing from Purchased Steel
+  level: 4
+  parent: "331"
+  description: Establishments that buy steel made elsewhere and shape it further into pipe, tube, rolled shapes or wire.
+  examples:
+  - Welded and seamless pipe from purchased steel
+  - Cold-rolled strip
+  - Cold-drawn bars
+  - Steel wire
+- code: "33121"
+  title: Iron and Steel Pipe and Tube Manufacturing from Purchased Steel
+  level: 5
+  parent: "3312"
+  description: Plants that form purchased steel into pipe and tube, typically by welding formed strip or piercing solid rounds.
+  examples:
+  - Line pipe
+  - Structural tubing
+  - Mechanical tubing
+  - Oil country tubular goods
+  - Conduit
+- code: "331210"
+  title: Iron and Steel Pipe and Tube Manufacturing from Purchased Steel
+  level: 6
+  parent: "33121"
+  description: Plants that form purchased steel into pipe and tube, typically by welding formed strip or piercing solid rounds.
+  examples:
+  - Line pipe
+  - Structural tubing
+  - Mechanical tubing
+  - Oil country tubular goods
+  - Conduit
+- code: "33122"
+  title: Rolling and Drawing of Purchased Steel
+  level: 5
+  parent: "3312"
+  description: Establishments that roll or draw purchased steel into thinner, more precise shapes or into wire.
+  examples:
+  - Cold-rolled sheet and strip
+  - Cold-finished bars
+  - Steel wire
+  - Wire products
+- code: "331221"
+  title: Rolled Steel Shape Manufacturing
+  level: 6
+  parent: "33122"
+  description: Plants that cold-roll purchased steel into flat products or shapes with tighter tolerances and better surface finish.
+  examples:
+  - Cold-rolled sheet and strip
+  - Cold-finished steel bars
+  - Precision flat-rolled steel
+- code: "331222"
+  title: Steel Wire Drawing
+  level: 6
+  parent: "33122"
+  description: Plants that draw purchased steel rod through dies to make wire, often turning it into products such as strand or fencing.
+  examples:
+  - Steel wire
+  - Wire rope and strand
+  - Fencing wire
+  - Spring wire
+  - Tire bead wire
+- code: "3313"
+  title: Alumina and Aluminum Production and Processing
+  level: 4
+  parent: "331"
+  description: Establishments that refine alumina, smelt primary aluminum, recover aluminum from scrap, and roll, draw or extrude aluminum into semi-finished products.
+  examples:
+  - Alumina refining
+  - Primary aluminum smelting
+  - Secondary (recycled) aluminum
+  - Aluminum sheet and foil
+  - Aluminum extrusions
+- code: "33131"
+  title: Alumina and Aluminum Production and Processing
+  level: 5
+  parent: "3313"
+  description: Establishments that refine alumina, smelt primary aluminum, recover aluminum from scrap, and roll, draw or extrude aluminum into semi-finished products.
+  examples:
+  - Alumina refining
+  - Primary aluminum smelting
+  - Secondary (recycled) aluminum
+  - Aluminum sheet and foil
+  - Aluminum extrusions
+- code: "331313"
+  title: Alumina Refining and Primary Aluminum Production
+  level: 6
+  parent: "33131"
+  description: Plants that refine bauxite into alumina and smelt alumina into primary aluminum by electrolysis, an electricity-intensive process.
+  examples:
+  - Alumina
+  - Primary aluminum ingot
+  - Aluminum billet and slab from primary metal
+- code: "331314"
+  title: Secondary Smelting and Alloying of Aluminum
+  level: 6
+  parent: "33131"
+  description: Plants that melt aluminum scrap and dross and alloy it to make secondary aluminum for casting or further processing.
+  examples:
+  - Secondary aluminum ingot
+  - Aluminum alloys from scrap
+  - Molten aluminum supplied to foundries
+- code: "331315"
+  title: Aluminum Sheet, Plate, and Foil Manufacturing
+  level: 6
+  parent: "33131"
+  description: Mills that roll aluminum into flat products, from thick plate to thin foil.
+  examples:
+  - Aluminum plate
+  - Aluminum sheet
+  - Can stock
+  - Aluminum foil
+- code: "331318"
+  title: Other Aluminum Rolling, Drawing, and Extruding
+  level: 6
+  parent: "33131"
+  description: Establishments that extrude, draw or roll aluminum into shapes other than flat products, and make aluminum wire and rod.
+  examples:
+  - Aluminum extrusions
+  - Aluminum rod and bar
+  - Aluminum tube
+  - Aluminum wire and cable
+- code: "3314"
+  title: Nonferrous Metal (except Aluminum) Production and Processing
+  level: 4
+  parent: "331"
+  description: Establishments that smelt, refine, recover, roll, draw, extrude and alloy nonferrous metals other than aluminum, such as copper, nickel, titanium, zinc and precious metals.
+  examples:
+  - Copper refining
+  - Copper wire and tube
+  - Nickel and titanium mill products
+  - Precious metal refining
+  - Secondary nonferrous smelting
+- code: "33141"
+  title: Nonferrous Metal (except Aluminum) Smelting and Refining
+  level: 5
+  parent: "3314"
+  description: Plants that smelt and refine nonferrous metals other than aluminum from ore, concentrate or other primary materials.
+  examples:
+  - Copper smelting and refining
+  - Zinc and lead refining
+  - Precious metal refining
+  - Nickel and cobalt refining
+- code: "331410"
+  title: Nonferrous Metal (except Aluminum) Smelting and Refining
+  level: 6
+  parent: "33141"
+  description: Plants that smelt and refine nonferrous metals other than aluminum from ore, concentrate or other primary materials.
+  examples:
+  - Copper smelting and refining
+  - Zinc and lead refining
+  - Precious metal refining
+  - Nickel and cobalt refining
+- code: "33142"
+  title: Copper Rolling, Drawing, Extruding, and Alloying
+  level: 5
+  parent: "3314"
+  description: Establishments that roll, draw, extrude and alloy copper, including making copper wire from purchased rod.
+  examples:
+  - Copper rod and wire
+  - Copper tube
+  - Brass and bronze mill products
+  - Copper sheet and strip
+- code: "331420"
+  title: Copper Rolling, Drawing, Extruding, and Alloying
+  level: 6
+  parent: "33142"
+  description: Establishments that roll, draw, extrude and alloy copper, including making copper wire from purchased rod.
+  examples:
+  - Copper rod and wire
+  - Copper tube
+  - Brass and bronze mill products
+  - Copper sheet and strip
+- code: "33149"
+  title: Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, Extruding, and Alloying
+  level: 5
+  parent: "3314"
+  description: Establishments that roll, draw, extrude, alloy and recover nonferrous metals other than copper and aluminum.
+  examples:
+  - Titanium mill products
+  - Nickel alloy mill products
+  - Precious metal sheet and wire
+  - Secondary nonferrous metals
+- code: "331491"
+  title: Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding
+  level: 6
+  parent: "33149"
+  description: Plants that roll, draw and extrude nonferrous metals other than copper and aluminum into mill shapes.
+  examples:
+  - Titanium sheet and bar
+  - Nickel alloy strip
+  - Zinc and lead sheet
+  - Precious metal wire
+- code: "331492"
+  title: Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)
+  level: 6
+  parent: "33149"
+  description: Plants that recover nonferrous metals other than copper and aluminum from scrap and make alloys from them.
+  examples:
+  - Recovered lead from batteries
+  - Recovered precious metals
+  - Secondary zinc
+  - Nonferrous alloys from scrap
+- code: "3315"
+  title: Foundries
+  level: 4
+  parent: "331"
+  description: Foundries pour molten metal into molds to make castings, shaped parts that are later machined and used in engines, pumps, valves, vehicles and machinery.
+  examples:
+  - Iron castings
+  - Steel castings
+  - Investment castings
+  - Aluminum castings
+  - Die castings
+- code: "33151"
+  title: Ferrous Metal Foundries
+  level: 5
+  parent: "3315"
+  description: Foundries that pour iron and steel castings.
+  examples:
+  - Gray and ductile iron castings
+  - Malleable iron castings
+  - Steel investment castings
+  - Steel sand castings
+- code: "331511"
+  title: Iron Foundries
+  level: 6
+  parent: "33151"
+  description: Foundries that make castings of gray, ductile and malleable iron, such as engine blocks, pipe and machinery housings.
+  examples:
+  - Engine blocks and heads
+  - Cast iron pipe and fittings
+  - Pump and valve housings
+  - Brake components
+  - Machinery bases
+- code: "331512"
+  title: Steel Investment Foundries
+  level: 6
+  parent: "33151"
+  description: Foundries that make precision steel castings by the investment (lost-wax) process.
+  examples:
+  - Turbine and aerospace components
+  - Valve and pump parts
+  - Firearm components
+  - Medical and industrial precision parts
+- code: "331513"
+  title: Steel Foundries (except Investment)
+  level: 6
+  parent: "33151"
+  description: Foundries that make steel castings by methods other than investment casting, often large or heavy parts.
+  examples:
+  - Railcar couplers and side frames
+  - Mining and construction equipment parts
+  - Large valve bodies
+  - Heavy machinery castings
+- code: "33152"
+  title: Nonferrous Metal Foundries
+  level: 5
+  parent: "3315"
+  description: Foundries that make castings of aluminum, copper and other nonferrous metals, including die castings.
+  examples:
+  - Aluminum die castings
+  - Aluminum sand and permanent-mold castings
+  - Brass and bronze castings
+  - Zinc and magnesium die castings
+- code: "331523"
+  title: Nonferrous Metal Die-Casting Foundries
+  level: 6
+  parent: "33152"
+  description: Foundries that inject molten nonferrous metal into reusable steel dies under pressure to make precise parts in high volumes.
+  examples:
+  - Aluminum die-cast housings
+  - Zinc die-cast hardware
+  - Magnesium die-cast components
+  - Automotive transmission cases
+- code: "331524"
+  title: Aluminum Foundries (except Die-Casting)
+  level: 6
+  parent: "33152"
+  description: Foundries that make aluminum castings by sand, permanent-mold and other methods other than die casting.
+  examples:
+  - Aluminum wheels
+  - Cylinder heads
+  - Aerospace and defense aluminum castings
+  - Pump and compressor housings
+- code: "331529"
+  title: Other Nonferrous Metal Foundries (except Die-Casting)
+  level: 6
+  parent: "33152"
+  description: Foundries that make castings of copper, brass, bronze, titanium and other nonferrous metals, excluding die casting and aluminum.
+  examples:
+  - Brass and bronze valve and plumbing castings
+  - Copper alloy marine propellers
+  - Titanium castings
+  - Bearing bronze
+- code: "333"
+  title: Machinery Manufacturing
+  level: 3
+  parent: null
+  description: Establishments that make the machines used by other industries and consumers, from tractors and machine tools to pumps, compressors, turbines and HVAC equipment. Machinery is how production capacity is built across the economy.
+  examples:
+  - Agricultural and construction machinery
+  - Industrial machinery
+  - Machine tools
+  - Engines and turbines
+  - Pumps and compressors
+  - HVAC and refrigeration equipment
+- code: "3331"
+  title: Agriculture, Construction, and Mining Machinery Manufacturing
+  level: 4
+  parent: "333"
+  description: Establishments that make machinery for farms, construction sites, mines and oil and gas fields.
+  examples:
+  - Tractors and combines
+  - Excavators and loaders
+  - Mining machinery
+  - Oil and gas drilling equipment
+  - Lawn and garden equipment
+- code: "33311"
+  title: Agricultural Implement Manufacturing
+  level: 5
+  parent: "3331"
+  description: Establishments that make farm machinery and lawn and garden equipment.
+  examples:
+  - Farm tractors
+  - Combines and harvesters
+  - Planting and tillage equipment
+  - Lawn tractors and mowers
+- code: "333111"
+  title: Farm Machinery and Equipment Manufacturing
+  level: 6
+  parent: "33311"
+  description: Plants that make machinery and equipment used in farming, such as tractors, harvesters, planters, sprayers and livestock equipment.
+  examples:
+  - Farm tractors
+  - Combines
+  - Planters and seeders
+  - Sprayers
+  - Hay and forage equipment
+  - Irrigation equipment
+- code: "333112"
+  title: Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing
+  level: 6
+  parent: "33311"
+  description: Plants that make lawn and garden tractors and powered equipment for home lawn and garden use.
+  examples:
+  - Lawn tractors
+  - Riding and walk-behind mowers
+  - Snow throwers
+  - Garden tillers
+- code: "33312"
+  title: Construction Machinery Manufacturing
+  level: 5
+  parent: "3331"
+  description: Plants that make machinery used to build roads, buildings and other structures and to move earth.
+  examples:
+  - Excavators
+  - Bulldozers
+  - Wheel loaders
+  - Cranes for construction
+  - Paving equipment
+  - Backhoes
+- code: "333120"
+  title: Construction Machinery Manufacturing
+  level: 6
+  parent: "33312"
+  description: Plants that make machinery used to build roads, buildings and other structures and to move earth.
+  examples:
+  - Excavators
+  - Bulldozers
+  - Wheel loaders
+  - Cranes for construction
+  - Paving equipment
+  - Backhoes
+- code: "33313"
+  title: Mining and Oil and Gas Field Machinery Manufacturing
+  level: 5
+  parent: "3331"
+  description: Establishments that make machinery for mining and for drilling and producing oil and gas.
+  examples:
+  - Mining machinery
+  - Rock drills
+  - Drilling rigs and equipment
+  - Wellhead and oil field equipment
+- code: "333131"
+  title: Mining Machinery and Equipment Manufacturing
+  level: 6
+  parent: "33313"
+  description: Plants that make equipment for underground and surface mining and for crushing and processing minerals.
+  examples:
+  - Continuous miners
+  - Mining shovels and drills
+  - Crushers and pulverizers
+  - Mineral screening and processing equipment
+- code: "333132"
+  title: Oil and Gas Field Machinery and Equipment Manufacturing
+  level: 6
+  parent: "33313"
+  description: Plants that make machinery and equipment used to drill for and produce oil and gas.
+  examples:
+  - Drilling rigs
+  - Drill bits
+  - Wellhead equipment
+  - Oil field pumping equipment
+- code: "3332"
+  title: Industrial Machinery Manufacturing
+  level: 4
+  parent: "333"
+  description: Establishments that make specialised machinery for particular industries, such as food processing, semiconductor fabrication, woodworking, papermaking, printing and plastics.
+  examples:
+  - Food processing machinery
+  - Semiconductor manufacturing equipment
+  - Woodworking and paper machinery
+  - Printing machinery
+  - Plastics processing machinery
+- code: "33324"
+  title: Industrial Machinery Manufacturing
+  level: 5
+  parent: "3332"
+  description: Establishments that make specialised machinery for particular industries, such as food processing, semiconductor fabrication, woodworking, papermaking, printing and plastics.
+  examples:
+  - Food processing machinery
+  - Semiconductor manufacturing equipment
+  - Woodworking and paper machinery
+  - Printing machinery
+  - Plastics processing machinery
+- code: "333241"
+  title: Food Product Machinery Manufacturing
+  level: 6
+  parent: "33324"
+  description: Plants that make machinery for processing and preparing food and beverages on an industrial scale.
+  examples:
+  - Commercial food processing equipment
+  - Bakery machinery
+  - Dairy and meat processing machinery
+  - Beverage processing equipment
+- code: "333242"
+  title: Semiconductor Machinery Manufacturing
+  level: 6
+  parent: "33324"
+  description: Plants that make machinery used to manufacture semiconductors, wafers and related devices.
+  examples:
+  - Wafer processing equipment
+  - Deposition and etch tools
+  - Lithography-related equipment
+  - Semiconductor assembly and test machinery
+- code: "333243"
+  title: Sawmill, Woodworking, and Paper Machinery Manufacturing
+  level: 6
+  parent: "33324"
+  description: Plants that make machinery used in sawmills, woodworking, and pulp and paper production.
+  examples:
+  - Sawmill equipment
+  - Woodworking machinery
+  - Papermaking machines
+  - Pulp mill machinery
+- code: "333248"
+  title: All Other Industrial Machinery Manufacturing
+  level: 6
+  parent: "33324"
+  description: Plants that make industrial machinery not classified elsewhere, such as printing, textile and plastics and rubber machinery.
+  examples:
+  - Printing presses
+  - Textile machinery
+  - Plastics injection molding machines
+  - Rubber working machinery
+  - Chemical processing machinery
+- code: "3333"
+  title: Commercial and Service Industry Machinery Manufacturing
+  level: 4
+  parent: "333"
+  description: Establishments that make machinery used by commercial and service businesses, such as vending machines, commercial laundry, optical and photographic equipment.
+  examples:
+  - Vending machines
+  - Commercial laundry and dry-cleaning equipment
+  - Car wash equipment
+  - Optical instruments and lenses
+  - Photocopying equipment
+- code: "33331"
+  title: Commercial and Service Industry Machinery Manufacturing
+  level: 5
+  parent: "3333"
+  description: Establishments that make machinery used by commercial and service businesses, such as vending machines, commercial laundry, optical and photographic equipment.
+  examples:
+  - Vending machines
+  - Commercial laundry and dry-cleaning equipment
+  - Car wash equipment
+  - Optical instruments and lenses
+  - Photocopying equipment
+- code: "333310"
+  title: Commercial and Service Industry Machinery Manufacturing
+  level: 6
+  parent: "33331"
+  description: Establishments that make machinery used by commercial and service businesses, such as vending machines, commercial laundry, optical and photographic equipment.
+  examples:
+  - Vending machines
+  - Commercial laundry and dry-cleaning equipment
+  - Car wash equipment
+  - Optical instruments and lenses
+  - Photocopying equipment
+- code: "3334"
+  title: Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing
+  level: 4
+  parent: "333"
+  description: Establishments that make heating, ventilation, air-conditioning and commercial refrigeration equipment for buildings and industry.
+  examples:
+  - Furnaces and boilers for buildings
+  - Air conditioners and heat pumps
+  - Commercial refrigeration
+  - Industrial fans and blowers
+  - Air purification equipment
+- code: "33341"
+  title: Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment Manufacturing
+  level: 5
+  parent: "3334"
+  description: Establishments that make heating, ventilation, air-conditioning and commercial refrigeration equipment for buildings and industry.
+  examples:
+  - Furnaces and boilers for buildings
+  - Air conditioners and heat pumps
+  - Commercial refrigeration
+  - Industrial fans and blowers
+  - Air purification equipment
+- code: "333413"
+  title: Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing
+  level: 6
+  parent: "33341"
+  description: Plants that make industrial and commercial fans, blowers and air purification equipment such as dust collectors and filters.
+  examples:
+  - Industrial fans
+  - Blowers
+  - Dust collectors
+  - Air filters and purification units
+- code: "333414"
+  title: Heating Equipment (except Warm Air Furnaces) Manufacturing
+  level: 6
+  parent: "33341"
+  description: Plants that make heating equipment other than warm air furnaces, such as boilers, space heaters and solar heating equipment.
+  examples:
+  - Heating boilers
+  - Space heaters
+  - Radiators and baseboard heating
+  - Solar heating equipment
+- code: "333415"
+  title: Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing
+  level: 6
+  parent: "33341"
+  description: Plants that make air-conditioning, warm air heating and commercial and industrial refrigeration equipment.
+  examples:
+  - Central air conditioners
+  - Heat pumps
+  - Warm air furnaces
+  - Commercial refrigerators and freezers
+  - Industrial refrigeration systems
+- code: "3335"
+  title: Metalworking Machinery Manufacturing
+  level: 4
+  parent: "333"
+  description: Establishments that make machinery and tooling for cutting, forming and shaping metal, including machine tools, dies, molds and cutting tools. Metalworking machinery makes the parts that every other manufacturing industry depends on.
+  examples:
+  - CNC machine tools
+  - Dies and molds
+  - Cutting tools
+  - Jigs and fixtures
+  - Rolling mill equipment
+- code: "33351"
+  title: Metalworking Machinery Manufacturing
+  level: 5
+  parent: "3335"
+  description: Establishments that make machinery and tooling for cutting, forming and shaping metal, including machine tools, dies, molds and cutting tools. Metalworking machinery makes the parts that every other manufacturing industry depends on.
+  examples:
+  - CNC machine tools
+  - Dies and molds
+  - Cutting tools
+  - Jigs and fixtures
+  - Rolling mill equipment
+- code: "333511"
+  title: Industrial Mold Manufacturing
+  level: 6
+  parent: "33351"
+  description: Plants that make industrial molds for casting metal and for forming plastics, glass and rubber.
+  examples:
+  - Plastics injection molds
+  - Die-casting molds
+  - Glass molds
+  - Rubber molds
+- code: "333514"
+  title: Special Die and Tool, Die Set, Jig, and Fixture Manufacturing
+  level: 6
+  parent: "33351"
+  description: Plants that make special dies, tools, die sets, jigs and fixtures used in manufacturing.
+  examples:
+  - Stamping dies
+  - Die sets
+  - Jigs and fixtures
+  - Special tooling
+- code: "333515"
+  title: Cutting Tool and Machine Tool Accessory Manufacturing
+  level: 6
+  parent: "33351"
+  description: Plants that make cutting tools and accessories for machine tools.
+  examples:
+  - Drill bits and end mills
+  - Cutting inserts
+  - Tool holders
+  - Measuring attachments for machine tools
+- code: "333517"
+  title: Machine Tool Manufacturing
+  level: 6
+  parent: "33351"
+  description: Plants that make machine tools that cut, form or shape metal, including computer numerically controlled machines.
+  examples:
+  - CNC machining centers
+  - Lathes
+  - Grinding machines
+  - Presses and press brakes
+  - Laser and waterjet cutting machines
+- code: "333519"
+  title: Rolling Mill and Other Metalworking Machinery Manufacturing
+  level: 6
+  parent: "33351"
+  description: Plants that make rolling mill machinery and other metalworking machinery not classified elsewhere.
+  examples:
+  - Rolling mill equipment
+  - Wire drawing machinery
+  - Coil processing lines
+  - Other metalworking machinery
+- code: "3336"
+  title: Engine, Turbine, and Power Transmission Equipment Manufacturing
+  level: 4
+  parent: "333"
+  description: Establishments that make turbines, engines other than vehicle and aircraft engines, and mechanical power transmission equipment such as gears and couplings.
+  examples:
+  - Gas and steam turbines
+  - Wind turbines
+  - Stationary engines
+  - Gearboxes
+  - Bearings and couplings
+- code: "33361"
+  title: Engine, Turbine, and Power Transmission Equipment Manufacturing
+  level: 5
+  parent: "3336"
+  description: Establishments that make turbines, engines other than vehicle and aircraft engines, and mechanical power transmission equipment such as gears and couplings.
+  examples:
+  - Gas and steam turbines
+  - Wind turbines
+  - Stationary engines
+  - Gearboxes
+  - Bearings and couplings
+- code: "333611"
+  title: Turbine and Turbine Generator Set Units Manufacturing
+  level: 6
+  parent: "33361"
+  description: Plants that make turbines and complete turbine generator sets used to produce electric power.
+  examples:
+  - Steam turbines
+  - Gas turbines for power generation
+  - Hydraulic turbines
+  - Wind turbine generator sets
+- code: "333612"
+  title: Speed Changer, Industrial High-Speed Drive, and Gear Manufacturing
+  level: 6
+  parent: "33361"
+  description: Plants that make speed changers, industrial high-speed drives and gears.
+  examples:
+  - Industrial gearboxes
+  - Speed reducers
+  - High-speed drives
+  - Gears
+- code: "333613"
+  title: Mechanical Power Transmission Equipment Manufacturing
+  level: 6
+  parent: "33361"
+  description: Plants that make mechanical power transmission equipment such as bearings, couplings, clutches and chains.
+  examples:
+  - Plain bearings and bushings
+  - Couplings
+  - Industrial clutches and brakes
+  - Power transmission chain
+  - Pulleys and sheaves
+- code: "333618"
+  title: Other Engine Equipment Manufacturing
+  level: 6
+  parent: "33361"
+  description: Plants that make internal combustion engines other than those for motor vehicles and aircraft.
+  examples:
+  - Diesel engines for generators
+  - Marine engines
+  - Industrial and agricultural engines
+  - Small engines for outdoor power equipment
+- code: "3339"
+  title: Other General Purpose Machinery Manufacturing
+  level: 4
+  parent: "333"
+  description: Establishments that make general-purpose machinery used across many industries, such as pumps, compressors, conveyors, cranes, industrial trucks, welding equipment and fluid power components.
+  examples:
+  - Pumps and compressors
+  - Conveyors
+  - Cranes and hoists
+  - Forklifts
+  - Welding equipment
+  - Hydraulic cylinders
+- code: "33391"
+  title: Pump and Compressor Manufacturing
+  level: 5
+  parent: "3339"
+  description: Establishments that make pumps and compressors for moving liquids and gases.
+  examples:
+  - Air compressors
+  - Gas compressors
+  - Industrial pumps
+  - Fuel dispensing pumps
+- code: "333912"
+  title: Air and Gas Compressor Manufacturing
+  level: 6
+  parent: "33391"
+  description: Plants that make air and gas compressors for industrial, commercial and other uses.
+  examples:
+  - Industrial air compressors
+  - Gas compressors
+  - Vacuum pumps
+  - Portable compressors
+- code: "333914"
+  title: Measuring, Dispensing, and Other Pumping Equipment Manufacturing
+  level: 6
+  parent: "33391"
+  description: Plants that make pumps and measuring and dispensing equipment, such as industrial pumps and fuel dispensers.
+  examples:
+  - Industrial centrifugal pumps
+  - Positive displacement pumps
+  - Fuel dispensers
+  - Metering pumps
+- code: "33392"
+  title: Material Handling Equipment Manufacturing
+  level: 5
+  parent: "3339"
+  description: Establishments that make equipment for moving materials and people within facilities and buildings.
+  examples:
+  - Elevators and escalators
+  - Conveyors
+  - Overhead cranes and hoists
+  - Forklifts
+- code: "333921"
+  title: Elevator and Moving Stairway Manufacturing
+  level: 6
+  parent: "33392"
+  description: Plants that make elevators, escalators and moving walkways.
+  examples:
+  - Passenger elevators
+  - Freight elevators
+  - Escalators
+  - Moving walkways
+- code: "333922"
+  title: Conveyor and Conveying Equipment Manufacturing
+  level: 6
+  parent: "33392"
+  description: Plants that make conveyors and conveying equipment for factories, warehouses, mines and airports.
+  examples:
+  - Belt conveyors
+  - Roller conveyors
+  - Overhead conveyors
+  - Baggage handling systems
+- code: "333923"
+  title: Overhead Traveling Crane, Hoist, and Monorail System Manufacturing
+  level: 6
+  parent: "33392"
+  description: Plants that make overhead traveling cranes, hoists and monorail systems.
+  examples:
+  - Overhead bridge cranes
+  - Gantry cranes
+  - Electric hoists
+  - Monorail systems
+- code: "333924"
+  title: Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing
+  level: 6
+  parent: "33392"
+  description: Plants that make industrial trucks, tractors, trailers and stackers used to move materials in factories and warehouses.
+  examples:
+  - Forklift trucks
+  - Pallet jacks
+  - Industrial tow tractors
+  - Stackers
+- code: "33399"
+  title: All Other General Purpose Machinery Manufacturing
+  level: 5
+  parent: "3339"
+  description: Establishments that make general-purpose machinery not classified elsewhere, such as power tools, welding equipment, packaging machinery, furnaces and fluid power components.
+  examples:
+  - Power-driven hand tools
+  - Welding equipment
+  - Packaging machinery
+  - Industrial furnaces
+  - Fluid power cylinders and pumps
+- code: "333991"
+  title: Power-Driven Handtool Manufacturing
+  level: 6
+  parent: "33399"
+  description: Plants that make power-driven hand tools.
+  examples:
+  - Electric drills
+  - Pneumatic impact wrenches
+  - Power saws
+  - Grinders and sanders
+- code: "333992"
+  title: Welding and Soldering Equipment Manufacturing
+  level: 6
+  parent: "33399"
+  description: Plants that make welding and soldering equipment and accessories.
+  examples:
+  - Arc welding machines
+  - Resistance welders
+  - Welding torches
+  - Soldering equipment
+  - Welding electrodes
+- code: "333993"
+  title: Packaging Machinery Manufacturing
+  level: 6
+  parent: "33399"
+  description: Plants that make machinery for packaging products, such as filling, wrapping and labeling machines.
+  examples:
+  - Filling machines
+  - Wrapping and bagging machines
+  - Labeling equipment
+  - Palletizers
+- code: "333994"
+  title: Industrial Process Furnace and Oven Manufacturing
+  level: 6
+  parent: "33399"
+  description: Plants that make industrial process furnaces and ovens used for heat treating, melting and drying.
+  examples:
+  - Heat-treating furnaces
+  - Industrial melting furnaces
+  - Drying and curing ovens
+  - Induction heating equipment
+- code: "333995"
+  title: Fluid Power Cylinder and Actuator Manufacturing
+  level: 6
+  parent: "33399"
+  description: Plants that make fluid power cylinders and actuators that convert hydraulic or pneumatic pressure into motion.
+  examples:
+  - Hydraulic cylinders
+  - Pneumatic cylinders
+  - Rotary actuators
+- code: "333996"
+  title: Fluid Power Pump and Motor Manufacturing
+  level: 6
+  parent: "33399"
+  description: Plants that make fluid power pumps and motors for hydraulic systems.
+  examples:
+  - Hydraulic pumps
+  - Hydraulic motors
+  - Pneumatic motors
+- code: "333998"
+  title: All Other Miscellaneous General Purpose Machinery Manufacturing
+  level: 6
+  parent: "33399"
+  description: Plants that make general-purpose machinery not classified elsewhere.
+  examples:
+  - Industrial scales
+  - Filtration equipment
+  - Spray painting equipment
+  - Automatic vending components
+  - Other miscellaneous machinery
+- code: "335"
+  title: Electrical Equipment, Appliance, and Component Manufacturing
+  level: 3
+  parent: null
+  description: Establishments that make products that generate, distribute and use electric power, including lighting, household appliances, motors, transformers, switchgear, batteries, wire and cable.
+  examples:
+  - Electric lighting
+  - Household appliances
+  - Transformers and switchgear
+  - Motors and generators
+  - Batteries
+  - Wire and cable
+- code: "3351"
+  title: Electric Lighting Equipment Manufacturing
+  level: 4
+  parent: "335"
+  description: Establishments that make electric lamps, light bulbs and lighting fixtures.
+  examples:
+  - LED lamps
+  - Residential light fixtures
+  - Commercial and industrial lighting
+  - Vehicle lighting components
+- code: "33513"
+  title: Electric Lighting Equipment Manufacturing
+  level: 5
+  parent: "3351"
+  description: Establishments that make electric lamps, light bulbs and lighting fixtures.
+  examples:
+  - LED lamps
+  - Residential light fixtures
+  - Commercial and industrial lighting
+  - Vehicle lighting components
+- code: "335131"
+  title: Residential Electric Lighting Fixture Manufacturing
+  level: 6
+  parent: "33513"
+  description: Plants that make electric lighting fixtures for homes.
+  examples:
+  - Ceiling fixtures
+  - Lamps
+  - Outdoor residential lighting
+  - Decorative fixtures
+- code: "335132"
+  title: Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing
+  level: 6
+  parent: "33513"
+  description: Plants that make electric lighting fixtures for commercial, industrial and institutional buildings.
+  examples:
+  - Office and retail luminaires
+  - High-bay industrial lighting
+  - Emergency and exit lighting
+  - Street and area lighting
+- code: "335139"
+  title: Electric Lamp Bulb and Other Lighting Equipment Manufacturing
+  level: 6
+  parent: "33513"
+  description: Plants that make lamp bulbs, LED lamps and other lighting equipment not classified elsewhere.
+  examples:
+  - LED lamps
+  - Incandescent and halogen bulbs
+  - Fluorescent lamps
+  - Vehicle lighting equipment
+  - Flashlights
+- code: "3352"
+  title: Household Appliance Manufacturing
+  level: 4
+  parent: "335"
+  description: Establishments that make household appliances, from small countertop devices to refrigerators, washers and ranges.
+  examples:
+  - Refrigerators
+  - Washers and dryers
+  - Cooking ranges
+  - Dishwashers
+  - Small kitchen appliances
+- code: "33521"
+  title: Small Electrical Appliance Manufacturing
+  level: 5
+  parent: "3352"
+  description: Plants that make small electrical appliances for household use.
+  examples:
+  - Coffee makers
+  - Toasters
+  - Vacuum cleaners
+  - Fans
+  - Personal care appliances
+- code: "335210"
+  title: Small Electrical Appliance Manufacturing
+  level: 6
+  parent: "33521"
+  description: Plants that make small electrical appliances for household use.
+  examples:
+  - Coffee makers
+  - Toasters
+  - Vacuum cleaners
+  - Fans
+  - Personal care appliances
+- code: "33522"
+  title: Major Household Appliance Manufacturing
+  level: 5
+  parent: "3352"
+  description: Plants that make major household appliances.
+  examples:
+  - Refrigerators and freezers
+  - Ranges and ovens
+  - Washers and dryers
+  - Dishwashers
+  - Water heaters
+- code: "335220"
+  title: Major Household Appliance Manufacturing
+  level: 6
+  parent: "33522"
+  description: Plants that make major household appliances.
+  examples:
+  - Refrigerators and freezers
+  - Ranges and ovens
+  - Washers and dryers
+  - Dishwashers
+  - Water heaters
+- code: "3353"
+  title: Electrical Equipment Manufacturing
+  level: 4
+  parent: "335"
+  description: 'Establishments that make the heavy electrical equipment used to generate, transmit, distribute and control electric power: transformers, motors, generators, switchgear, relays and industrial controls.'
+  examples:
+  - Power and distribution transformers
+  - Electric motors
+  - Generators
+  - Switchgear and circuit breakers
+  - Relays and motor controls
+- code: "33531"
+  title: Electrical Equipment Manufacturing
+  level: 5
+  parent: "3353"
+  description: 'Establishments that make the heavy electrical equipment used to generate, transmit, distribute and control electric power: transformers, motors, generators, switchgear, relays and industrial controls.'
+  examples:
+  - Power and distribution transformers
+  - Electric motors
+  - Generators
+  - Switchgear and circuit breakers
+  - Relays and motor controls
+- code: "335311"
+  title: Power, Distribution, and Specialty Transformer Manufacturing
+  level: 6
+  parent: "33531"
+  description: Plants that make power, distribution and specialty transformers that change voltage levels in electric systems.
+  examples:
+  - Large power transformers
+  - Distribution transformers
+  - Instrument transformers
+  - Specialty transformers
+  - Ballasts
+- code: "335312"
+  title: Motor and Generator Manufacturing
+  level: 6
+  parent: "33531"
+  description: Plants that make electric motors and generators, other than those for vehicles.
+  examples:
+  - Industrial electric motors
+  - Generators and generator sets
+  - Motor-generator sets
+  - Small fractional-horsepower motors
+- code: "335313"
+  title: Switchgear and Switchboard Apparatus Manufacturing
+  level: 6
+  parent: "33531"
+  description: Plants that make switchgear and switchboard apparatus that switch, protect and control electric circuits.
+  examples:
+  - Circuit breakers
+  - Switchgear
+  - Switchboards and panelboards
+  - Fuses
+  - Power distribution equipment
+- code: "335314"
+  title: Relay and Industrial Control Manufacturing
+  level: 6
+  parent: "33531"
+  description: Plants that make relays and industrial controls used to start, stop and protect motors and automate equipment.
+  examples:
+  - Protective relays
+  - Motor starters and controllers
+  - Industrial control panels
+  - Variable speed drives
+- code: "3359"
+  title: Other Electrical Equipment and Component Manufacturing
+  level: 4
+  parent: "335"
+  description: Establishments that make other electrical equipment and components, including batteries, wire and cable, wiring devices, and carbon and graphite products.
+  examples:
+  - Batteries
+  - Energy and communication cable
+  - Fiber optic cable
+  - Wiring devices
+  - Carbon and graphite electrodes
+- code: "33591"
+  title: Battery Manufacturing
+  level: 5
+  parent: "3359"
+  description: Plants that make primary and storage batteries, including lithium-ion, lead-acid and alkaline batteries.
+  examples:
+  - Lithium-ion cells and packs
+  - Lead-acid batteries
+  - Alkaline and other primary batteries
+  - Industrial and stationary batteries
+- code: "335910"
+  title: Battery Manufacturing
+  level: 6
+  parent: "33591"
+  description: Plants that make primary and storage batteries, including lithium-ion, lead-acid and alkaline batteries.
+  examples:
+  - Lithium-ion cells and packs
+  - Lead-acid batteries
+  - Alkaline and other primary batteries
+  - Industrial and stationary batteries
+- code: "33592"
+  title: Communication and Energy Wire and Cable Manufacturing
+  level: 5
+  parent: "3359"
+  description: Establishments that make insulated wire and cable for carrying electricity and communications, including fiber optic cable.
+  examples:
+  - Power cable
+  - Building wire
+  - Fiber optic cable
+  - Communication cable
+- code: "335921"
+  title: Fiber Optic Cable Manufacturing
+  level: 6
+  parent: "33592"
+  description: Plants that make fiber optic cable from purchased fiber.
+  examples:
+  - Outdoor fiber optic cable
+  - Indoor fiber optic cable
+  - Submarine cable assemblies
+- code: "335929"
+  title: Other Communication and Energy Wire Manufacturing
+  level: 6
+  parent: "33592"
+  description: Plants that make insulated wire and cable for power and communication, other than fiber optic cable.
+  examples:
+  - Power transmission and distribution cable
+  - Building wire
+  - Magnet wire
+  - Telecommunications copper cable
+- code: "33593"
+  title: Wiring Device Manufacturing
+  level: 5
+  parent: "3359"
+  description: Establishments that make wiring devices that carry or support electric current in buildings and equipment.
+  examples:
+  - Switches and outlets
+  - Connectors
+  - Lightning protection equipment
+  - Conduit fittings and boxes
+- code: "335931"
+  title: Current-Carrying Wiring Device Manufacturing
+  level: 6
+  parent: "33593"
+  description: Plants that make wiring devices that carry current, such as switches, receptacles and connectors.
+  examples:
+  - Light switches
+  - Receptacles
+  - Plugs and connectors
+  - Lightning arresters
+- code: "335932"
+  title: Noncurrent-Carrying Wiring Device Manufacturing
+  level: 6
+  parent: "33593"
+  description: Plants that make wiring devices that do not carry current, such as boxes, conduit fittings and raceways.
+  examples:
+  - Outlet and switch boxes
+  - Conduit fittings
+  - Raceways
+  - Pole line hardware
+- code: "33599"
+  title: All Other Electrical Equipment and Component Manufacturing
+  level: 5
+  parent: "3359"
+  description: Establishments that make electrical equipment and components not classified elsewhere, including carbon and graphite products.
+  examples:
+  - Graphite electrodes
+  - Carbon brushes
+  - Uninterruptible power supplies
+  - Electric fence controllers
+- code: "335991"
+  title: Carbon and Graphite Product Manufacturing
+  level: 6
+  parent: "33599"
+  description: Plants that make carbon and graphite products such as electrodes for electric arc furnaces and brushes for motors.
+  examples:
+  - Graphite electrodes for steelmaking
+  - Carbon brushes
+  - Specialty graphite products
+  - Carbon fiber products for electrical uses
+- code: "335999"
+  title: All Other Miscellaneous Electrical Equipment and Component Manufacturing
+  level: 6
+  parent: "33599"
+  description: Plants that make miscellaneous electrical equipment and components not classified elsewhere.
+  examples:
+  - Uninterruptible power supplies
+  - Power converters and inverters
+  - Electromagnets
+  - Capacitors for industrial use
+  - Electrical ignition equipment
+- code: "336"
+  title: Transportation Equipment Manufacturing
+  level: 3
+  parent: null
+  description: Establishments that make vehicles and equipment for moving people and goods, including cars, trucks, aircraft, spacecraft, railcars, ships and their parts. Transportation equipment is the largest downstream user of many primary metals and electrical components.
+  examples:
+  - Automobiles and trucks
+  - Motor vehicle parts
+  - Aircraft and aircraft engines
+  - Railroad rolling stock
+  - Ships and boats
+- code: "3361"
+  title: Motor Vehicle Manufacturing
+  level: 4
+  parent: "336"
+  description: Establishments that make complete motor vehicles, including cars, light trucks and heavy trucks, or their chassis.
+  examples:
+  - Passenger cars
+  - Sport utility vehicles
+  - Light trucks and vans
+  - Heavy-duty trucks
+- code: "33611"
+  title: Automobile and Light Duty Motor Vehicle Manufacturing
+  level: 5
+  parent: "3361"
+  description: Plants that assemble automobiles and light-duty vehicles such as cars, SUVs, pickups and vans.
+  examples:
+  - Passenger cars
+  - Sport utility vehicles
+  - Pickup trucks
+  - Minivans
+  - Light commercial vans
+- code: "336110"
+  title: Automobile and Light Duty Motor Vehicle Manufacturing
+  level: 6
+  parent: "33611"
+  description: Plants that assemble automobiles and light-duty vehicles such as cars, SUVs, pickups and vans.
+  examples:
+  - Passenger cars
+  - Sport utility vehicles
+  - Pickup trucks
+  - Minivans
+  - Light commercial vans
+- code: "33612"
+  title: Heavy Duty Truck Manufacturing
+  level: 5
+  parent: "3361"
+  description: Plants that make heavy-duty trucks, truck tractors and buses or their chassis.
+  examples:
+  - Class 8 truck tractors
+  - Heavy-duty truck chassis
+  - Buses
+  - Refuse and fire truck chassis
+- code: "336120"
+  title: Heavy Duty Truck Manufacturing
+  level: 6
+  parent: "33612"
+  description: Plants that make heavy-duty trucks, truck tractors and buses or their chassis.
+  examples:
+  - Class 8 truck tractors
+  - Heavy-duty truck chassis
+  - Buses
+  - Refuse and fire truck chassis
+- code: "3362"
+  title: Motor Vehicle Body and Trailer Manufacturing
+  level: 4
+  parent: "336"
+  description: Establishments that make motor vehicle bodies, truck trailers, motor homes, and travel trailers and campers.
+  examples:
+  - Truck bodies
+  - Truck trailers
+  - Motor homes
+  - Travel trailers and campers
+- code: "33621"
+  title: Motor Vehicle Body and Trailer Manufacturing
+  level: 5
+  parent: "3362"
+  description: Establishments that make motor vehicle bodies, truck trailers, motor homes, and travel trailers and campers.
+  examples:
+  - Truck bodies
+  - Truck trailers
+  - Motor homes
+  - Travel trailers and campers
+- code: "336211"
+  title: Motor Vehicle Body Manufacturing
+  level: 6
+  parent: "33621"
+  description: Plants that make bodies for motor vehicles, often mounted on purchased chassis.
+  examples:
+  - Truck bodies
+  - Ambulance bodies
+  - Bus bodies
+  - Specialty vehicle bodies
+- code: "336212"
+  title: Truck Trailer Manufacturing
+  level: 6
+  parent: "33621"
+  description: Plants that make trailers pulled by truck tractors.
+  examples:
+  - Dry van trailers
+  - Flatbed trailers
+  - Tank trailers
+  - Refrigerated trailers
+- code: "336213"
+  title: Motor Home Manufacturing
+  level: 6
+  parent: "33621"
+  description: Plants that make self-propelled motor homes on purchased chassis.
+  examples:
+  - Class A motor homes
+  - Class C motor homes
+  - Camper vans
+- code: "336214"
+  title: Travel Trailer and Camper Manufacturing
+  level: 6
+  parent: "33621"
+  description: Plants that make travel trailers, campers and similar towed recreational vehicles.
+  examples:
+  - Travel trailers
+  - Fifth-wheel trailers
+  - Truck campers
+  - Folding camping trailers
+- code: "3363"
+  title: Motor Vehicle Parts Manufacturing
+  level: 4
+  parent: "336"
+  description: Establishments that make parts and systems for motor vehicles, from engines and transmissions to electronics, brakes, seats and stampings. Parts suppliers form the deep, tiered supply chain behind every vehicle assembly plant.
+  examples:
+  - Engines and engine parts
+  - Vehicle electrical and electronic systems
+  - Brakes and steering
+  - Transmissions
+  - Seats and interiors
+  - Metal stampings
+- code: "33631"
+  title: Motor Vehicle Gasoline Engine and Engine Parts Manufacturing
+  level: 5
+  parent: "3363"
+  description: Plants that make gasoline engines and engine parts for motor vehicles.
+  examples:
+  - Gasoline engines
+  - Pistons and valves
+  - Fuel injection components
+  - Engine assemblies
+- code: "336310"
+  title: Motor Vehicle Gasoline Engine and Engine Parts Manufacturing
+  level: 6
+  parent: "33631"
+  description: Plants that make gasoline engines and engine parts for motor vehicles.
+  examples:
+  - Gasoline engines
+  - Pistons and valves
+  - Fuel injection components
+  - Engine assemblies
+- code: "33632"
+  title: Motor Vehicle Electrical and Electronic Equipment Manufacturing
+  level: 5
+  parent: "3363"
+  description: Plants that make electrical and electronic equipment for motor vehicles, such as wiring harnesses, ignition systems and electronic control modules.
+  examples:
+  - Wiring harnesses
+  - Electronic control units
+  - Starters and alternators
+  - Vehicle sensors
+  - Instrument clusters
+- code: "336320"
+  title: Motor Vehicle Electrical and Electronic Equipment Manufacturing
+  level: 6
+  parent: "33632"
+  description: Plants that make electrical and electronic equipment for motor vehicles, such as wiring harnesses, ignition systems and electronic control modules.
+  examples:
+  - Wiring harnesses
+  - Electronic control units
+  - Starters and alternators
+  - Vehicle sensors
+  - Instrument clusters
+- code: "33633"
+  title: Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing
+  level: 5
+  parent: "3363"
+  description: Plants that make steering and suspension parts for motor vehicles, other than springs.
+  examples:
+  - Steering gears and columns
+  - Shock absorbers and struts
+  - Control arms
+  - Ball joints
+- code: "336330"
+  title: Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing
+  level: 6
+  parent: "33633"
+  description: Plants that make steering and suspension parts for motor vehicles, other than springs.
+  examples:
+  - Steering gears and columns
+  - Shock absorbers and struts
+  - Control arms
+  - Ball joints
+- code: "33634"
+  title: Motor Vehicle Brake System Manufacturing
+  level: 5
+  parent: "3363"
+  description: Plants that make brake systems and parts for motor vehicles.
+  examples:
+  - Brake calipers
+  - Brake pads and shoes
+  - Brake rotors and drums
+  - Anti-lock brake system components
+- code: "336340"
+  title: Motor Vehicle Brake System Manufacturing
+  level: 6
+  parent: "33634"
+  description: Plants that make brake systems and parts for motor vehicles.
+  examples:
+  - Brake calipers
+  - Brake pads and shoes
+  - Brake rotors and drums
+  - Anti-lock brake system components
+- code: "33635"
+  title: Motor Vehicle Transmission and Power Train Parts Manufacturing
+  level: 5
+  parent: "3363"
+  description: Plants that make transmissions and power train parts for motor vehicles.
+  examples:
+  - Automatic and manual transmissions
+  - Axles and drive shafts
+  - Differentials
+  - Transfer cases
+- code: "336350"
+  title: Motor Vehicle Transmission and Power Train Parts Manufacturing
+  level: 6
+  parent: "33635"
+  description: Plants that make transmissions and power train parts for motor vehicles.
+  examples:
+  - Automatic and manual transmissions
+  - Axles and drive shafts
+  - Differentials
+  - Transfer cases
+- code: "33636"
+  title: Motor Vehicle Seating and Interior Trim Manufacturing
+  level: 5
+  parent: "3363"
+  description: Plants that make seating and interior trim for motor vehicles.
+  examples:
+  - Vehicle seats
+  - Seat frames
+  - Door panels
+  - Headliners and carpets
+  - Seat belts
+- code: "336360"
+  title: Motor Vehicle Seating and Interior Trim Manufacturing
+  level: 6
+  parent: "33636"
+  description: Plants that make seating and interior trim for motor vehicles.
+  examples:
+  - Vehicle seats
+  - Seat frames
+  - Door panels
+  - Headliners and carpets
+  - Seat belts
+- code: "33637"
+  title: Motor Vehicle Metal Stamping
+  level: 5
+  parent: "3363"
+  description: Plants that make metal stampings for motor vehicles, such as body panels and structural parts.
+  examples:
+  - Body panels
+  - Hoods and doors
+  - Structural stampings
+  - Wheel stampings
+- code: "336370"
+  title: Motor Vehicle Metal Stamping
+  level: 6
+  parent: "33637"
+  description: Plants that make metal stampings for motor vehicles, such as body panels and structural parts.
+  examples:
+  - Body panels
+  - Hoods and doors
+  - Structural stampings
+  - Wheel stampings
+- code: "33639"
+  title: Other Motor Vehicle Parts Manufacturing
+  level: 5
+  parent: "3363"
+  description: Plants that make motor vehicle parts not classified elsewhere.
+  examples:
+  - Air-conditioning systems for vehicles
+  - Exhaust systems
+  - Radiators
+  - Wheels
+  - Airbag modules
+- code: "336390"
+  title: Other Motor Vehicle Parts Manufacturing
+  level: 6
+  parent: "33639"
+  description: Plants that make motor vehicle parts not classified elsewhere.
+  examples:
+  - Air-conditioning systems for vehicles
+  - Exhaust systems
+  - Radiators
+  - Wheels
+  - Airbag modules
+- code: "3364"
+  title: Aerospace Product and Parts Manufacturing
+  level: 4
+  parent: "336"
+  description: Establishments that make aircraft, aircraft engines and parts, guided missiles, space vehicles and their propulsion units. Aerospace manufacturing serves both civil aviation and national defense.
+  examples:
+  - Commercial and military aircraft
+  - Aircraft engines
+  - Aircraft parts and assemblies
+  - Guided missiles
+  - Space vehicles and launch systems
+- code: "33641"
+  title: Aerospace Product and Parts Manufacturing
+  level: 5
+  parent: "3364"
+  description: Establishments that make aircraft, aircraft engines and parts, guided missiles, space vehicles and their propulsion units. Aerospace manufacturing serves both civil aviation and national defense.
+  examples:
+  - Commercial and military aircraft
+  - Aircraft engines
+  - Aircraft parts and assemblies
+  - Guided missiles
+  - Space vehicles and launch systems
+- code: "336411"
+  title: Aircraft Manufacturing
+  level: 6
+  parent: "33641"
+  description: Plants that make or assemble complete aircraft, including airplanes, helicopters and drones.
+  examples:
+  - Commercial airplanes
+  - Business jets
+  - Military aircraft
+  - Helicopters
+  - Unmanned aircraft
+- code: "336412"
+  title: Aircraft Engine and Engine Parts Manufacturing
+  level: 6
+  parent: "33641"
+  description: Plants that make aircraft engines and engine parts.
+  examples:
+  - Turbofan engines
+  - Turboprop and turboshaft engines
+  - Turbine blades and disks
+  - Engine components
+- code: "336413"
+  title: Other Aircraft Parts and Auxiliary Equipment Manufacturing
+  level: 6
+  parent: "33641"
+  description: Plants that make aircraft parts and auxiliary equipment other than engines.
+  examples:
+  - Wings and fuselage sections
+  - Landing gear
+  - Aircraft hydraulic systems
+  - Propellers
+  - Aircraft interiors
+- code: "336414"
+  title: Guided Missile and Space Vehicle Manufacturing
+  level: 6
+  parent: "33641"
+  description: Plants that make complete guided missiles and space vehicles.
+  examples:
+  - Guided missiles
+  - Launch vehicles
+  - Satellites and spacecraft
+- code: "336415"
+  title: Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing
+  level: 6
+  parent: "33641"
+  description: Plants that make propulsion units and parts for guided missiles and space vehicles.
+  examples:
+  - Rocket engines
+  - Solid rocket motors
+  - Propulsion components
+- code: "336419"
+  title: Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing
+  level: 6
+  parent: "33641"
+  description: Plants that make guided missile and space vehicle parts and auxiliary equipment not classified elsewhere.
+  examples:
+  - Airframe assemblies for missiles and spacecraft
+  - Space vehicle structures
+  - Auxiliary equipment
+- code: "3365"
+  title: Railroad Rolling Stock Manufacturing
+  level: 4
+  parent: "336"
+  description: Establishments that make locomotives, railcars and rail transit vehicles and their parts.
+  examples:
+  - Locomotives
+  - Freight railcars
+  - Passenger and transit railcars
+  - Railcar parts
+- code: "33651"
+  title: Railroad Rolling Stock Manufacturing
+  level: 5
+  parent: "3365"
+  description: Establishments that make locomotives, railcars and rail transit vehicles and their parts.
+  examples:
+  - Locomotives
+  - Freight railcars
+  - Passenger and transit railcars
+  - Railcar parts
+- code: "336510"
+  title: Railroad Rolling Stock Manufacturing
+  level: 6
+  parent: "33651"
+  description: Establishments that make locomotives, railcars and rail transit vehicles and their parts.
+  examples:
+  - Locomotives
+  - Freight railcars
+  - Passenger and transit railcars
+  - Railcar parts
+- code: "3366"
+  title: Ship and Boat Building
+  level: 4
+  parent: "336"
+  description: Establishments that build and repair ships and build boats.
+  examples:
+  - Naval vessels
+  - Commercial ships
+  - Barges
+  - Recreational boats
+  - Ship repair
+- code: "33661"
+  title: Ship and Boat Building
+  level: 5
+  parent: "3366"
+  description: Establishments that build and repair ships and build boats.
+  examples:
+  - Naval vessels
+  - Commercial ships
+  - Barges
+  - Recreational boats
+  - Ship repair
+- code: "336611"
+  title: Ship Building and Repairing
+  level: 6
+  parent: "33661"
+  description: Shipyards that build and repair ships, barges and other large vessels, including naval vessels.
+  examples:
+  - Naval combatant and support vessels
+  - Cargo and tank vessels
+  - Barges
+  - Ferries
+  - Ship repair and conversion
+- code: "336612"
+  title: Boat Building
+  level: 6
+  parent: "33661"
+  description: Establishments that build boats, such as recreational, fishing and small commercial craft.
+  examples:
+  - Recreational powerboats
+  - Sailboats
+  - Fishing boats
+  - Inflatable boats
+- code: "3369"
+  title: Other Transportation Equipment Manufacturing
+  level: 4
+  parent: "336"
+  description: Establishments that make transportation equipment not classified elsewhere, such as motorcycles, bicycles and military armored vehicles.
+  examples:
+  - Motorcycles
+  - Bicycles
+  - Military armored vehicles
+  - Golf carts and other vehicles
+- code: "33699"
+  title: Other Transportation Equipment Manufacturing
+  level: 5
+  parent: "3369"
+  description: Establishments that make transportation equipment not classified elsewhere, such as motorcycles, bicycles and military armored vehicles.
+  examples:
+  - Motorcycles
+  - Bicycles
+  - Military armored vehicles
+  - Golf carts and other vehicles
+- code: "336991"
+  title: Motorcycle, Bicycle, and Parts Manufacturing
+  level: 6
+  parent: "33699"
+  description: Plants that make motorcycles, bicycles and their parts.
+  examples:
+  - Motorcycles
+  - Bicycles and e-bikes
+  - Motorcycle and bicycle parts
+- code: "336992"
+  title: Military Armored Vehicle, Tank, and Tank Component Manufacturing
+  level: 6
+  parent: "33699"
+  description: Plants that make military armored vehicles, tanks and tank components.
+  examples:
+  - Tanks
+  - Armored personnel carriers
+  - Tank components
+- code: "336999"
+  title: All Other Transportation Equipment Manufacturing
+  level: 6
+  parent: "33699"
+  description: Plants that make transportation equipment not classified elsewhere.
+  examples:
+  - Golf carts
+  - Snowmobiles
+  - All-terrain vehicles
+  - Race cars

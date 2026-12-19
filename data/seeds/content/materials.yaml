@@ -1,0 +1,564 @@
+# Raw materials and critical inputs for Critical Manufacturing (CISA Sector 04). Category-level, educational descriptions only;
+# no statistics are stated here - quantitative data belongs in statistical_observations with provenance.
+# Critical-mineral status statements refer only to the USGS 2022 List of Critical Minerals and DOE's critical materials assessment.
+table: materials
+items:
+- slug: iron-ore
+  name: Iron ore
+  category: Ferrous inputs
+  summary: Rock rich in iron oxides that is concentrated, pelletized and reduced to make iron, the starting point for most primary steel.
+  details:
+    what_it_is: Mined iron-bearing rock, such as taconite or hematite ores, that is crushed and concentrated and usually formed into pellets for use in ironmaking.
+    role_in_manufacturing: Fed with coke and fluxes into blast furnaces to make hot metal for basic oxygen steelmaking, or reduced with natural gas or hydrogen to make direct reduced iron and hot briquetted iron that can feed electric arc furnaces.
+    typical_sources:
+    - Domestic open-pit iron ore mining and pelletizing
+    - Imports of ore and pellets
+    - Direct reduced iron plants that convert ore into a scrap substitute
+    derived_product_categories:
+    - Pig iron and hot metal
+    - Direct reduced iron and hot briquetted iron
+    - Flat-rolled, plate and long steel products
+    - Iron castings (via pig iron)
+    resilience_considerations: Ore supply is regional and bound to mines, pellet plants and bulk transport such as lake vessels and rail. Weather, transport outages and mine disruptions can affect integrated mills. Demand for high-grade ore suitable for direct reduction is growing as steelmakers pursue lower-emission routes.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - applied-insight-editorial
+  related:
+  - SUPPLIES_CATEGORY segment:iron-and-steel
+  - product:structural-steel-and-plate
+  - product:flat-rolled-steel
+  - facility:integrated-steel-mill
+  - material:metallurgical-coal-and-coke
+  last_verified: &id001 2026-12-19
+- slug: ferrous-scrap
+  name: Ferrous scrap
+  category: Ferrous inputs
+  summary: Recycled iron and steel from old vehicles, appliances, buildings and manufacturing offcuts, the main raw material for electric arc furnace steelmaking.
+  details:
+    what_it_is: Iron and steel recovered for remelting. It includes obsolete scrap from end-of-life products and prompt (new) scrap generated during stamping and machining.
+    role_in_manufacturing: Melted in electric arc furnaces to make new steel, charged into basic oxygen furnaces as a coolant and iron source, and used by iron and steel foundries.
+    typical_sources:
+    - Auto shredders and scrap processors
+    - Prompt scrap from stamping and machining plants
+    - Demolition and infrastructure renewal
+    - Ship and railcar dismantling
+    derived_product_categories:
+    - Long products such as rebar and merchant bar
+    - Flat-rolled steel from EAF mills
+    - Iron and steel castings
+    - Structural shapes
+    resilience_considerations: Scrap quality varies, and residual elements such as copper can limit use in demanding grades, which increases demand for clean prime scrap and iron units such as pig iron and direct reduced iron. Scrap collection depends on economic activity and processor networks.
+  sources:
+  - usgs-mcs
+  - epa-rcra
+  - applied-insight-editorial
+  related:
+  - SUPPLIES_CATEGORY segment:iron-and-steel
+  - SUPPLIES_CATEGORY segment:foundries
+  - facility:electric-arc-furnace-mill
+  - facility:ferrous-foundry
+  - category:recycling-and-recovery
+  last_verified: *id001
+- slug: metallurgical-coal-and-coke
+  name: Metallurgical coal and coke
+  category: Ferrous inputs
+  summary: Coking coal is baked into coke, which serves as fuel, reducing agent and structural support in blast furnaces that make iron.
+  details:
+    what_it_is: Coal with properties suitable for producing coke, a strong, porous carbon material made by heating coal without air in coke ovens.
+    role_in_manufacturing: Coke reduces iron oxide to iron and supplies heat in the blast furnace; pulverized coal can be injected to partly replace coke. Coke is also used by some iron foundries in cupola furnaces.
+    typical_sources:
+    - Underground and surface metallurgical coal mines
+    - Coke ovens at or near integrated steel mills
+    - Imports of coke
+    derived_product_categories:
+    - Hot metal for basic oxygen steelmaking
+    - Iron castings from cupola furnaces
+    - Coke oven by-products
+    resilience_considerations: Coke ovens are long-lived assets with emissions regulated under federal air rules, and few remain in operation, so outages can affect integrated steelmaking. The industry is exploring lower-carbon routes such as hydrogen-based direct reduction that reduce reliance on coke.
+  sources:
+  - eia
+  - epa-caa
+  - applied-insight-editorial
+  related:
+  - SUPPLIES_CATEGORY segment:iron-and-steel
+  - facility:integrated-steel-mill
+  - material:iron-ore
+  - DEPENDS_ON_CATEGORY sector:energy
+  last_verified: *id001
+- slug: bauxite-and-alumina
+  name: Bauxite, alumina and aluminum
+  category: Light metals
+  summary: Bauxite ore is refined into alumina, which is smelted electrolytically into aluminum. Aluminum is one of the most widely used metals in manufacturing.
+  details:
+    what_it_is: Bauxite is an aluminum-rich ore; alumina (aluminum oxide) is the refined intermediate; primary aluminum is produced from alumina in electrolytic smelters. Aluminum is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Primary and recycled aluminum is cast, rolled and extruded into sheet, plate, foil and profiles and cast into engine, structural and housing parts for vehicles, aircraft, electrical equipment and machinery.
+    typical_sources:
+    - Imported bauxite and alumina
+    - Domestic and imported primary aluminum
+    - Recycled aluminum scrap (secondary production)
+    derived_product_categories:
+    - Aluminum sheet, plate and foil
+    - Extrusions
+    - Die and sand castings
+    - Electrical conductors and bus bars
+    - Aircraft and vehicle structures
+    resilience_considerations: Primary smelting is very electricity intensive, so smelter operations depend on long-term power arrangements. Reliance on imported bauxite and alumina is high. Recycling uses far less energy than primary production and is an important resilience lever.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - ustr-section-232
+  - applied-insight-editorial
+  related:
+  - SUPPLIES_CATEGORY segment:aluminum
+  - product:aluminum-sheet-and-extrusions
+  - product:metal-castings
+  - facility:aluminum-smelter
+  - facility:rolling-and-extrusion-mill
+  - DEPENDS_ON_CATEGORY sector:energy
+  - REGULATED_BY regulation:section-232-steel-aluminum
+  last_verified: *id001
+- slug: copper
+  name: Copper
+  category: Base metals
+  summary: 'A highly conductive metal used for wire, cable, motor windings, transformers, electronics and heat exchangers: the metal of electrification.'
+  details:
+    what_it_is: A nonferrous metal produced from mined sulfide and oxide ores by smelting and refining or by leaching and electrowinning, and from recycled scrap.
+    role_in_manufacturing: Drawn into building wire, power cable and magnet wire; rolled into strip and foil (including battery current collector foil); alloyed into brass and bronze; and used in motors, generators, transformers, switchgear, HVAC coils and vehicles.
+    typical_sources:
+    - Domestic mining, smelting and refining
+    - Imports of concentrates, cathode and semi-fabricated products
+    - Recycled copper scrap
+    derived_product_categories:
+    - Copper wire and cable
+    - Magnet wire
+    - Copper strip, foil and bus bar
+    - Brass and bronze products
+    - Heat exchanger tube
+    resilience_considerations: Electrification of vehicles, grids and buildings increases demand. Copper is identified as a critical material for energy in DOE's critical materials assessment. New mines take many years to develop, and smelting and refining capacity is geographically concentrated, which makes recycling and supply diversification important.
+  sources:
+  - usgs-mcs
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - SUPPLIES_CATEGORY segment:nonferrous-metals
+  - product:copper-wire-and-cable
+  - product:electric-motors
+  - product:power-transformers
+  - facility:rolling-and-extrusion-mill
+  last_verified: *id001
+- slug: nickel
+  name: Nickel
+  category: Battery and critical minerals
+  summary: A metal used in stainless steel, high-temperature superalloys and many lithium-ion battery cathodes.
+  details:
+    what_it_is: A transition metal produced from sulfide and laterite ores and from recycling. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Alloyed into stainless and alloy steels for corrosion resistance; forms the base of superalloys for jet engine and gas turbine hot sections; used in nickel-rich battery cathode materials and in plating.
+    typical_sources:
+    - Mining and processing of nickel ores, mostly abroad
+    - Imports of refined nickel and intermediates
+    - Recycled stainless steel and alloy scrap
+    - Battery recycling
+    derived_product_categories:
+    - Stainless steel
+    - Nickel-base superalloys
+    - Battery cathode materials
+    - Plating and specialty alloys
+    resilience_considerations: Processing of battery-grade nickel is concentrated in a few countries. Aerospace and battery applications require specific purities and forms, and supply can be affected by trade policy and price volatility.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - product:lithium-ion-batteries
+  - product:aircraft-engines
+  - product:gas-turbines
+  - SUPPLIES_CATEGORY segment:batteries-and-energy-storage
+  - guidance:critical-minerals-resilience
+  last_verified: *id001
+- slug: cobalt
+  name: Cobalt
+  category: Battery and critical minerals
+  summary: A metal used in some lithium-ion battery cathodes, superalloys, cutting tools and permanent magnets.
+  details:
+    what_it_is: A metal mostly recovered as a by-product of copper and nickel mining. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Used in nickel-manganese-cobalt and nickel-cobalt-aluminum battery cathodes, cobalt-containing superalloys for turbines, cemented carbide cutting tools (as a binder) and samarium-cobalt magnets.
+    typical_sources:
+    - Imports of refined cobalt and cobalt chemicals
+    - By-product recovery from nickel and copper operations
+    - Recycling of batteries, superalloys and carbide tools
+    derived_product_categories:
+    - Battery cathode materials
+    - Superalloys
+    - Cemented carbide tooling
+    - Permanent magnets
+    resilience_considerations: Mining and refining are highly concentrated geographically, and responsible-sourcing concerns apply. Battery makers are reducing cobalt content and adopting cobalt-free chemistries such as lithium iron phosphate to manage risk.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - product:lithium-ion-batteries
+  - product:aircraft-engines
+  - product:cnc-machine-tools
+  - guidance:critical-minerals-resilience
+  last_verified: *id001
+- slug: lithium
+  name: Lithium
+  category: Battery and critical minerals
+  summary: The lightest metal, essential to lithium-ion batteries and also used in some glass, ceramics, greases and aluminum-lithium alloys.
+  details:
+    what_it_is: An alkali metal produced from brine operations and hard-rock minerals such as spodumene and converted into lithium carbonate or lithium hydroxide. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Converted into cathode materials and electrolyte salts for lithium-ion batteries; used in aluminum-lithium aerospace alloys, lubricating greases and specialty glass and ceramics.
+    typical_sources:
+    - Brine extraction
+    - Hard-rock mining
+    - Emerging direct lithium extraction technologies
+    - Imports of lithium chemicals
+    - Battery recycling
+    derived_product_categories:
+    - Battery cathode materials
+    - Electrolyte salts
+    - Aluminum-lithium alloys
+    - Greases, glass and ceramics
+    resilience_considerations: Chemical conversion capacity is geographically concentrated, and prices have been volatile. New domestic extraction, conversion and recycling projects aim to diversify supply but require long development times and permitting.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - product:lithium-ion-batteries
+  - product:ev-traction-systems
+  - facility:battery-cell-plant
+  - SUPPLIES_CATEGORY segment:batteries-and-energy-storage
+  - guidance:critical-minerals-resilience
+  last_verified: *id001
+- slug: rare-earth-elements
+  name: Rare earth elements
+  category: Battery and critical minerals
+  summary: A group of elements, including neodymium, praseodymium, dysprosium and terbium, used to make the strongest permanent magnets for motors and generators.
+  details:
+    what_it_is: Seventeen elements (the lanthanides plus scandium and yttrium) that occur together in ores and must be separated chemically. Rare earth elements are included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Neodymium-iron-boron and samarium-cobalt permanent magnets in EV traction motors, wind turbine generators, industrial servo motors, robots and defense systems; also used in catalysts, polishing compounds and phosphors.
+    typical_sources:
+    - Mining of rare earth ores
+    - Separation and refining into oxides and metals
+    - Imports of magnets and magnet alloys
+    - Recycling of magnets, which is still limited
+    derived_product_categories:
+    - Permanent magnets
+    - Catalysts
+    - Polishing powders
+    - Phosphors and specialty glass
+    resilience_considerations: Separation, metal making and magnet manufacturing are highly concentrated geographically, making magnets one of the most cited supply chain vulnerabilities for electrification and defense. Responses include domestic separation and magnet production, magnet-reduced motor designs and recycling.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - product:ev-traction-systems
+  - product:wind-turbines
+  - product:industrial-robots
+  - product:electric-motors
+  - guidance:critical-minerals-resilience
+  last_verified: *id001
+- slug: titanium
+  name: Titanium
+  category: Light metals
+  summary: A strong, light, corrosion-resistant metal used in aircraft structures and engines, medical implants and chemical equipment; its oxide is a common white pigment.
+  details:
+    what_it_is: A metal produced from mineral concentrates (ilmenite and rutile) by conversion to titanium sponge and melting into ingot. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Titanium alloys are forged and machined into airframe parts, engine fan and compressor components and fasteners; titanium is also used in heat exchangers and medical devices.
+    typical_sources:
+    - Imports of titanium mineral concentrates and sponge
+    - Domestic melting of sponge and scrap into ingot
+    - Recycling of titanium machining scrap
+    derived_product_categories:
+    - Aerospace forgings, plate and bar
+    - Fasteners
+    - Heat exchangers and process equipment
+    - Medical implants
+    resilience_considerations: Titanium sponge production is concentrated in a few countries, and aerospace-qualified supply chains take years to establish. Machining titanium generates scrap that is valuable to recover. Titanium fines and machining dust can be combustible and require careful handling.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - osha-combustible-dust
+  - applied-insight-editorial
+  related:
+  - product:aircraft-structures-and-airframes
+  - product:aircraft-engines
+  - product:forgings
+  - SUPPLIES_CATEGORY segment:aerospace
+  - safety:combustible-metal-dust
+  last_verified: *id001
+- slug: chromium
+  name: Chromium
+  category: Alloying elements
+  summary: An alloying element that makes stainless steel stainless and adds hardness and heat resistance to alloy steels and superalloys.
+  details:
+    what_it_is: A metal used mostly in the form of ferrochromium, produced by smelting chromite ore. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Added to stainless steel, tool steels, bearing steels and superalloys; also used in chrome plating and protective coatings.
+    typical_sources:
+    - Imports of chromite ore and ferrochromium
+    - Recycling of stainless steel and alloy scrap
+    derived_product_categories:
+    - Stainless steel
+    - Alloy and bearing steels
+    - Superalloys
+    - Plating and coatings
+    resilience_considerations: The United States relies heavily on imports and on recycling of stainless scrap. Some chromium compounds used in plating and welding of stainless steel can produce hexavalent chromium, which is regulated as an occupational hazard.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - osha-hexchrome
+  - applied-insight-editorial
+  related:
+  - product:bearings
+  - product:gears-and-power-transmission
+  - safety:hexavalent-chromium
+  - REGULATED_BY regulation:osha-hexavalent-chromium
+  last_verified: *id001
+- slug: manganese
+  name: Manganese
+  category: Alloying elements
+  summary: An essential steelmaking additive that removes oxygen and sulfur and adds strength; also used in some battery chemistries.
+  details:
+    what_it_is: A metal used mainly as ferromanganese and silicomanganese alloys and as manganese chemicals. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Added to virtually all steel during steelmaking for deoxidation and strength; used in aluminum alloys (for example in beverage cans) and in nickel-manganese-cobalt and lithium manganese iron phosphate battery cathodes.
+    typical_sources:
+    - Imports of manganese ore and ferroalloys
+    - Recycling within steel scrap
+    derived_product_categories:
+    - Carbon and alloy steels
+    - Aluminum alloys
+    - Battery cathode materials
+    resilience_considerations: There is no domestic manganese mining, so supply depends on imports. Because almost every steel grade needs manganese, supply interruptions would be felt broadly across steelmaking.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - applied-insight-editorial
+  related:
+  - SUPPLIES_CATEGORY segment:iron-and-steel
+  - product:structural-steel-and-plate
+  - product:lithium-ion-batteries
+  - guidance:critical-minerals-resilience
+  last_verified: *id001
+- slug: electrical-steel
+  name: Electrical steel
+  category: Advanced materials
+  summary: Specialty silicon steel with magnetic properties tailored for transformer cores and motor and generator laminations.
+  details:
+    what_it_is: Steel alloyed with silicon and processed to give low energy losses in changing magnetic fields. Grain-oriented electrical steel is used in transformer cores; non-oriented electrical steel is used in rotating machines such as motors and generators. Electrical steel is identified as a critical material for energy in DOE's critical materials assessment.
+    role_in_manufacturing: Slit and cut or stamped into core laminations for power and distribution transformers, electric motors, EV traction motors and generators.
+    typical_sources:
+    - Specialised steel mills with dedicated processing lines
+    - Imports of electrical steel and finished cores and laminations
+    derived_product_categories:
+    - Transformer cores
+    - Motor and generator laminations
+    - EV traction motor cores
+    resilience_considerations: Grain-oriented electrical steel has very few producers, and transformer demand growth has made it a recognised bottleneck for grid equipment. High-grade non-oriented steel for EV motors is also in rising demand.
+  sources:
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - product:power-transformers
+  - product:electric-motors
+  - product:generators
+  - product:ev-traction-systems
+  - facility:transformer-and-switchgear-plant
+  - facility:motor-and-generator-plant
+  last_verified: *id001
+- slug: graphite
+  name: Graphite
+  category: Battery and critical minerals
+  summary: A form of carbon used as the anode in lithium-ion batteries and, as synthetic graphite, in electrodes for electric arc furnaces.
+  details:
+    what_it_is: Natural graphite is mined and purified; synthetic graphite is made by high-temperature treatment of petroleum or coal-derived precursors. Graphite is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Battery anode active material; graphite electrodes that conduct current into electric arc furnaces for steelmaking; refractories, crucibles, lubricants and brake linings.
+    typical_sources:
+    - Imported natural graphite and processed anode material
+    - Domestic and imported synthetic graphite
+    - Emerging domestic anode material projects
+    derived_product_categories:
+    - Battery anodes
+    - EAF graphite electrodes
+    - Refractories and crucibles
+    - Foundry and lubricant uses
+    resilience_considerations: Processing of battery-grade graphite is highly concentrated geographically, and export restrictions in producing countries have been a concern. Electrode supply directly affects electric arc furnace steelmaking.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - product:lithium-ion-batteries
+  - facility:electric-arc-furnace-mill
+  - facility:battery-cell-plant
+  - guidance:critical-minerals-resilience
+  last_verified: *id001
+- slug: magnesium
+  name: Magnesium
+  category: Light metals
+  summary: The lightest structural metal, used as an alloying element in aluminum, in die castings and in steel desulfurization.
+  details:
+    what_it_is: A metal produced from brines or mineral ores by electrolytic or thermal processes. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Alloyed with aluminum for cans and automotive sheet; die cast into lightweight parts; used to desulfurize iron and steel and as a nodularizing agent in ductile iron.
+    typical_sources:
+    - Imports of primary magnesium
+    - Primary production from brines and ores
+    - Recycled magnesium and aluminum alloy scrap
+    derived_product_categories:
+    - Aluminum alloys
+    - Magnesium die castings
+    - Ductile iron treatment
+    - Steel desulfurization
+    resilience_considerations: Primary production is concentrated in a very small number of countries, and disruptions can quickly affect aluminum alloy producers that need magnesium. Magnesium powders and machining fines are combustible and require careful handling.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - osha-combustible-dust
+  - applied-insight-editorial
+  related:
+  - product:aluminum-sheet-and-extrusions
+  - product:metal-castings
+  - SUPPLIES_CATEGORY segment:aluminum
+  - safety:combustible-metal-dust
+  last_verified: *id001
+- slug: tungsten
+  name: Tungsten
+  category: Alloying elements
+  summary: An extremely hard, heat-resistant metal used in cemented carbide cutting tools, wear parts and high-temperature applications.
+  details:
+    what_it_is: A dense metal produced from tungsten ore concentrates and used mostly as tungsten carbide. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Tungsten carbide inserts and drills for machining metals; wear parts for mining and drilling; high-speed tool steels; electrodes for welding; heavy alloys for aerospace and defense.
+    typical_sources:
+    - Imports of tungsten concentrates, intermediates and carbide
+    - Recycling of carbide tools and scrap
+    derived_product_categories:
+    - Cemented carbide tooling
+    - Tool steels
+    - Welding electrodes
+    - Heavy alloys
+    resilience_considerations: Supply is concentrated geographically and there is little domestic mining. Because carbide tools are consumed by nearly every machine shop, tungsten supply affects metalworking broadly. Recycling of used carbide is well established.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - applied-insight-editorial
+  related:
+  - product:cnc-machine-tools
+  - facility:precision-machine-shop
+  - product:mining-equipment
+  last_verified: *id001
+- slug: platinum-group-metals
+  name: Platinum group metals
+  category: Alloying elements
+  summary: Platinum, palladium, rhodium and related metals used in vehicle exhaust catalysts, fuel cells, electronics and sensors.
+  details:
+    what_it_is: Six precious metals (platinum, palladium, rhodium, ruthenium, iridium and osmium) produced from a small number of ore bodies and from recycling. Platinum group metals are included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Catalysts in vehicle and engine exhaust aftertreatment; fuel cell and electrolyzer catalysts; electrical contacts, sensors and thermocouples; glass-making equipment.
+    typical_sources:
+    - Limited domestic mining
+    - Imports
+    - Recycling of spent automotive catalysts and electronics
+    derived_product_categories:
+    - Automotive catalytic converters
+    - Fuel cells and electrolyzers
+    - Electronic components and sensors
+    resilience_considerations: Mine supply is concentrated in very few countries, making prices volatile. Recycling from scrapped catalytic converters is a major secondary source. Theft of catalytic converters for their metal content is a known problem.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - applied-insight-editorial
+  related:
+  - product:reciprocating-engines
+  - product:light-vehicles
+  - product:heavy-trucks
+  - category:recycling-and-recovery
+  last_verified: *id001
+- slug: zinc
+  name: Zinc
+  category: Base metals
+  summary: A metal used mainly to galvanize steel against corrosion and in die-casting alloys and brass.
+  details:
+    what_it_is: A base metal produced from sulfide ores by smelting and refining and from recycled materials such as electric arc furnace dust. It is included on the USGS 2022 List of Critical Minerals.
+    role_in_manufacturing: Hot-dip and electrolytic galvanizing of steel sheet, structural shapes and wire; zinc die castings; alloying in brass; zinc chemicals.
+    typical_sources:
+    - Domestic mining and imports of concentrates and refined zinc
+    - Recovery from electric arc furnace dust and other recycled materials
+    derived_product_categories:
+    - Galvanized steel sheet and structures
+    - Zinc die castings
+    - Brass
+    - Zinc compounds
+    resilience_considerations: Refined zinc supply relies in part on imports. Galvanizing lines for automotive and construction steel depend on steady zinc supply.
+  sources:
+  - usgs-mcs
+  - usgs-nmic
+  - applied-insight-editorial
+  related:
+  - product:flat-rolled-steel
+  - product:metal-castings
+  - facility:rolling-and-extrusion-mill
+  last_verified: *id001
+- slug: carbon-fiber-composites
+  name: Carbon fiber and composites
+  category: Advanced materials
+  summary: Strong, lightweight materials made from carbon fibers embedded in resin, used in aircraft structures, wind turbine blades, vehicles and sporting goods.
+  details:
+    what_it_is: Carbon fibers are made by stabilizing and carbonizing precursor fibers, most commonly polyacrylonitrile (PAN), and are combined with thermoset or thermoplastic resins to form composite parts.
+    role_in_manufacturing: Laid up or placed by automated machines and cured to form aircraft fuselage and wing structures, engine fan blades and casings, wind turbine blade spar caps, pressure vessels and lightweight vehicle parts.
+    typical_sources:
+    - Domestic and imported carbon fiber production
+    - Precursor fiber production
+    - Resin and prepreg suppliers
+    derived_product_categories:
+    - Aerospace structures
+    - Wind turbine blades
+    - Pressure vessels for hydrogen and gas storage
+    - Automotive and industrial parts
+    resilience_considerations: Aerospace-grade fiber and prepreg must be qualified and have limited suppliers. Some carbon fiber and composite manufacturing technology is subject to export controls. Recycling of thermoset composites remains a challenge.
+  sources:
+  - doe-amo
+  - bis-ear
+  - applied-insight-editorial
+  related:
+  - product:aircraft-structures-and-airframes
+  - product:wind-turbines
+  - technology:advanced-materials-processing
+  - facility:aerospace-components-plant
+  - REGULATED_BY regulation:ear-export-administration-regulations
+  last_verified: *id001
+- slug: industrial-gases-for-metals
+  name: Industrial gases for metals processing
+  category: Process inputs
+  summary: Oxygen, nitrogen, argon, hydrogen and other gases used in steelmaking, metal refining, heat treating, welding and cutting.
+  details:
+    what_it_is: Gases produced mainly by air separation plants and hydrogen plants and supplied by pipeline, bulk liquid delivery or cylinders. Their production is part of the chemical sector.
+    role_in_manufacturing: Oxygen for basic oxygen furnaces, electric arc furnaces and cutting; argon and nitrogen for stirring and shielding molten metal and for inert atmospheres; hydrogen and nitrogen for annealing atmospheres; shielding gases for welding; nitrogen for additive manufacturing and laser cutting.
+    typical_sources:
+    - On-site air separation units at large mills
+    - Pipeline supply from nearby gas plants
+    - Bulk liquid and cylinder deliveries from distributors
+    derived_product_categories:
+    - Steel and nonferrous metal refining
+    - Heat treatment atmospheres
+    - Welding and cutting
+    - Additive manufacturing
+    resilience_considerations: Mills and heavy fabricators depend on continuous gas supply, so outages at an air separation unit or disruption of deliveries can stop production. Gas supply in turn depends on reliable electricity. Oxygen-enriched and oxygen-deficient atmospheres are workplace hazards that require controls.
+  sources:
+  - applied-insight-editorial
+  - osha-confined-spaces
+  - osha-welding
+  related:
+  - sector:chemical
+  - DEPENDS_ON_CATEGORY sector:energy
+  - facility:integrated-steel-mill
+  - facility:electric-arc-furnace-mill
+  - safety:hot-work-and-welding
+  - safety:confined-spaces
+  last_verified: *id001

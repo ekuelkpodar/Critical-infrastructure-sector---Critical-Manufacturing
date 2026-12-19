@@ -1,0 +1,1748 @@
+# Publicly documented organizations in the Critical Manufacturing Sector ecosystem (CISA Sector 04):
+# producers in the four subsectors (primary metals; machinery; electrical equipment, appliances and
+# components; transportation equipment), automation vendors, government agencies, research programs,
+# industry associations and standards bodies. Profiles hold only name, official website, headquarters
+# country, type and broad, stable product families. No revenue, employee counts, plant locations,
+# market shares, rankings or commentary on any organization's security or safety posture.
+# `parent` is set only where certain. Financial data, if needed, should be ingested from SEC EDGAR.
+table: organizations
+items:
+- slug: nucor
+  name: Nucor Corporation
+  category: Primary metals producers
+  summary: Publicly traded U.S. steel producer that makes steel mainly in electric arc furnaces from recycled scrap, along with a range of downstream steel products.
+  website: https://www.nucor.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - metals-producers
+    - recycling-and-recovery
+    product_families:
+    - Steel bar, sheet, plate and structural products
+    - Steel joists, deck and other fabricated products
+    - Ferrous scrap processing
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:iron-and-steel
+  - product:structural-steel-and-plate
+  - product:flat-rolled-steel
+  - category:metals-producers
+  last_verified: '2026-12-19'
+- slug: steel-dynamics
+  name: Steel Dynamics, Inc.
+  category: Primary metals producers
+  summary: Publicly traded U.S. steel producer and metals recycler using electric arc furnace steelmaking, which has also entered flat-rolled aluminum production.
+  website: https://www.steeldynamics.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - metals-producers
+    - recycling-and-recovery
+    product_families:
+    - Flat-rolled steel
+    - Long steel products
+    - Steel fabrication
+    - Metals recycling
+    - Flat-rolled aluminum
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:iron-and-steel
+  - segment:aluminum
+  - product:flat-rolled-steel
+  - category:metals-producers
+  last_verified: '2026-12-19'
+- slug: cleveland-cliffs
+  name: Cleveland-Cliffs Inc.
+  category: Primary metals producers
+  summary: Publicly traded U.S. steel company that mines iron ore and produces flat-rolled steel, with a long history of supplying the automotive industry.
+  website: https://www.clevelandcliffs.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - raw-material-suppliers
+    - metals-producers
+    product_families:
+    - Flat-rolled carbon, stainless and electrical steels
+    - Iron ore pellets
+    - Tubular and other steel products
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:iron-and-steel
+  - product:flat-rolled-steel
+  - category:metals-producers
+  - category:raw-material-suppliers
+  last_verified: '2026-12-19'
+- slug: commercial-metals
+  name: Commercial Metals Company
+  category: Primary metals producers
+  summary: Publicly traded steel producer that makes reinforcing bar and other long steel products in electric arc furnace mills and recycles ferrous and nonferrous scrap.
+  website: https://www.cmc.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - metals-producers
+    - recycling-and-recovery
+    product_families:
+    - Steel reinforcing bar
+    - Merchant bar and other long products
+    - Construction-related steel products
+    - Metals recycling
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:iron-and-steel
+  - product:structural-steel-and-plate
+  - category:metals-producers
+  last_verified: '2026-12-19'
+- slug: nippon-steel
+  name: Nippon Steel Corporation
+  category: Primary metals producers
+  summary: Japanese steelmaker producing a broad range of steel products; it acquired United States Steel Corporation in 2025.
+  website: https://www.nipponsteel.com/
+  hq_country: Japan
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - metals-producers
+    product_families:
+    - Sheet, plate and bar steel
+    - Pipe and tube
+    - Specialty and electrical steels
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:iron-and-steel
+  - product:flat-rolled-steel
+  - product:steel-pipe-and-tube
+  - category:metals-producers
+  last_verified: '2026-12-19'
+- slug: alcoa
+  name: Alcoa Corporation
+  category: Primary metals producers
+  summary: Publicly traded aluminum company active across bauxite mining, alumina refining and primary aluminum production.
+  website: https://www.alcoa.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - raw-material-suppliers
+    - metals-producers
+    product_families:
+    - Bauxite
+    - Alumina
+    - Primary aluminum
+    research_areas:
+    - Lower-emission aluminum smelting technology
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aluminum
+  - category:metals-producers
+  - category:raw-material-suppliers
+  last_verified: '2026-12-19'
+- slug: century-aluminum
+  name: Century Aluminum Company
+  category: Primary metals producers
+  summary: Publicly traded producer of primary aluminum.
+  website: https://centuryaluminum.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - metals-producers
+    product_families:
+    - Primary aluminum
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aluminum
+  - category:metals-producers
+  last_verified: '2026-12-19'
+- slug: kaiser-aluminum
+  name: Kaiser Aluminum Corporation
+  category: Primary metals producers
+  summary: Publicly traded maker of semi-fabricated aluminum mill products for aerospace, packaging, automotive and general engineering markets.
+  website: https://www.kaiseraluminum.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - metals-producers
+    - tier-2-3-component-suppliers
+    product_families:
+    - Aluminum plate and sheet
+    - Aluminum extrusions, rod and bar
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aluminum
+  - product:aluminum-sheet-and-extrusions
+  - category:metals-producers
+  last_verified: '2026-12-19'
+- slug: ati
+  name: ATI Inc.
+  category: Primary metals producers
+  summary: Publicly traded producer of specialty materials such as titanium and nickel-based alloys, used heavily in aerospace and defense.
+  website: https://www.atimaterials.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - metals-producers
+    - tier-2-3-component-suppliers
+    product_families:
+    - Titanium and titanium alloys
+    - Nickel- and cobalt-based alloys
+    - Specialty forgings and components
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:nonferrous-metals
+  - segment:aerospace
+  - product:forgings
+  - category:metals-producers
+  last_verified: '2026-12-19'
+- slug: howmet-aerospace
+  name: Howmet Aerospace Inc.
+  category: Primary metals producers
+  summary: Publicly traded maker of engineered metal products for aerospace and transportation, including engine components, fasteners and forged wheels.
+  website: https://www.howmet.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-2-3-component-suppliers
+    product_families:
+    - Jet engine components
+    - Aerospace fastening systems
+    - Engineered structures
+    - Forged aluminum wheels
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  - segment:foundries
+  - product:metal-castings
+  - product:forgings
+  - category:tier-2-3-component-suppliers
+  last_verified: '2026-12-19'
+- slug: caterpillar
+  name: Caterpillar Inc.
+  category: Machinery manufacturers
+  summary: Publicly traded manufacturer of construction and mining equipment, engines, turbines and locomotives.
+  website: https://www.caterpillar.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    - aftermarket-and-mro
+    product_families:
+    - Construction equipment
+    - Mining equipment
+    - Reciprocating engines and gas turbines
+    - Diesel-electric locomotives
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:agricultural-construction-mining-machinery
+  - product:construction-equipment
+  - product:mining-equipment
+  - product:reciprocating-engines
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: deere
+  name: Deere & Company
+  category: Machinery manufacturers
+  summary: Publicly traded manufacturer of agricultural, construction and forestry equipment, sold under the John Deere brand.
+  website: https://www.deere.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Agricultural tractors and combines
+    - Construction and forestry equipment
+    - Turf equipment
+    - Precision agriculture technology
+    research_areas:
+    - Precision agriculture and machine automation
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:agricultural-construction-mining-machinery
+  - product:agricultural-tractors-and-combines
+  - product:construction-equipment
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: cnh-industrial
+  name: CNH Industrial N.V.
+  category: Machinery manufacturers
+  summary: Publicly traded manufacturer of agricultural and construction equipment under brands including Case IH and New Holland.
+  website: https://www.cnh.com/
+  hq_country: null
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Agricultural tractors and combines
+    - Construction equipment
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:agricultural-construction-mining-machinery
+  - product:agricultural-tractors-and-combines
+  - product:construction-equipment
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: agco
+  name: AGCO Corporation
+  category: Machinery manufacturers
+  summary: Publicly traded manufacturer of agricultural machinery and precision agriculture technology under brands including Fendt, Massey Ferguson and Valtra.
+  website: https://www.agcocorp.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Agricultural tractors and combines
+    - Hay and forage equipment
+    - Grain and protein equipment
+    - Precision agriculture technology
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:agricultural-construction-mining-machinery
+  - product:agricultural-tractors-and-combines
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: cummins
+  name: Cummins Inc.
+  category: Machinery manufacturers
+  summary: Publicly traded maker of engines, power generation systems and powertrain components, with a growing portfolio of electrified and hydrogen technologies.
+  website: https://www.cummins.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    product_families:
+    - Diesel and natural gas engines
+    - Generator sets
+    - Filtration, aftertreatment and other components
+    - Battery-electric and fuel cell systems
+    research_areas:
+    - Lower-emission and zero-emission powertrains
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:engines-turbines-power-transmission
+  - product:reciprocating-engines
+  - product:generators
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: parker-hannifin
+  name: Parker-Hannifin Corporation
+  category: Machinery manufacturers
+  summary: Publicly traded manufacturer of motion and control technologies for industrial and aerospace markets.
+  website: https://www.parker.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    - tier-2-3-component-suppliers
+    product_families:
+    - Hydraulic and pneumatic systems
+    - Filtration
+    - Seals and fluid connectors
+    - Aerospace flight control and fuel systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:machinery
+  - segment:aerospace
+  - product:hydraulic-and-pneumatic-systems
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: ingersoll-rand
+  name: Ingersoll Rand Inc.
+  category: Machinery manufacturers
+  summary: Publicly traded maker of compressors, pumps, vacuum and blower products for industrial applications.
+  website: https://www.irco.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-2-3-component-suppliers
+    - original-equipment-manufacturers
+    product_families:
+    - Air and gas compressors
+    - Pumps
+    - Vacuum and blower systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:machinery
+  - product:pumps-and-compressors
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: xylem
+  name: Xylem Inc.
+  category: Machinery manufacturers
+  summary: Publicly traded water technology company that makes pumps, treatment equipment and metering and analytics products.
+  website: https://www.xylem.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Pumps
+    - Water and wastewater treatment equipment
+    - Smart metering and analytics
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:machinery
+  - product:pumps-and-compressors
+  last_verified: '2026-12-19'
+- slug: dover
+  name: Dover Corporation
+  category: Machinery manufacturers
+  summary: Publicly traded diversified manufacturer of industrial equipment, components and software.
+  website: https://www.dovercorporation.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    - tier-2-3-component-suppliers
+    product_families:
+    - Engineered products
+    - Pumps and process solutions
+    - Climate and sustainability technologies
+    - Fueling equipment
+    - Imaging and identification
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:machinery
+  - product:pumps-and-compressors
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: illinois-tool-works
+  name: Illinois Tool Works Inc.
+  category: Machinery manufacturers
+  summary: Publicly traded diversified manufacturer of engineered components, equipment and consumables across automotive, food equipment, welding, test and measurement and construction markets.
+  website: https://www.itw.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-2-3-component-suppliers
+    - original-equipment-manufacturers
+    product_families:
+    - Automotive components
+    - Welding equipment and consumables
+    - Test and measurement equipment
+    - Food equipment
+    - Construction fasteners
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:industrial-and-metalworking-machinery
+  - category:tier-2-3-component-suppliers
+  last_verified: '2026-12-19'
+- slug: oshkosh
+  name: Oshkosh Corporation
+  category: Machinery manufacturers
+  summary: Publicly traded maker of specialty vehicles and equipment, including access equipment, vocational vehicles and defense vehicles.
+  website: https://www.oshkoshcorp.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Aerial work platforms and telehandlers
+    - Fire, refuse and other vocational vehicles
+    - Tactical and defense vehicles
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:agricultural-construction-mining-machinery
+  - segment:motor-vehicles-and-parts
+  - product:construction-equipment
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: lincoln-electric
+  name: Lincoln Electric Holdings, Inc.
+  category: Machinery manufacturers
+  summary: Publicly traded maker of arc welding and cutting equipment, consumables and welding automation.
+  website: https://www.lincolnelectric.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - industrial-automation-vendors
+    - tier-2-3-component-suppliers
+    product_families:
+    - Arc welding equipment
+    - Welding consumables
+    - Cutting systems
+    - Welding automation and robotic cells
+    research_areas:
+    - Welding education and training
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:industrial-and-metalworking-machinery
+  - product:industrial-robots
+  - category:industrial-automation-vendors
+  last_verified: '2026-12-19'
+- slug: timken
+  name: The Timken Company
+  category: Machinery manufacturers
+  summary: Publicly traded maker of engineered bearings and power transmission products.
+  website: https://www.timken.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-2-3-component-suppliers
+    product_families:
+    - Tapered roller and other bearings
+    - Gear drives and couplings
+    - Linear motion products
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:engines-turbines-power-transmission
+  - product:bearings
+  - product:gears-and-power-transmission
+  - category:tier-2-3-component-suppliers
+  last_verified: '2026-12-19'
+- slug: emerson
+  name: Emerson Electric Co.
+  category: Industrial automation companies
+  summary: Publicly traded automation technology company providing control systems, measurement instruments, valves and industrial software.
+  website: https://www.emerson.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - industrial-automation-vendors
+    - engineering-and-software-providers
+    product_families:
+    - Distributed control systems and PLCs
+    - Measurement and analytical instruments
+    - Control and isolation valves
+    - Industrial software
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:machinery
+  - product:industrial-valves
+  - category:industrial-automation-vendors
+  last_verified: '2026-12-19'
+- slug: rockwell-automation
+  name: Rockwell Automation, Inc.
+  category: Industrial automation companies
+  summary: Publicly traded industrial automation and digital transformation company known for its Allen-Bradley control products.
+  website: https://www.rockwellautomation.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - industrial-automation-vendors
+    - engineering-and-software-providers
+    product_families:
+    - Programmable logic controllers
+    - Drives and motion control
+    - Industrial safety components
+    - Manufacturing execution and other industrial software
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:machinery
+  - category:industrial-automation-vendors
+  - category:engineering-and-software-providers
+  last_verified: '2026-12-19'
+- slug: siemens
+  name: Siemens AG
+  category: Industrial automation companies
+  summary: German technology company whose businesses include industrial automation, industrial software, building and grid infrastructure, and rail transport.
+  website: https://www.siemens.com/
+  hq_country: Germany
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - industrial-automation-vendors
+    - engineering-and-software-providers
+    - original-equipment-manufacturers
+    product_families:
+    - PLCs, drives and industrial automation
+    - Product lifecycle management and other industrial software
+    - Building and electrical infrastructure products
+    - Rail vehicles and rail automation
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - segment:rail-and-shipbuilding
+  - product:switchgear-and-circuit-breakers
+  - category:industrial-automation-vendors
+  last_verified: '2026-12-19'
+- slug: abb
+  name: ABB Ltd
+  category: Industrial automation companies
+  summary: Swiss-headquartered technology company focused on electrification, motion and industrial automation.
+  website: https://www.abb.com/
+  hq_country: Switzerland
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - industrial-automation-vendors
+    - original-equipment-manufacturers
+    product_families:
+    - Electrification products and switchgear
+    - Electric motors and drives
+    - Process and discrete automation systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - product:electric-motors
+  - product:switchgear-and-circuit-breakers
+  - category:industrial-automation-vendors
+  last_verified: '2026-12-19'
+- slug: schneider-electric
+  name: Schneider Electric SE
+  category: Industrial automation companies
+  summary: French company specializing in energy management and industrial automation.
+  website: https://www.se.com/
+  hq_country: France
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - industrial-automation-vendors
+    - original-equipment-manufacturers
+    product_families:
+    - Low- and medium-voltage electrical distribution equipment
+    - Industrial automation and control
+    - Energy and building management software
+    - Critical power systems
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - product:switchgear-and-circuit-breakers
+  - category:industrial-automation-vendors
+  last_verified: '2026-12-19'
+- slug: eaton
+  name: Eaton Corporation plc
+  category: Electrical equipment manufacturers
+  summary: Publicly traded power management company making electrical, aerospace and vehicle products.
+  website: https://www.eaton.com/
+  hq_country: Ireland
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    - tier-1-system-suppliers
+    product_families:
+    - Electrical distribution and circuit protection
+    - Power quality and backup power
+    - Aerospace fuel, hydraulic and motion systems
+    - Vehicle drivetrain and eMobility components
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:grid-electrical-equipment
+  - product:switchgear-and-circuit-breakers
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: ge-vernova
+  name: GE Vernova Inc.
+  category: Electrical equipment manufacturers
+  summary: Publicly traded energy equipment company formed from General Electric's energy businesses, making power generation, wind and grid equipment.
+  website: https://www.gevernova.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Gas and steam turbines
+    - Onshore and offshore wind turbines
+    - Grid equipment and software
+    - Nuclear power technology
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:engines-turbines-power-transmission
+  - segment:grid-electrical-equipment
+  - product:gas-turbines
+  - product:steam-turbines
+  - product:wind-turbines
+  - product:power-transformers
+  last_verified: '2026-12-19'
+- slug: hubbell
+  name: Hubbell Incorporated
+  category: Electrical equipment manufacturers
+  summary: Publicly traded maker of electrical and utility products.
+  website: https://www.hubbell.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-2-3-component-suppliers
+    - original-equipment-manufacturers
+    product_families:
+    - Utility transmission and distribution components
+    - Electrical wiring devices and connectors
+    - Grid automation products
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:grid-electrical-equipment
+  - category:tier-2-3-component-suppliers
+  last_verified: '2026-12-19'
+- slug: generac
+  name: Generac Holdings Inc.
+  category: Electrical equipment manufacturers
+  summary: Publicly traded maker of backup generators and energy technology for residential, commercial and industrial customers.
+  website: https://www.generac.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Standby and portable generators
+    - Residential energy storage
+    - Commercial and industrial power generation
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - product:generators
+  - product:lithium-ion-batteries
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: whirlpool
+  name: Whirlpool Corporation
+  category: Electrical equipment manufacturers
+  summary: Publicly traded manufacturer of home appliances.
+  website: https://www.whirlpoolcorp.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Laundry appliances
+    - Refrigeration
+    - Cooking appliances
+    - Dishwashers
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - product:household-appliances
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: regal-rexnord
+  name: Regal Rexnord Corporation
+  category: Electrical equipment manufacturers
+  summary: Publicly traded maker of electric motors, power transmission components and automation products.
+  website: https://www.regalrexnord.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-2-3-component-suppliers
+    product_families:
+    - Electric motors
+    - Bearings, couplings and gearing
+    - Conveying and automation components
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - product:electric-motors
+  - product:gears-and-power-transmission
+  - category:tier-2-3-component-suppliers
+  last_verified: '2026-12-19'
+- slug: enersys
+  name: EnerSys
+  category: Electrical equipment manufacturers
+  summary: Publicly traded maker of industrial batteries and stored energy solutions.
+  website: https://www.enersys.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    product_families:
+    - Motive power batteries
+    - Reserve power batteries and systems
+    - Specialty batteries for aerospace and defense
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:batteries-and-energy-storage
+  - product:lithium-ion-batteries
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: vertiv
+  name: Vertiv Holdings Co
+  category: Electrical equipment manufacturers
+  summary: Publicly traded maker of power and thermal management equipment for data centers and other critical facilities.
+  website: https://www.vertiv.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Uninterruptible power supplies and power distribution
+    - Thermal management systems
+    - Monitoring and management software
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - product:hvac-equipment
+  last_verified: '2026-12-19'
+- slug: general-motors
+  name: General Motors Company
+  category: Transportation equipment manufacturers
+  summary: Publicly traded automaker producing cars, trucks and SUVs under brands including Chevrolet, GMC, Buick and Cadillac.
+  website: https://www.gm.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Light vehicles
+    - Electric vehicles and battery systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:light-vehicles
+  - product:ev-traction-systems
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: ford
+  name: Ford Motor Company
+  category: Transportation equipment manufacturers
+  summary: Publicly traded automaker producing cars, trucks, SUVs and commercial vehicles under the Ford and Lincoln brands.
+  website: https://www.ford.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Light vehicles
+    - Commercial vans and trucks
+    - Electric vehicles
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:light-vehicles
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: tesla
+  name: Tesla, Inc.
+  category: Transportation equipment manufacturers
+  summary: Publicly traded maker of electric vehicles and energy generation and storage products.
+  website: https://www.tesla.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Electric light vehicles
+    - Battery energy storage systems
+    - Solar energy products
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - segment:batteries-and-energy-storage
+  - product:light-vehicles
+  - product:lithium-ion-batteries
+  - product:ev-traction-systems
+  last_verified: '2026-12-19'
+- slug: toyota
+  name: Toyota Motor Corporation
+  category: Transportation equipment manufacturers
+  summary: Japanese automaker producing passenger and commercial vehicles under the Toyota and Lexus brands, known for the Toyota Production System.
+  website: https://global.toyota/
+  hq_country: Japan
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Light vehicles
+    - Hybrid, battery-electric and fuel cell vehicles
+    - Commercial vehicles
+    research_areas:
+    - Lean manufacturing (Toyota Production System)
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:light-vehicles
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: honda
+  name: Honda Motor Co., Ltd.
+  category: Transportation equipment manufacturers
+  summary: Japanese manufacturer of automobiles, motorcycles and power products.
+  website: https://global.honda/
+  hq_country: Japan
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Light vehicles
+    - Motorcycles
+    - Power equipment and engines
+    - Business jets
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:light-vehicles
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: stellantis
+  name: Stellantis N.V.
+  category: Transportation equipment manufacturers
+  summary: Multinational automaker formed in 2021 from the merger of Fiat Chrysler Automobiles and Groupe PSA, with brands including Jeep, Ram, Peugeot and Fiat.
+  website: https://www.stellantis.com/
+  hq_country: Netherlands
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Light vehicles
+    - Light commercial vehicles
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:light-vehicles
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: paccar
+  name: PACCAR Inc
+  category: Transportation equipment manufacturers
+  summary: Publicly traded maker of heavy- and medium-duty trucks under the Kenworth, Peterbilt and DAF brands.
+  website: https://www.paccar.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    - aftermarket-and-mro
+    product_families:
+    - Heavy-duty trucks
+    - Medium-duty trucks
+    - Truck parts and engines
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:heavy-trucks
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: borgwarner
+  name: BorgWarner Inc.
+  category: Transportation equipment manufacturers
+  summary: Publicly traded automotive supplier of propulsion technologies for combustion, hybrid and electric vehicles.
+  website: https://www.borgwarner.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    product_families:
+    - Turbochargers and engine components
+    - Drivetrain components
+    - Electric motors, inverters and battery systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:ev-traction-systems
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: lear
+  name: Lear Corporation
+  category: Transportation equipment manufacturers
+  summary: Publicly traded automotive supplier of seating and electrical distribution systems.
+  website: https://www.lear.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    product_families:
+    - Automotive seating
+    - Wire harnesses and electrical distribution
+    - Electronic modules
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:automotive-electronics-and-sensors
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: allison-transmission
+  name: Allison Transmission Holdings, Inc.
+  category: Transportation equipment manufacturers
+  summary: Publicly traded maker of transmissions and electrified propulsion systems for commercial and defense vehicles.
+  website: https://www.allisontransmission.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    product_families:
+    - Automatic transmissions for commercial vehicles
+    - Electric axles and propulsion systems
+    - Defense vehicle transmissions
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - product:gears-and-power-transmission
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: boeing
+  name: The Boeing Company
+  category: Transportation equipment manufacturers
+  summary: Publicly traded aerospace company that makes commercial airplanes, defense and space systems, and provides aviation services.
+  website: https://www.boeing.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    - aftermarket-and-mro
+    product_families:
+    - Commercial airplanes
+    - Military aircraft and defense systems
+    - Space systems
+    - Aviation services
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  - product:aircraft-structures-and-airframes
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: ge-aerospace
+  name: GE Aerospace
+  category: Transportation equipment manufacturers
+  summary: Publicly traded aerospace company (General Electric Company, operating as GE Aerospace) that makes jet engines and aircraft systems.
+  website: https://www.geaerospace.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    - aftermarket-and-mro
+    product_families:
+    - Commercial and military jet engines
+    - Turboprop and turboshaft engines
+    - Avionics and electrical power systems
+    - Engine services
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  - product:aircraft-engines
+  - product:avionics-and-flight-controls
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: rtx
+  name: RTX Corporation
+  category: Transportation equipment manufacturers
+  summary: Publicly traded aerospace and defense company whose businesses include Collins Aerospace, Pratt & Whitney and Raytheon.
+  website: https://www.rtx.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - tier-1-system-suppliers
+    - original-equipment-manufacturers
+    product_families:
+    - Aircraft engines
+    - Avionics and aircraft systems
+    - Defense systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  - product:aircraft-engines
+  - product:avionics-and-flight-controls
+  last_verified: '2026-12-19'
+- slug: lockheed-martin
+  name: Lockheed Martin Corporation
+  category: Transportation equipment manufacturers
+  summary: Publicly traded aerospace and defense company producing military aircraft, missiles, rotorcraft and space systems; it is also a major part of the Defense Industrial Base Sector.
+  website: https://www.lockheedmartin.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Military aircraft
+    - Missiles and fire control
+    - Rotary-wing aircraft
+    - Space systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  - product:aircraft-structures-and-airframes
+  last_verified: '2026-12-19'
+- slug: general-dynamics
+  name: General Dynamics Corporation
+  category: Transportation equipment manufacturers
+  summary: Publicly traded aerospace and defense company whose businesses include business jets, combat vehicles, submarines and surface ships, and technology services.
+  website: https://www.gd.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Business jets
+    - Combat vehicles
+    - Submarines and surface ships
+    - Information technology services
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  - segment:rail-and-shipbuilding
+  - product:ships-and-naval-vessels
+  last_verified: '2026-12-19'
+- slug: textron
+  name: Textron Inc.
+  category: Transportation equipment manufacturers
+  summary: Publicly traded multi-industry company whose businesses include business aircraft, helicopters, defense systems and industrial products.
+  website: https://www.textron.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Business jets and turboprops
+    - Helicopters and tiltrotor aircraft
+    - Defense systems
+    - Specialized vehicles and industrial products
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  - product:aircraft-structures-and-airframes
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: huntington-ingalls
+  name: Huntington Ingalls Industries, Inc.
+  category: Transportation equipment manufacturers
+  summary: Publicly traded military shipbuilder that builds aircraft carriers, submarines and surface combatants for the U.S. Navy and Coast Guard.
+  website: https://www.hii.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    product_families:
+    - Aircraft carriers
+    - Submarines
+    - Surface combatants and amphibious ships
+    - Unmanned systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:rail-and-shipbuilding
+  - product:ships-and-naval-vessels
+  last_verified: '2026-12-19'
+- slug: wabtec
+  name: Westinghouse Air Brake Technologies Corporation (Wabtec)
+  category: Transportation equipment manufacturers
+  summary: Publicly traded supplier of locomotives, rail equipment and services for freight and transit rail.
+  website: https://www.wabteccorp.com/
+  hq_country: United States
+  org_type: public_company
+  parent: null
+  details:
+    industry_categories:
+    - original-equipment-manufacturers
+    - tier-1-system-suppliers
+    product_families:
+    - Freight locomotives
+    - Rail braking and other components
+    - Transit rail equipment
+    - Rail signaling and digital systems
+  sources:
+  - sec-edgar
+  - applied-insight-editorial
+  related:
+  - segment:rail-and-shipbuilding
+  - product:locomotives-and-railcars
+  - category:original-equipment-manufacturers
+  last_verified: '2026-12-19'
+- slug: dhs
+  name: U.S. Department of Homeland Security
+  category: Government agencies
+  summary: Federal department responsible for homeland security and the parent department of CISA, the Sector Risk Management Agency for the Critical Manufacturing Sector.
+  website: https://www.dhs.gov/
+  hq_country: United States
+  org_type: government
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    educational_resources:
+    - https://www.dhs.gov/
+  sources:
+  - cisa-sectors
+  related: []
+  last_verified: '2026-12-19'
+- slug: cisa
+  name: Cybersecurity and Infrastructure Security Agency (CISA)
+  category: Government agencies
+  summary: Federal agency that leads national efforts to reduce risk to cyber and physical infrastructure; it is the Sector Risk Management Agency for the Critical Manufacturing Sector.
+  website: https://www.cisa.gov/
+  hq_country: United States
+  org_type: government
+  parent: dhs
+  details:
+    industry_categories:
+    - research-and-standards
+    research_areas:
+    - Industrial control system security advisories and guidance
+    - Cross-sector cybersecurity performance goals
+    - Ransomware prevention and response guidance
+    educational_resources:
+    - https://www.cisa.gov/
+  sources:
+  - cisa-critical-manufacturing
+  - cisa-sectors
+  - cisa-cpg
+  related:
+  - category:research-and-standards
+  last_verified: '2026-12-19'
+- slug: nist
+  name: National Institute of Standards and Technology (NIST)
+  category: Government agencies
+  summary: Federal agency within the U.S. Department of Commerce that develops measurement science, standards and cybersecurity frameworks, including the Cybersecurity Framework.
+  website: https://www.nist.gov/
+  hq_country: United States
+  org_type: government
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    research_areas:
+    - Cybersecurity Framework and manufacturing profile
+    - Operational technology security guidance
+    - Advanced manufacturing measurement science
+    educational_resources:
+    - https://www.nist.gov/
+  sources:
+  - nist-csf-2
+  - nist-sp-800-82r3
+  related:
+  - category:research-and-standards
+  last_verified: '2026-12-19'
+- slug: nist-mep
+  name: NIST Manufacturing Extension Partnership (MEP)
+  category: Research and manufacturing programs
+  summary: A public-private partnership with centers in every U.S. state and Puerto Rico that helps small and medium-sized manufacturers improve, grow and strengthen cybersecurity.
+  website: https://www.nist.gov/mep
+  hq_country: United States
+  org_type: government
+  parent: nist
+  details:
+    industry_categories:
+    - research-and-standards
+    - workforce-and-training
+    research_areas:
+    - Small manufacturer cybersecurity assistance
+    - Supply chain and workforce development
+    educational_resources:
+    - https://www.nist.gov/mep
+  sources:
+  - nist-mep
+  related:
+  - category:research-and-standards
+  - category:workforce-and-training
+  last_verified: '2026-12-19'
+- slug: manufacturing-usa
+  name: Manufacturing USA
+  category: Research and manufacturing programs
+  summary: A national network of manufacturing innovation institutes and federal agency partners that work with industry and academia on advanced manufacturing technology and workforce development.
+  website: https://www.manufacturingusa.com/
+  hq_country: United States
+  org_type: research
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    - workforce-and-training
+    research_areas:
+    - Additive manufacturing
+    - Digital manufacturing and cybersecurity
+    - Robotics
+    - Advanced materials and composites
+    educational_resources:
+    - https://www.manufacturingusa.com/
+  sources:
+  - manufacturing-usa
+  related:
+  - category:research-and-standards
+  - category:workforce-and-training
+  last_verified: '2026-12-19'
+- slug: doe-ammto
+  name: DOE Advanced Materials and Manufacturing Technologies Office (AMMTO)
+  category: Research and manufacturing programs
+  summary: Office of the U.S. Department of Energy that supports research and development of advanced materials and manufacturing technologies, including energy-efficient processes.
+  website: https://www.energy.gov/eere/ammto/advanced-materials-and-manufacturing-technologies-office
+  hq_country: United States
+  org_type: government
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    research_areas:
+    - Advanced materials and processing
+    - Energy-efficient manufacturing
+    - Critical materials
+    - Manufacturing innovation institutes
+    educational_resources:
+    - https://www.energy.gov/eere/ammto/advanced-materials-and-manufacturing-technologies-office
+  sources:
+  - doe-amo
+  related:
+  - category:research-and-standards
+  last_verified: '2026-12-19'
+- slug: osha
+  name: Occupational Safety and Health Administration (OSHA)
+  category: Government agencies
+  summary: Federal agency within the U.S. Department of Labor that sets and enforces workplace safety and health standards, including those for machine guarding, lockout/tagout and combustible dust hazards.
+  website: https://www.osha.gov/
+  hq_country: United States
+  org_type: government
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    educational_resources:
+    - https://www.osha.gov/
+  sources:
+  - osha-loto
+  - osha-machine-guarding
+  - osha-combustible-dust
+  related:
+  - category:research-and-standards
+  last_verified: '2026-12-19'
+- slug: csb
+  name: U.S. Chemical Safety and Hazard Investigation Board (CSB)
+  category: Government agencies
+  summary: Independent federal agency that investigates serious chemical incidents, including combustible metal dust fires and explosions at manufacturing facilities, and issues safety recommendations.
+  website: https://www.csb.gov/
+  hq_country: United States
+  org_type: government
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    research_areas:
+    - Combustible dust incident investigations
+    educational_resources:
+    - https://www.csb.gov/
+  sources:
+  - csb
+  related:
+  - category:research-and-standards
+  last_verified: '2026-12-19'
+- slug: nam
+  name: National Association of Manufacturers (NAM)
+  category: Industry associations
+  summary: U.S. industry association representing manufacturers across all industrial sectors.
+  website: https://www.nam.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    - workforce-and-training
+    educational_resources:
+    - https://www.nam.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:primary-metals
+  - segment:machinery
+  - segment:electrical-equipment
+  - segment:transportation-equipment
+  last_verified: '2026-12-19'
+- slug: aisi
+  name: American Iron and Steel Institute (AISI)
+  category: Industry associations
+  summary: U.S. trade association representing steel producers.
+  website: https://www.steel.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    research_areas:
+    - Steel applications and standards
+    educational_resources:
+    - https://www.steel.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:iron-and-steel
+  last_verified: '2026-12-19'
+- slug: aluminum-association
+  name: The Aluminum Association
+  category: Industry associations
+  summary: U.S. trade association representing aluminum producers, fabricators and recyclers; it publishes industry standards and technical guidance for aluminum.
+  website: https://www.aluminum.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    research_areas:
+    - Aluminum alloy designations and standards
+    educational_resources:
+    - https://www.aluminum.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:aluminum
+  last_verified: '2026-12-19'
+- slug: nema
+  name: National Electrical Manufacturers Association (NEMA)
+  category: Industry associations
+  summary: U.S. association of electrical equipment and medical imaging manufacturers that develops technical standards.
+  website: https://www.nema.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    research_areas:
+    - Electrical equipment standards
+    educational_resources:
+    - https://www.nema.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:electrical-equipment
+  - segment:grid-electrical-equipment
+  last_verified: '2026-12-19'
+- slug: aem
+  name: Association of Equipment Manufacturers (AEM)
+  category: Industry associations
+  summary: North American trade association for manufacturers of agricultural and construction equipment.
+  website: https://www.aem.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    educational_resources:
+    - https://www.aem.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:agricultural-construction-mining-machinery
+  last_verified: '2026-12-19'
+- slug: aia
+  name: Aerospace Industries Association (AIA)
+  category: Industry associations
+  summary: U.S. trade association representing aerospace and defense manufacturers and suppliers.
+  website: https://www.aia-aerospace.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    educational_resources:
+    - https://www.aia-aerospace.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:aerospace
+  last_verified: '2026-12-19'
+- slug: mema
+  name: MEMA, The Vehicle Suppliers Association
+  category: Industry associations
+  summary: U.S. association representing motor vehicle parts suppliers.
+  website: https://www.mema.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    educational_resources:
+    - https://www.mema.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  - category:tier-1-system-suppliers
+  last_verified: '2026-12-19'
+- slug: alliance-for-automotive-innovation
+  name: Alliance for Automotive Innovation
+  category: Industry associations
+  summary: U.S. association representing automakers and other companies in the automotive industry.
+  website: https://www.autosinnovate.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    educational_resources:
+    - https://www.autosinnovate.org/
+  sources:
+  - applied-insight-editorial
+  related:
+  - segment:motor-vehicles-and-parts
+  last_verified: '2026-12-19'
+- slug: a3
+  name: Association for Advancing Automation (A3)
+  category: Industry associations
+  summary: North American association for robotics, machine vision, motion control and industrial automation; it supports development of industrial robot safety standards.
+  website: https://www.automate.org/
+  hq_country: United States
+  org_type: association
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    - industrial-automation-vendors
+    research_areas:
+    - Industrial robot safety standards
+    - Machine vision and motion control
+    educational_resources:
+    - https://www.automate.org/
+  sources:
+  - applied-insight-editorial
+  - ansi-ria-r15-06
+  related:
+  - product:industrial-robots
+  - category:industrial-automation-vendors
+  last_verified: '2026-12-19'
+- slug: sae-international
+  name: SAE International
+  category: Standards and professional bodies
+  summary: Global professional association and standards developer for the aerospace, automotive and commercial vehicle industries.
+  website: https://www.sae.org/
+  hq_country: United States
+  org_type: standards_body
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    - workforce-and-training
+    research_areas:
+    - Automotive and aerospace engineering standards
+    educational_resources:
+    - https://www.sae.org/
+  sources:
+  - sae
+  related:
+  - segment:motor-vehicles-and-parts
+  - segment:aerospace
+  last_verified: '2026-12-19'
+- slug: isa
+  name: International Society of Automation (ISA)
+  category: Standards and professional bodies
+  summary: Professional association and standards developer for automation; it develops the ISA/IEC 62443 series of industrial cybersecurity standards together with the IEC.
+  website: https://www.isa.org/
+  hq_country: United States
+  org_type: standards_body
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    - workforce-and-training
+    research_areas:
+    - Industrial automation and control system security (ISA/IEC 62443)
+    - Automation workforce training
+    educational_resources:
+    - https://www.isa.org/
+  sources:
+  - isa-62443
+  related:
+  - category:research-and-standards
+  last_verified: '2026-12-19'
+- slug: nfpa
+  name: National Fire Protection Association (NFPA)
+  category: Standards and professional bodies
+  summary: Standards developer for fire, electrical and life safety, including codes on combustible dust and electrical safety in the workplace.
+  website: https://www.nfpa.org/
+  hq_country: United States
+  org_type: standards_body
+  parent: null
+  details:
+    industry_categories:
+    - research-and-standards
+    - workforce-and-training
+    research_areas:
+    - Combustible dust standards
+    - Electrical safety in the workplace (NFPA 70E)
+    educational_resources:
+    - https://www.nfpa.org/
+  sources:
+  - nfpa
+  - nfpa-70e
+  related:
+  - category:research-and-standards
+  last_verified: '2026-12-19'

@@ -1,0 +1,1102 @@
+table: technologies
+sources:
+  - {slug: nist-pqc, name: "NIST Post-Quantum Cryptography project", publisher: "National Institute of Standards and Technology", url: "https://csrc.nist.gov/projects/post-quantum-cryptography", license: "Public domain (US Government work)", access_method: manual}
+  - {slug: nist-ai-rmf, name: "NIST AI Risk Management Framework", publisher: "National Institute of Standards and Technology", url: "https://www.nist.gov/itl/ai-risk-management-framework", license: "Public domain (US Government work)", access_method: manual}
+items:
+  # ------------------------------------------------------------ Control systems
+  - slug: plc
+    name: Programmable logic controller (PLC)
+    category: Control systems
+    summary: A programmable logic controller is a rugged industrial computer that reads sensors and switches, runs a stored program in a fast repeating cycle and drives outputs such as motors, valves, clamps and conveyors. PLCs are the workhorse of discrete manufacturing, sequencing everything from a single press to a complete assembly line.
+    details:
+      layer: ot
+      what_it_does: Executes control logic that sequences machine motions, coordinates stations on a line, enforces interlocks between equipment and reports status to supervisory systems and operator panels.
+      why_it_matters: Almost every automated machine, conveyor, weld cell, paint system and material-handling system in a factory depends on PLCs. When a PLC stops or behaves unexpectedly, the machine or line it controls stops, and in a tightly coupled line a single station can halt everything downstream.
+      role_in_manufacturing: On a vehicle or appliance assembly line, PLCs coordinate conveyors, fixtures, robots and error-proofing devices station by station. In metals plants they run auxiliary systems such as scrap handling, cooling water, cranes interfaces and coil handling, and on machinery and electrical equipment lines they control test stands, winding machines and packaging.
+      related_systems:
+        - Sensors, drives, servo motors and actuators wired to the controller or connected over an industrial network
+        - Human-machine interface panels at each station
+        - Safety controllers that handle guarding and emergency stop functions
+        - Manufacturing execution systems that send orders and collect production counts
+        - Engineering software used to program, download and troubleshoot logic
+      safety_considerations: A general-purpose PLC is not a safety controller unless it is specifically designed, certified and applied as one. Changing PLC logic can alter machine sequencing and interlocks, so changes are made under a controlled procedure, tested with the machine in a safe state, and never used to defeat safeguarding.
+      defensive_practices:
+        - Control who may connect programming software to controllers and from which engineering workstations
+        - Use controller features that restrict or record program changes, such as key switches or access protection, where available
+        - Keep known-good program backups offline and compare them periodically with the running logic
+        - Place controllers in segmented cell or line zones that allow only the communication they need
+        - Route logic changes through engineering change management with production and safety input
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security
+        - ISA/IEC 62443 series on industrial automation and control system security
+        - IEC 61131-3 programming languages for programmable controllers (summarised, not reproduced)
+        - CISA Industrial Control Systems resources
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics]
+    related:
+      - technology:hmi
+      - technology:scada
+      - technology:safety-plc-and-machine-safety-systems
+      - technology:industrial-networks
+      - technology:mes
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:secure-backups"
+      - "PROTECTED_BY control:engineering-change-management"
+      - threat:unauthorized-control-changes
+      - threat:legacy-and-unsupported-systems
+      - "GUIDED_BY regulation:nist-sp-800-82"
+      - "GUIDED_BY regulation:isa-iec-62443"
+      - segment:motor-vehicles-and-parts
+      - segment:machinery
+    last_verified: 2026-12-19
+
+  - slug: scada
+    name: Supervisory control and data acquisition (SCADA)
+    category: Control systems
+    summary: SCADA systems collect data from controllers across a plant or several sites, display it centrally and let operators issue supervisory commands. In manufacturing they commonly supervise utilities, energy distribution, compressed air, water treatment and plant-wide material handling.
+    details:
+      layer: ot
+      what_it_does: Polls PLCs and remote devices, shows process and equipment status on overview screens, raises alarms, records events and allows authorised operators to start, stop or adjust equipment remotely.
+      why_it_matters: Large manufacturing campuses depend on shared utilities. SCADA gives a small team visibility of substations, compressors, cooling towers, furnaces and wastewater systems that every production area relies on.
+      role_in_manufacturing: In a steel or aluminum plant, SCADA may supervise power distribution, water circuits and gas systems serving melt shops and rolling mills. In vehicle and aerospace plants it often supervises paint shop air handling, energy centres and plant-wide conveyors.
+      related_systems:
+        - PLCs and remote terminal units in the field
+        - Human-machine interfaces and alarm displays
+        - Data historians that archive time-series data
+        - Building and energy management systems
+        - Manufacturing execution and maintenance systems that consume SCADA data
+      safety_considerations: Remote commands affect real equipment that people may be working on. SCADA operation is coordinated with lockout/tagout and permit-to-work so that remote starts cannot endanger maintenance staff.
+      defensive_practices:
+        - Limit which workstations and accounts can issue control commands, separate from view-only access
+        - Monitor SCADA communication paths and alert on new or unexpected connections
+        - Avoid exposing SCADA servers or remote devices directly to the internet
+        - Keep tested backups of SCADA projects, screens and alarm databases
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [nist-sp-800-82r3, isa-62443, cisa-cpg]
+    related:
+      - technology:plc
+      - technology:hmi
+      - technology:data-historian
+      - technology:building-and-energy-management
+      - "PROTECTED_BY control:controlled-communication"
+      - "PROTECTED_BY control:industrial-network-monitoring"
+      - threat:it-ot-convergence-exposure
+      - threat:denial-of-service
+      - "GUIDED_BY regulation:nist-sp-800-82"
+      - segment:primary-metals
+    last_verified: 2026-12-19
+
+  - slug: distributed-control-system
+    name: Distributed control system (DCS)
+    category: Control systems
+    summary: A distributed control system coordinates many controllers through shared operator stations and engineering tools. In critical manufacturing it is most common in continuous and semi-continuous metals processes such as ironmaking, steelmaking, casting, aluminum smelting and heat treatment lines.
+    details:
+      layer: ot
+      what_it_does: Runs large numbers of regulatory control loops and sequences, presents the process to operators on consoles, manages alarms and records operating history.
+      why_it_matters: Metals processes involve high temperatures, molten metal and tightly coupled variables. A DCS lets operators supervise furnaces, casters and treatment lines consistently and react quickly to disturbances.
+      role_in_manufacturing: Typically used as the basic control layer for blast furnaces, basic oxygen and electric arc furnace auxiliaries, ladle metallurgy, continuous casting, annealing and coating lines, and potlines, while discrete machinery and assembly plants rely more on PLCs.
+      related_systems:
+        - Field instrumentation such as thermocouples, flow meters and analysers
+        - Level 2 process optimisation and setpoint models in metals plants
+        - Data historians and quality systems
+        - Separate safety systems for burner management, cooling and emergency functions
+      safety_considerations: Loss of control in molten-metal and furnace processes can create severe hazards such as water and molten metal contact, so DCS changes, alarm adjustments and overrides are governed by procedure and reviewed by qualified engineers.
+      defensive_practices:
+        - Restrict engineering workstation access and controller configuration rights to authorised engineers
+        - Keep version-controlled, offline backups of controller configurations, graphics and alarm settings
+        - Apply vendor-qualified updates during planned outages after testing
+        - Limit and monitor connections between the DCS, Level 2 systems and business networks
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+    sources: [nist-sp-800-82r3, isa-62443, nist-ir-8183]
+    related:
+      - technology:hmi
+      - technology:data-historian
+      - technology:safety-plc-and-machine-safety-systems
+      - "PROTECTED_BY control:secure-configuration-management"
+      - "PROTECTED_BY control:tested-software-updates"
+      - "PROTECTED_BY control:safety-system-independence"
+      - threat:unauthorized-control-changes
+      - threat:physical-and-cyber-physical-sabotage
+      - segment:iron-and-steel
+      - segment:aluminum
+      - "GUIDED_BY regulation:isa-iec-62443"
+    last_verified: 2026-12-19
+
+  - slug: hmi
+    name: Human-machine interface (HMI)
+    category: Control systems
+    summary: A human-machine interface is the screen, panel or software through which operators see what a machine or process is doing and give it commands. HMIs range from small touch panels on a single machine to control-room workstations overseeing a whole mill.
+    details:
+      layer: ot
+      what_it_does: Displays machine status, alarms, counts and trends, and lets operators start and stop equipment, select recipes or part programs, acknowledge alarms and enter values within permitted limits.
+      why_it_matters: Operators make decisions based on what the HMI shows. Clear, trustworthy displays help them run equipment safely and productively, while confusing or misleading displays contribute to errors and downtime.
+      role_in_manufacturing: Found at every assembly station, CNC cell, press line, test stand and furnace pulpit. Many HMIs run on standard operating systems, which makes them a common point where IT and OT technologies meet.
+      related_systems:
+        - PLCs, CNC controllers and DCS controllers that the HMI reads from and writes to
+        - Alarm management and event logging
+        - Manufacturing execution systems that provide work instructions
+        - Remote access tools used by support staff
+      safety_considerations: An HMI is not a safety device. Emergency stops and safeguarding must not depend on HMI software, and changes to screens that affect how operators perceive alarms or limits are reviewed before use.
+      defensive_practices:
+        - Use individual or role-based logins for functions that change settings
+        - Disable unused services, ports and removable media on HMI computers where practical
+        - Apply application allowlisting on HMI workstations where the vendor supports it
+        - Keep HMI projects under configuration control with offline backups
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - ISA-101 on human-machine interfaces for process automation (summarised)
+    sources: [nist-sp-800-82r3, isa-62443]
+    related:
+      - technology:plc
+      - technology:scada
+      - technology:cnc-controllers
+      - "PROTECTED_BY control:application-allowlisting"
+      - "PROTECTED_BY control:least-privilege"
+      - "PROTECTED_BY control:human-oversight"
+      - threat:legacy-and-unsupported-systems
+      - threat:unauthorized-control-changes
+    last_verified: 2026-12-19
+
+  - slug: safety-plc-and-machine-safety-systems
+    name: Safety PLCs and machine safety systems
+    category: Control systems
+    summary: Machine safety systems are the dedicated controllers, light curtains, interlocked guards, emergency stops and safety-rated drives that stop hazardous motion before a person can be hurt. Safety PLCs are certified controllers designed to perform these protective functions reliably.
+    details:
+      layer: safety
+      what_it_does: Monitors safety devices such as door switches, light curtains, area scanners, two-hand controls and emergency stop buttons, and removes or limits hazardous energy, for example by safe torque off, when a hazard is detected.
+      why_it_matters: Presses, robots, CNC machines, conveyors and rolling equipment can cause amputations and fatal injuries. Machine safety systems are an engineered layer of protection that must work even when the normal control system fails or is changed.
+      role_in_manufacturing: Protects operators at press lines, robotic weld and assembly cells, machining centres, test cells and coil handling equipment, and supports safe access for setup, maintenance and troubleshooting.
+      related_systems:
+        - Standard PLCs and robot controllers, which request but do not override safety functions
+        - Safety-rated drives and brakes
+        - Lockout/tagout procedures for hazardous energy control
+        - Safety networks and safety-rated communication protocols
+      safety_considerations: Safety functions are designed to a defined performance level or safety integrity level, validated after installation and after any change, and protected from bypassing. Bypassing or tampering with safeguards is a recognised cause of serious injuries.
+      defensive_practices:
+        - Keep safety controllers and safety networks logically separate from general control and business networks wherever possible
+        - Restrict and record access to safety program configuration, with password or key protection
+        - Require safety revalidation after any safety logic or device change
+        - Back up safety configurations and verify checksums or signatures against approved versions
+        - Treat any unexplained change in safety behaviour as both a safety and a security event
+      standards_and_resources:
+        - ISO 13849 and IEC 62061 functional safety of machinery (summarised)
+        - OSHA machine guarding requirements
+        - ANSI/A3 R15.06 industrial robot safety
+        - ISA/IEC 62443 series for security of automation systems
+    sources: [iec-62061-iso-13849, osha-machine-guarding, ansi-ria-r15-06, isa-62443]
+    related:
+      - technology:plc
+      - technology:industrial-robots-and-cobots
+      - technology:cnc-controllers
+      - safety:machine-guarding
+      - safety:functional-safety-of-machinery
+      - safety:lockout-tagout
+      - "PROTECTED_BY control:safety-system-independence"
+      - "PROTECTED_BY control:engineering-change-management"
+      - threat:physical-and-cyber-physical-sabotage
+      - "REGULATED_BY regulation:osha-machine-guarding-1910-212"
+      - "GUIDED_BY regulation:ansi-ria-r15-06"
+    last_verified: 2026-12-19
+
+  - slug: cnc-controllers
+    name: CNC controllers
+    category: Control systems
+    summary: Computer numerical control (CNC) controllers drive machine tools such as mills, lathes, grinders, laser and waterjet cutters and press brakes by executing part programs that define tool paths, speeds and feeds. They turn a digital design into a precise physical part.
+    details:
+      layer: ot
+      what_it_does: Interprets part programs, coordinates multi-axis servo motion, manages tool changes, spindle speeds and coolant, and reports cycle status, alarms and tool wear.
+      why_it_matters: Precision parts for engines, turbines, aircraft, vehicles and machinery are produced on CNC machines. The part program and machine parameters directly determine dimensional accuracy, so their integrity matters for both quality and intellectual property.
+      role_in_manufacturing: Used in precision machine shops, engine and turbine plants, aerospace component plants and die and mould shops. Part programs often move from CAM software to machines over a shop network or file transfer system.
+      related_systems:
+        - CAD/CAM software that generates part programs
+        - Program management and distributed numerical control (DNC) file servers
+        - Tool presetters, probes and coordinate measuring machines
+        - Machine monitoring and MTConnect or OPC UA data collection
+        - Machine safety systems such as interlocked doors
+      safety_considerations: Incorrect programs or offsets can cause crashes that damage machines and eject parts or tooling. Program changes are proven out at reduced speed under controlled conditions, and door interlocks and guarding must never be defeated.
+      defensive_practices:
+        - Transfer part programs through a managed, access-controlled program repository rather than ad hoc USB media
+        - Verify program versions and approvals before release to the machine
+        - Segment CNC machines into cell zones and restrict outbound connections
+        - Protect older CNC operating systems that cannot be updated with compensating controls
+        - Treat part programs for controlled or export-restricted parts as sensitive information
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+        - NIST SP 800-171 for controlled unclassified information in defense supply chains
+        - OSHA machine guarding requirements
+    sources: [nist-sp-800-82r3, nist-ir-8183, nist-sp-800-171, osha-machine-guarding]
+    related:
+      - technology:cad-cam-cae
+      - technology:hmi
+      - technology:machine-vision
+      - technology:predictive-maintenance
+      - product:cnc-machine-tools
+      - facility:precision-machine-shop
+      - "PROTECTED_BY control:approved-software-management"
+      - "PROTECTED_BY control:network-segmentation"
+      - threat:intellectual-property-theft
+      - threat:legacy-and-unsupported-systems
+      - segment:industrial-and-metalworking-machinery
+      - segment:aerospace
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------- Automation and robotics
+  - slug: industrial-robots-and-cobots
+    name: Industrial robots and collaborative robots
+    category: Automation and robotics
+    summary: Industrial robots are programmable multi-axis manipulators that weld, paint, handle, assemble and inspect parts. Collaborative robots, or cobots, are designed to work near people under specific risk-assessed conditions, usually with limited speed and force.
+    details:
+      layer: ot
+      what_it_does: Executes taught or offline-programmed motion paths and process instructions, coordinates with PLCs and vision systems, and controls end-of-arm tools such as weld guns, grippers and dispensers.
+      why_it_matters: Robots deliver repeatable quality in body shops, paint shops, foundries and machine tending, and take people away from hazardous, heavy or repetitive tasks. They are also powerful moving machines whose safeguarding must be engineered carefully.
+      role_in_manufacturing: Concentrated in vehicle body-in-white and paint operations, and widely used in parts plants, appliance assembly, electrical equipment manufacturing, foundry casting handling, forging and machine tending.
+      related_systems:
+        - Robot controllers and teach pendants
+        - Line PLCs and safety controllers that coordinate cells
+        - Machine vision for guidance and inspection
+        - Offline programming and simulation software
+        - Production and maintenance data collection
+      safety_considerations: Most robot injuries occur during programming, maintenance and troubleshooting rather than normal operation. Risk assessment, safeguarding, safe speed and force limits for collaborative applications, and lockout/tagout are essential.
+      defensive_practices:
+        - Control access to robot controllers, pendants and offline programming tools
+        - Back up robot programs and configuration, and compare them against approved versions
+        - Segment robot cells and restrict remote vendor access to approved, monitored sessions
+        - Revalidate safety configuration after program or hardware changes
+      standards_and_resources:
+        - ANSI/A3 R15.06 industrial robot safety (aligned with ISO 10218)
+        - OSHA technical guidance on industrial robots
+        - ISA/IEC 62443 series
+    sources: [ansi-ria-r15-06, osha-robotics, isa-62443]
+    related:
+      - technology:safety-plc-and-machine-safety-systems
+      - technology:machine-vision
+      - technology:autonomous-mobile-robots
+      - technology:plc
+      - product:industrial-robots
+      - safety:industrial-robot-safety
+      - "PROTECTED_BY control:secure-backups"
+      - "PROTECTED_BY control:remote-access-governance"
+      - threat:third-party-remote-access
+      - threat:unauthorized-control-changes
+      - segment:motor-vehicles-and-parts
+      - "GUIDED_BY regulation:ansi-ria-r15-06"
+    last_verified: 2026-12-19
+
+  - slug: autonomous-mobile-robots
+    name: Autonomous mobile robots (AMRs) and automated guided vehicles
+    category: Automation and robotics
+    summary: Autonomous mobile robots and automated guided vehicles move materials, kits and parts around factories and warehouses without a driver. AMRs navigate using onboard sensors and maps, while traditional AGVs follow fixed paths.
+    details:
+      layer: ot
+      what_it_does: Receives transport missions from a fleet manager, navigates aisles and docks, avoids obstacles and people, and hands off loads to conveyors, workstations or storage.
+      why_it_matters: Line-side delivery and intralogistics keep assembly lines supplied. Mobile robots can improve flow and reduce forklift traffic, but they rely on wireless networks and fleet software that become part of the production critical path.
+      role_in_manufacturing: Used to deliver kits and sequenced parts to vehicle and appliance assembly lines, move work-in-process between machining cells, and transport finished goods to shipping.
+      related_systems:
+        - Fleet management software
+        - Wireless networks, including Wi-Fi and private cellular
+        - Warehouse management and MES systems that generate missions
+        - Safety-rated laser scanners on each vehicle
+      safety_considerations: Mobile robots share space with pedestrians and powered industrial trucks. Traffic planning, safety-rated sensing, speed limits and clearly marked routes are required, and safety settings should only be changed by trained people.
+      defensive_practices:
+        - Put fleet managers and vehicles on dedicated, segmented wireless networks
+        - Control and log changes to maps, zones and safety fields
+        - Restrict vendor remote access to approved, monitored sessions
+        - Plan manual material delivery as a fallback if the fleet is unavailable
+      standards_and_resources:
+        - ANSI/A3 R15.08 industrial mobile robot safety (summarised)
+        - OSHA powered industrial truck guidance for shared traffic areas
+        - NIST SP 800-82 Rev. 3
+    sources: [ansi-ria-r15-06, osha-pit, nist-sp-800-82r3]
+    related:
+      - technology:industrial-robots-and-cobots
+      - technology:private-5g
+      - technology:mes
+      - safety:powered-industrial-trucks
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:business-continuity"
+      - threat:denial-of-service
+      - threat:cloud-and-saas-dependency
+    last_verified: 2026-12-19
+
+  - slug: machine-vision
+    name: Machine vision
+    category: Automation and robotics
+    summary: Machine vision systems use cameras, lighting and image-processing software to inspect parts, read codes, measure features and guide robots. They are a core tool for error-proofing and automated quality inspection.
+    details:
+      layer: ot
+      what_it_does: Captures images, compares them with inspection rules or trained models, and reports pass or fail results, measurements and part identity to PLCs and quality systems.
+      why_it_matters: Vision inspection catches defects and assembly errors before they reach customers, and provides traceability records that regulated industries such as automotive and aerospace rely on.
+      role_in_manufacturing: Verifies weld seams, fastener presence, connector seating, label and code reading, surface defects on rolled metal, and dimensions of machined parts. Also guides robots in bin picking and assembly.
+      related_systems:
+        - Smart cameras and vision controllers
+        - PLCs and robot controllers that act on vision results
+        - Quality management and traceability systems
+        - Industrial AI models for complex inspection
+      safety_considerations: Vision is normally a quality function, not a safety function. Where cameras are used for safeguarding, only safety-rated devices validated for that purpose may be relied on.
+      defensive_practices:
+        - Control changes to inspection programs, thresholds and reference images under change management
+        - Protect image archives that may reveal proprietary product designs
+        - Monitor for unexpected changes in pass or fail rates that may indicate tampering or drift
+        - Segment vision systems with the cells they serve
+      standards_and_resources:
+        - IATF 16949 and AS9100 quality management expectations for inspection and traceability (summarised)
+        - NIST SP 800-82 Rev. 3
+    sources: [iatf-16949, as9100, nist-sp-800-82r3]
+    related:
+      - technology:quality-management-systems
+      - technology:industrial-ai
+      - technology:industrial-robots-and-cobots
+      - "PROTECTED_BY control:engineering-change-management"
+      - threat:counterfeit-and-nonconforming-parts
+      - threat:unauthorized-control-changes
+      - "GUIDED_BY regulation:iatf-16949"
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------- Production systems
+  - slug: mes
+    name: Manufacturing execution system (MES)
+    category: Production systems
+    summary: A manufacturing execution system manages and records what happens on the shop floor in real time, from releasing work orders and work instructions to tracking parts, materials, quality checks and production counts.
+    details:
+      layer: cross
+      what_it_does: Dispatches orders and sequences to lines, provides electronic work instructions, records genealogy and serial numbers, enforces process interlocks such as required quality checks, and reports output, scrap and downtime.
+      why_it_matters: In just-in-time and just-in-sequence production, the MES is the link between customer demand and the shop floor. If it is unavailable, many plants cannot build, label or ship product with the traceability their customers require.
+      role_in_manufacturing: Vehicle assembly plants use MES to build in customer order sequence, aerospace plants use it to manage controlled work instructions and records, and metals producers use it to track heats, slabs and coils through the mill.
+      related_systems:
+        - ERP systems that send orders and receive confirmations
+        - PLCs, HMIs and test stands that report results
+        - Quality management and traceability systems
+        - Data historians and analytics platforms
+        - Warehouse and logistics systems
+      safety_considerations: The MES usually does not control hazardous energy directly, but it can push recipes, parameters or work instructions to equipment. Those interfaces are reviewed so that wrong data cannot create unsafe machine conditions.
+      defensive_practices:
+        - Place the MES in a dedicated zone between enterprise and control networks
+        - Plan and rehearse manual or degraded-mode production if the MES is unavailable
+        - Protect MES databases and genealogy records with tested backups
+        - Restrict and monitor interfaces between the MES, ERP and cloud services
+      standards_and_resources:
+        - ISA-95 / IEC 62264 enterprise-control system integration model (summarised)
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+        - NIST SP 800-82 Rev. 3
+    sources: [nist-ir-8183, nist-sp-800-82r3, nist-csf-2]
+    related:
+      - technology:erp
+      - technology:plc
+      - technology:quality-management-systems
+      - technology:data-historian
+      - "PROTECTED_BY control:it-ot-separation"
+      - "PROTECTED_BY control:business-continuity"
+      - "PROTECTED_BY control:offline-backups"
+      - threat:ransomware
+      - threat:it-ot-convergence-exposure
+      - incident:toyota-supplier-cyberattack-2022
+      - "GUIDED_BY regulation:nist-ir-8183-manufacturing-profile"
+      - segment:motor-vehicles-and-parts
+    last_verified: 2026-12-19
+
+  - slug: data-historian
+    name: Data historian
+    category: Production systems
+    summary: A data historian is a database designed to collect and store large volumes of time-stamped measurements from machines and processes, such as temperatures, currents, cycle times and alarms, so they can be trended and analysed.
+    details:
+      layer: cross
+      what_it_does: Collects data from PLCs, DCS, SCADA and sensors, compresses and stores it for long periods, and serves it to engineers, analytics tools and business reporting.
+      why_it_matters: Historian data supports troubleshooting, quality investigations, energy management and predictive maintenance. Because so many groups want access, historians frequently sit across the IT and OT boundary.
+      role_in_manufacturing: Records furnace and caster temperatures in steel and aluminum plants, spindle loads in machining, end-of-line test results for motors and transformers, and paint shop conditions in vehicle plants.
+      related_systems:
+        - Control systems that supply data
+        - Enterprise analytics and cloud platforms
+        - Predictive maintenance and industrial AI applications
+        - MES and quality systems
+      safety_considerations: Historian records are often used in incident and quality investigations, so their integrity and time accuracy matter. Reading from the historian should never require direct access to control networks.
+      defensive_practices:
+        - Replicate historian data to a separate enterprise-side copy so business users do not connect into OT
+        - Allow only one-way or tightly controlled data flows from OT to IT
+        - Monitor and restrict accounts with write or administrative rights
+        - Keep historian servers patched under a risk-based process
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3 (DMZ and data flow guidance)
+        - ISA/IEC 62443 series (zones and conduits)
+    sources: [nist-sp-800-82r3, isa-62443]
+    related:
+      - technology:scada
+      - technology:distributed-control-system
+      - technology:predictive-maintenance
+      - technology:edge-computing
+      - "PROTECTED_BY control:it-ot-separation"
+      - "PROTECTED_BY control:controlled-communication"
+      - threat:it-ot-convergence-exposure
+    last_verified: 2026-12-19
+
+  - slug: quality-management-systems
+    name: Quality management and traceability systems
+    category: Production systems
+    summary: Quality management systems are the software and records used to plan inspections, capture measurements, manage nonconformances and corrective actions, and trace each part back to its materials, process and test results.
+    details:
+      layer: enterprise_it
+      what_it_does: Stores inspection plans, statistical process control data, certificates of conformance, calibration records and nonconformance reports, and links them to serial or lot numbers.
+      why_it_matters: Automotive, aerospace, rail and electrical equipment customers require evidence that each part meets specification. Accurate traceability supports recalls, airworthiness and safety investigations, and helps detect counterfeit or nonconforming parts.
+      role_in_manufacturing: Captures coordinate measuring machine results, end-of-line test data, material certificates from mills and foundries, and supplier quality records across the tiered supply chain.
+      related_systems:
+        - MES and machine vision systems
+        - Laboratory and metrology systems
+        - ERP and supplier portals
+        - PLM systems holding specifications
+      safety_considerations: Quality records can be safety-critical when they support the conformity of brakes, structural parts, pressure equipment or aircraft components. Records must be accurate and protected from unauthorised alteration.
+      defensive_practices:
+        - Restrict who can approve, alter or delete quality records and keep an audit trail
+        - Back up quality data and test that it can be restored
+        - Verify the authenticity of supplier certificates and records
+        - Watch for unusual changes to specifications, limits or results
+      standards_and_resources:
+        - ISO 9001 quality management (summarised)
+        - IATF 16949 automotive quality management (summarised)
+        - AS9100 aerospace quality management (summarised)
+    sources: [iso-9001, iatf-16949, as9100]
+    related:
+      - technology:mes
+      - technology:machine-vision
+      - technology:plm
+      - "PROTECTED_BY control:secure-backups"
+      - "PROTECTED_BY control:least-privilege"
+      - threat:counterfeit-and-nonconforming-parts
+      - threat:insider-threat
+      - "GUIDED_BY regulation:iso-9001"
+      - "GUIDED_BY regulation:iatf-16949"
+      - "GUIDED_BY regulation:as9100"
+      - segment:aerospace
+    last_verified: 2026-12-19
+
+  - slug: predictive-maintenance
+    name: Predictive maintenance
+    category: Production systems
+    summary: Predictive maintenance uses condition data such as vibration, temperature, current and oil analysis to estimate when equipment is likely to fail, so it can be serviced before an unplanned breakdown.
+    details:
+      layer: cross
+      what_it_does: Collects condition-monitoring data, compares it with baselines or models, and generates alerts and work orders when equipment health deteriorates.
+      why_it_matters: Unplanned downtime on a press, rolling mill stand, furnace, robot or machining centre can stop a line and disrupt deliveries. Predictive approaches help plan maintenance and protect long-lead-time equipment.
+      role_in_manufacturing: Applied to mill drives and gearboxes, crane hoists, spindles, pumps and compressors, robot reducers and transformer test equipment. Often delivered through vendor platforms that need data connectivity.
+      related_systems:
+        - IIoT sensors and edge devices
+        - Data historians and analytics platforms
+        - Computerised maintenance management systems
+        - Vendor cloud services
+      safety_considerations: Acting on maintenance alerts still requires normal lockout/tagout and safe work procedures. Predictive tools support, but do not replace, inspections required by safety regulations, such as for cranes.
+      defensive_practices:
+        - Prefer architectures where condition data flows outward without opening inbound paths to control systems
+        - Review vendor cloud connections and data use in contracts
+        - Inventory and segment condition-monitoring sensors and gateways
+        - Validate models and alerts with maintenance engineers before automating decisions
+      standards_and_resources:
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+        - NIST SP 800-82 Rev. 3
+        - DOE Advanced Materials and Manufacturing Technologies Office resources on smart manufacturing
+    sources: [nist-ir-8183, nist-sp-800-82r3, doe-amo]
+    related:
+      - technology:iiot-sensors
+      - technology:edge-computing
+      - technology:industrial-ai
+      - technology:data-historian
+      - "PROTECTED_BY control:supplier-governance"
+      - "PROTECTED_BY control:controlled-communication"
+      - threat:cloud-and-saas-dependency
+      - threat:third-party-remote-access
+      - guidance:long-lead-time-equipment-spares
+    last_verified: 2026-12-19
+
+  - slug: building-and-energy-management
+    name: Building and energy management systems
+    category: Production systems
+    summary: Building and energy management systems control and monitor heating, ventilation, air conditioning, lighting, compressed air, electrical distribution and energy use across factory buildings and utility plants.
+    details:
+      layer: ot
+      what_it_does: Schedules and controls HVAC and utility equipment, meters electricity, gas and water, manages demand and alarms on abnormal conditions.
+      why_it_matters: Energy-intensive operations such as electric arc furnaces, smelting, heat treatment and paint shops depend on reliable power and utilities, and paint, battery and electronics areas need tightly controlled environments.
+      role_in_manufacturing: Manages paint booth air, clean and dry rooms in battery cell plants, compressed air systems, ventilation for welding and foundry areas, and plant electrical substations.
+      related_systems:
+        - SCADA and power monitoring systems
+        - Fire alarm and life-safety systems, which remain independent
+        - Utility metering and demand response platforms
+        - Facility vendor remote support tools
+      safety_considerations: Ventilation, dust collection and environmental controls can have health and safety functions, for example in welding, foundry and battery areas. Changes are reviewed for their effect on air quality and life-safety systems.
+      defensive_practices:
+        - Include building and energy systems in the OT asset inventory
+        - Separate them from production and business networks with controlled connections
+        - Govern facility vendor remote access the same way as production vendor access
+        - Plan for power loss and utility disruption in business continuity
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3 (building automation is in scope of OT)
+        - ENERGY STAR for Industry resources
+        - DOE Advanced Materials and Manufacturing Technologies Office
+    sources: [nist-sp-800-82r3, epa-energy-star-industry, doe-amo]
+    related:
+      - technology:scada
+      - technology:iiot-sensors
+      - guidance:energy-resilience
+      - guidance:power-loss-response
+      - "PROTECTED_BY control:asset-inventory"
+      - "PROTECTED_BY control:remote-access-governance"
+      - threat:third-party-remote-access
+      - facility:battery-cell-plant
+      - facility:electric-arc-furnace-mill
+    last_verified: 2026-12-19
+
+  # ------------------------------------------- Enterprise and engineering systems
+  - slug: erp
+    name: Enterprise resource planning (ERP)
+    category: Enterprise and engineering systems
+    summary: Enterprise resource planning systems run the business side of manufacturing, including orders, purchasing, inventory, production planning, finance and shipping.
+    details:
+      layer: enterprise_it
+      what_it_does: Translates customer demand into production plans and material requirements, issues purchase orders and supplier releases, tracks inventory and handles invoicing and financial records.
+      why_it_matters: Tiered automotive, aerospace and machinery supply chains exchange schedules, releases and advance shipping notices electronically. When ERP is unavailable, a plant may be able to run machines but unable to know what to build, order or ship.
+      role_in_manufacturing: Connects OEMs with tier-1, tier-2 and tier-3 suppliers through electronic data interchange and supplier portals, and plans melt, rolling and finishing schedules in metals producers.
+      related_systems:
+        - MES and warehouse management systems
+        - Supplier portals and electronic data interchange
+        - PLM systems that supply bills of materials
+        - Cloud and software-as-a-service platforms
+      safety_considerations: ERP has no direct control over machines, but disruptions can push production into unusual, rushed or manual modes, which can increase safety and quality risk if not managed.
+      defensive_practices:
+        - Require multifactor authentication for ERP and supplier portal access
+        - Keep ERP and its integrations outside control networks, with brokered data exchange
+        - Maintain offline backups and rehearse ERP recovery
+        - Plan manual order, receiving and shipping procedures for outages
+      standards_and_resources:
+        - NIST Cybersecurity Framework 2.0
+        - CISA StopRansomware Guide
+        - ISO/IEC 27001
+    sources: [nist-csf-2, cisa-stopransomware, iso-27001]
+    related:
+      - technology:mes
+      - technology:plm
+      - "PROTECTED_BY control:multifactor-authentication"
+      - "PROTECTED_BY control:offline-backups"
+      - "PROTECTED_BY control:it-ot-separation"
+      - threat:ransomware
+      - threat:cloud-and-saas-dependency
+      - incident:honda-ransomware-2020
+      - category:original-equipment-manufacturers
+      - category:tier-1-system-suppliers
+    last_verified: 2026-12-19
+
+  - slug: plm
+    name: Product lifecycle management (PLM)
+    category: Enterprise and engineering systems
+    summary: Product lifecycle management systems hold the authoritative product definition, including designs, specifications, bills of materials, engineering changes and compliance information, from concept through retirement.
+    details:
+      layer: enterprise_it
+      what_it_does: Manages versions of CAD models and documents, controls engineering change processes, publishes released bills of materials and shares design data with suppliers.
+      why_it_matters: PLM content is among a manufacturer's most valuable intellectual property, and for defense and aerospace work it may include controlled unclassified or export-controlled technical data.
+      role_in_manufacturing: Coordinates design collaboration between OEMs and suppliers for vehicles, aircraft, engines, turbines, machinery and electrical equipment, and feeds released designs to manufacturing engineering and CAM.
+      related_systems:
+        - CAD, CAM and CAE tools
+        - ERP for bills of materials and costing
+        - Supplier collaboration portals
+        - Quality management systems
+      safety_considerations: Unauthorised or erroneous changes to released designs or specifications could lead to nonconforming or unsafe products, so engineering change control and approval are essential.
+      defensive_practices:
+        - Classify product data and apply access controls by programme, role and export status
+        - Monitor large or unusual downloads of design data
+        - Share data with suppliers through controlled, logged collaboration channels
+        - Meet NIST SP 800-171 and CMMC expectations where controlled unclassified information is involved
+      standards_and_resources:
+        - NIST SP 800-171
+        - Cybersecurity Maturity Model Certification (CMMC) program
+        - Export Administration Regulations and ITAR (for controlled technical data)
+    sources: [nist-sp-800-171, dod-cmmc, bis-ear, ddtc-itar]
+    related:
+      - technology:cad-cam-cae
+      - technology:erp
+      - technology:quality-management-systems
+      - "PROTECTED_BY control:least-privilege"
+      - "PROTECTED_BY control:behavioral-analytics"
+      - threat:intellectual-property-theft
+      - threat:insider-threat
+      - "REGULATED_BY regulation:nist-sp-800-171"
+      - "REGULATED_BY regulation:cmmc"
+      - "REGULATED_BY regulation:itar"
+      - guidance:intellectual-property-protection
+    last_verified: 2026-12-19
+
+  - slug: cad-cam-cae
+    name: CAD, CAM and CAE software
+    category: Enterprise and engineering systems
+    summary: Computer-aided design (CAD) creates product geometry, computer-aided engineering (CAE) simulates performance such as stress, heat and flow, and computer-aided manufacturing (CAM) turns designs into machine tool paths and programs.
+    details:
+      layer: enterprise_it
+      what_it_does: Produces 3D models, drawings and simulations, and generates part programs for CNC machines, robots and additive manufacturing systems.
+      why_it_matters: These tools encode the design intent and manufacturing know-how that differentiate a manufacturer. They often run on powerful engineering workstations that also connect to shop-floor equipment.
+      role_in_manufacturing: Used by design engineers at OEMs and suppliers, manufacturing engineers programming machining and robotic cells, and tooling shops designing dies, moulds and fixtures.
+      related_systems:
+        - PLM systems for version control
+        - CNC controllers and program repositories
+        - Additive manufacturing build preparation software
+        - Licence servers and cloud services
+      safety_considerations: Errors or unauthorised edits to models or tool paths can produce defective parts or machine crashes. Released data passes through review and controlled release before reaching production.
+      defensive_practices:
+        - Harden engineering workstations and restrict administrator rights
+        - Keep CAD/CAM data in managed repositories rather than local or removable storage
+        - Verify the integrity of files moved from engineering to the shop floor
+        - Obtain software only from trusted sources and track licences and updates
+      standards_and_resources:
+        - NIST SP 800-171
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+    sources: [nist-sp-800-171, nist-ir-8183]
+    related:
+      - technology:plm
+      - technology:cnc-controllers
+      - technology:additive-manufacturing
+      - technology:digital-twins
+      - "PROTECTED_BY control:secure-configuration-management"
+      - "PROTECTED_BY control:approved-software-management"
+      - threat:intellectual-property-theft
+      - threat:software-supply-chain-compromise
+      - category:engineering-and-software-providers
+    last_verified: 2026-12-19
+
+  # ------------------------------------------------------ Industrial networking
+  - slug: industrial-networks
+    name: Industrial networks and protocols
+    category: Industrial networking
+    summary: Industrial networks connect controllers, drives, robots, sensors and operator stations using industrial Ethernet, fieldbus and wireless technologies designed for deterministic, real-time communication.
+    details:
+      layer: ot
+      what_it_does: Carries control commands, I/O data, safety messages and diagnostics between devices, usually in real time with strict timing requirements.
+      why_it_matters: Many industrial protocols were designed for closed environments and offer limited built-in authentication. Network architecture, segmentation and monitoring therefore carry much of the protection burden.
+      role_in_manufacturing: Links every station of an assembly line, every axis in a machining cell and every drive in a rolling mill, often spanning very large buildings and harsh environments with electrical noise and heat.
+      related_systems:
+        - Managed industrial switches, routers and firewalls
+        - Wireless access points and private cellular networks
+        - Safety protocols running over the same physical network
+        - Network monitoring sensors
+      safety_considerations: Network disruptions can stop machines or trigger safe stops. Changes to network equipment that carries safety or control traffic are planned, tested and made during agreed windows.
+      defensive_practices:
+        - Document network architecture and keep it current
+        - Use zones and conduits so each cell or line communicates only as needed
+        - Disable unused switch ports and protocols
+        - Monitor passively for new devices, unexpected protocols and abnormal traffic
+        - Plan network changes through engineering change management
+      standards_and_resources:
+        - ISA/IEC 62443 series (zones and conduits)
+        - NIST SP 800-82 Rev. 3
+        - OPC UA (IEC 62541) security model (summarised)
+    sources: [isa-62443, nist-sp-800-82r3]
+    related:
+      - technology:plc
+      - technology:private-5g
+      - technology:ot-asset-inventory-and-monitoring
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:industrial-network-monitoring"
+      - threat:it-ot-convergence-exposure
+      - threat:denial-of-service
+      - "GUIDED_BY regulation:isa-iec-62443"
+    last_verified: 2026-12-19
+
+  - slug: iiot-sensors
+    name: Industrial Internet of Things (IIoT) sensors
+    category: Industrial networking
+    summary: IIoT sensors are network-connected devices that measure vibration, temperature, energy, position, air quality and other conditions, often added to existing equipment to provide data without changing the control system.
+    details:
+      layer: cross
+      what_it_does: Collects measurements and sends them through gateways or wireless networks to edge devices, historians or cloud platforms for monitoring and analysis.
+      why_it_matters: IIoT makes it affordable to monitor older machines and whole plants, but each device and gateway is another connected asset that needs an owner, updates and secure configuration.
+      role_in_manufacturing: Retrofitted to presses, spindles, motors, compressors and furnaces, used for energy metering, and embedded in tooling and fixtures to track usage.
+      related_systems:
+        - Edge computing gateways
+        - Cloud analytics platforms
+        - Predictive maintenance applications
+        - Wireless and private cellular networks
+      safety_considerations: Monitoring devices should not be wired into safety functions unless rated for that purpose, and installing sensors on equipment requires the same energy isolation and permits as any maintenance.
+      defensive_practices:
+        - Inventory all IIoT devices and gateways, including those installed by vendors
+        - Change default credentials and disable unused services
+        - Place devices on separate networks from control equipment
+        - Ensure suppliers provide update support and security information
+      standards_and_resources:
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+        - CISA Secure by Design principles
+        - ISA/IEC 62443 series
+    sources: [nist-ir-8183, cisa-secure-by-design, isa-62443]
+    related:
+      - technology:edge-computing
+      - technology:predictive-maintenance
+      - technology:ot-asset-inventory-and-monitoring
+      - "PROTECTED_BY control:asset-inventory"
+      - "PROTECTED_BY control:secure-configuration-management"
+      - threat:it-ot-convergence-exposure
+      - threat:software-supply-chain-compromise
+      - "GUIDED_BY regulation:cisa-secure-by-design"
+    last_verified: 2026-12-19
+
+  - slug: edge-computing
+    name: Edge computing
+    category: Industrial networking
+    summary: Edge computing places processing power close to machines on the factory floor so data can be filtered, analysed and acted on locally rather than sent to a distant data centre or cloud.
+    details:
+      layer: cross
+      what_it_does: Runs analytics, protocol translation, vision and AI models on industrial PCs or gateways near the equipment, and forwards selected data to enterprise or cloud systems.
+      why_it_matters: Edge devices reduce latency and bandwidth needs and keep production analytics running when cloud links are unavailable, but they bridge OT and IT and must be managed as critical assets.
+      role_in_manufacturing: Hosts inspection models beside vision cameras, aggregates machine data in machining cells, and runs local dashboards and alerts on assembly lines and in mills.
+      related_systems:
+        - IIoT sensors and controllers
+        - Data historians and cloud platforms
+        - Industrial AI and machine vision applications
+        - Container and orchestration platforms
+      safety_considerations: Edge applications that write back to controllers can affect machine behaviour, so write paths are limited, reviewed and tested like any control change.
+      defensive_practices:
+        - Define whether each edge device belongs to an OT or IT zone and protect it accordingly
+        - Prefer read-only data collection; strictly control any write path to equipment
+        - Centrally manage updates, configuration and credentials for edge fleets
+        - Log edge device activity to the central security logging system
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+    sources: [nist-sp-800-82r3, isa-62443]
+    related:
+      - technology:iiot-sensors
+      - technology:industrial-ai
+      - technology:data-historian
+      - technology:smart-factory-integration
+      - "PROTECTED_BY control:controlled-communication"
+      - "PROTECTED_BY control:centralized-security-logging"
+      - threat:it-ot-convergence-exposure
+      - threat:cloud-and-saas-dependency
+    last_verified: 2026-12-19
+
+  - slug: remote-access-systems
+    name: Remote access systems
+    category: Industrial networking
+    summary: Remote access systems let employees, OEMs, machine builders and integrators connect to plant equipment from elsewhere for support, troubleshooting and monitoring. They are valuable for uptime and a common point of exposure.
+    details:
+      layer: cross
+      what_it_does: Provides authenticated connections, often through jump hosts, secure gateways or vendor portals, to engineering workstations, HMIs, robots and machine controllers.
+      why_it_matters: Machine tools, robots, test stands and furnaces are frequently supported by their builders remotely. Unmanaged or always-on remote connections can bypass the protections of the plant network.
+      role_in_manufacturing: Used by robot and machine tool vendors to diagnose faults, by central engineering teams supporting multiple plants, and by suppliers maintaining specialised equipment such as presses, furnaces and battery formation lines.
+      related_systems:
+        - Firewalls and demilitarised zones between IT and OT
+        - Identity providers and multifactor authentication
+        - Session recording and logging tools
+        - Vendor-embedded cellular or cloud connectivity on machines
+      safety_considerations: A remote user cannot see who is near a machine. Remote changes or starts are coordinated with on-site staff and lockout/tagout, and safety-relevant changes require local verification.
+      defensive_practices:
+        - Provide a single, managed remote access path rather than many vendor-specific connections
+        - Require multifactor authentication and individual accounts for every remote user
+        - Enable vendor access only when needed, approved and supervised, then disconnect it
+        - Record and review remote sessions to sensitive systems
+        - Find and remove unmanaged connections such as embedded modems or cellular gateways
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - ISA/IEC 62443 series
+    sources: [nist-sp-800-82r3, cisa-cpg, isa-62443]
+    related:
+      - technology:industrial-robots-and-cobots
+      - technology:cnc-controllers
+      - "PROTECTED_BY control:secure-remote-access-architecture"
+      - "PROTECTED_BY control:remote-access-governance"
+      - "PROTECTED_BY control:multifactor-authentication"
+      - threat:third-party-remote-access
+      - threat:it-ot-convergence-exposure
+      - "GUIDED_BY regulation:cisa-cpgs"
+    last_verified: 2026-12-19
+
+  # -------------------------------------------------------- Security operations
+  - slug: ot-asset-inventory-and-monitoring
+    name: OT asset inventory and monitoring platforms
+    category: Security operations
+    summary: OT asset inventory and monitoring platforms discover the controllers, robots, CNC machines, HMIs and network devices on industrial networks, usually by listening passively, and alert defenders to unexpected devices, changes and communications.
+    details:
+      layer: ot
+      what_it_does: Builds and maintains an inventory of OT assets with firmware and software versions, maps communication between them, and detects anomalies such as new connections, configuration downloads or unusual protocols.
+      why_it_matters: Manufacturers often have many generations of equipment from many builders. Knowing what is connected is the foundation for segmentation, vulnerability management and incident response.
+      role_in_manufacturing: Provides plant-wide visibility across assembly, machining, paint, metals processing and utilities, and gives security teams OT context they cannot get from IT tools.
+      related_systems:
+        - Network switches with traffic mirroring
+        - Security information and event management systems
+        - Configuration management databases
+        - Vulnerability and patch management processes
+      safety_considerations: Active scanning can disrupt some industrial devices. Passive methods are preferred, and any active querying is tested and approved with operations before use.
+      defensive_practices:
+        - Start with passive monitoring at key network points
+        - Reconcile discovered assets with engineering records and assign owners
+        - Tune alerts with control engineers so they reflect real operational risk
+        - Feed findings into change management and incident response
+        - Protect the inventory itself as sensitive information
+      standards_and_resources:
+        - CISA Cross-Sector Cybersecurity Performance Goals (asset inventory)
+        - NIST SP 800-82 Rev. 3
+        - MITRE ATT&CK for ICS (defensive knowledge base)
+    sources: [cisa-cpg, nist-sp-800-82r3, mitre-attack-ics]
+    related:
+      - technology:industrial-networks
+      - technology:iiot-sensors
+      - "PROTECTED_BY control:asset-inventory"
+      - "PROTECTED_BY control:industrial-network-monitoring"
+      - "PROTECTED_BY control:industrial-anomaly-detection"
+      - threat:legacy-and-unsupported-systems
+      - threat:unauthorized-control-changes
+      - "GUIDED_BY regulation:cisa-cpgs"
+    last_verified: 2026-12-19
+
+  # ------------------------------------------------------ Emerging technologies
+  - slug: additive-manufacturing
+    name: Additive manufacturing (3D printing)
+    category: Emerging technologies
+    summary: Additive manufacturing builds parts layer by layer from digital models using metal powders, wire, polymers or composites. It enables complex geometries, lighter parts, rapid prototyping and on-demand spare parts.
+    details:
+      layer: cross
+      what_it_does: Converts a 3D model into build instructions and fuses material layer by layer using processes such as powder bed fusion, directed energy deposition, binder jetting and material extrusion.
+      why_it_matters: Aerospace, defense, energy and tooling manufacturers use additive manufacturing for parts that are difficult or impossible to machine or cast, and for replacing obsolete spares. The digital build file effectively is the part, so its integrity and confidentiality matter.
+      role_in_manufacturing: Produces aircraft engine and turbine components, lightweight brackets, conformal-cooled tooling, jigs and fixtures, and short-run spare parts for machinery and rail equipment.
+      related_systems:
+        - CAD and build preparation software
+        - PLM and quality systems for part qualification
+        - Machine controllers and in-process monitoring sensors
+        - Powder handling and inert gas systems
+      safety_considerations: Fine metal powders can be combustible and harmful to inhale, and processes use lasers, electron beams and inert gases. Powder handling, ventilation, housekeeping and combustible dust controls are essential.
+      defensive_practices:
+        - Protect build files and process parameters as sensitive and, where applicable, export-controlled data
+        - Verify file integrity between design approval and the printer
+        - Qualify parts through documented, controlled processes and inspection
+        - Segment printers and restrict vendor remote access
+      standards_and_resources:
+        - ISO/ASTM 52900 additive manufacturing terminology (summarised)
+        - Manufacturing USA institutes working on additive manufacturing
+        - OSHA combustible dust resources
+        - NIST SP 800-171 for controlled technical data
+    sources: [manufacturing-usa, nist-mep, osha-combustible-dust, nist-sp-800-171]
+    related:
+      - technology:cad-cam-cae
+      - technology:digital-twins
+      - technology:advanced-materials-processing
+      - safety:combustible-metal-dust
+      - "PROTECTED_BY control:engineering-change-management"
+      - threat:intellectual-property-theft
+      - threat:counterfeit-and-nonconforming-parts
+      - segment:aerospace
+      - "GUIDED_BY regulation:nist-sp-800-171"
+    last_verified: 2026-12-19
+
+  - slug: digital-twins
+    name: Digital twins
+    category: Emerging technologies
+    summary: A digital twin is a virtual model of a product, machine, line or factory that is kept in step with its physical counterpart using real data, so engineers can simulate, monitor and optimise it.
+    details:
+      layer: cross
+      what_it_does: Combines design models, simulation and live operating data to predict behaviour, test changes virtually, plan maintenance and train staff.
+      why_it_matters: Twins let manufacturers commission lines virtually, test PLC and robot programs before deployment and explore what-if scenarios without disrupting production. They also concentrate detailed knowledge of how a plant works, which makes them sensitive.
+      role_in_manufacturing: Used for virtual commissioning of automotive body shops and assembly lines, modelling rolling mill and caster behaviour, and tracking the condition of turbines, engines and aircraft components in service.
+      related_systems:
+        - CAD, CAE and PLM systems
+        - Data historians and IIoT platforms
+        - PLC and robot simulation tools
+        - Industrial AI models
+      safety_considerations: Simulation results are only as good as the model. Changes proven in a twin still need physical verification, and safety functions must be validated on the real equipment.
+      defensive_practices:
+        - Treat twin models and plant layouts as sensitive information with access controls
+        - Keep any write-back path from the twin to real equipment tightly controlled and reviewed
+        - Validate data feeds to the twin for integrity
+        - Include twin platforms in asset inventory and supplier governance
+      standards_and_resources:
+        - ISO 23247 digital twin framework for manufacturing (summarised)
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+        - Manufacturing USA institutes
+    sources: [manufacturing-usa, nist-ir-8183, nist-mep]
+    related:
+      - technology:cad-cam-cae
+      - technology:plm
+      - technology:industrial-ai
+      - technology:smart-factory-integration
+      - "PROTECTED_BY control:least-privilege"
+      - threat:intellectual-property-theft
+      - threat:cloud-and-saas-dependency
+    last_verified: 2026-12-19
+
+  - slug: industrial-ai
+    name: Industrial artificial intelligence
+    category: Emerging technologies
+    summary: Industrial AI applies machine learning and related techniques to manufacturing data for tasks such as visual inspection, predictive maintenance, process optimisation, scheduling and engineering assistance.
+    details:
+      layer: cross
+      what_it_does: Learns patterns from images, sensor data and production records to classify defects, predict failures, recommend setpoints or schedules, and support engineers and operators.
+      why_it_matters: AI can improve quality and throughput, but models can drift, be trained on poor data or be manipulated. Decisions that affect product safety or machine behaviour need human oversight and validation.
+      role_in_manufacturing: Inspects welds, castings and painted surfaces, predicts tool wear and bearing failures, optimises furnace and rolling parameters, and assists in production planning across supply networks.
+      related_systems:
+        - Machine vision and edge computing platforms
+        - Data historians, MES and quality systems
+        - Cloud machine learning services
+        - Digital twins
+      safety_considerations: AI recommendations should not directly override safety functions. Where AI influences control actions, limits, human review and fallback modes are engineered and tested.
+      defensive_practices:
+        - Govern training data quality, provenance and access
+        - Monitor model performance and drift, and keep the ability to revert to previous models
+        - Keep humans in authority over safety- and quality-critical decisions
+        - Assess AI vendors and services under supplier governance
+        - Train staff to recognise AI-generated phishing and impersonation
+      standards_and_resources:
+        - NIST AI Risk Management Framework
+        - NIST Cybersecurity Framework 2.0
+        - Manufacturing USA institutes on smart manufacturing
+    sources: [nist-ai-rmf, nist-csf-2, manufacturing-usa]
+    related:
+      - technology:machine-vision
+      - technology:predictive-maintenance
+      - technology:edge-computing
+      - technology:digital-twins
+      - "PROTECTED_BY control:human-oversight"
+      - "PROTECTED_BY control:supplier-governance"
+      - threat:phishing-and-social-engineering
+      - threat:cloud-and-saas-dependency
+    last_verified: 2026-12-19
+
+  - slug: private-5g
+    name: Private 5G and industrial wireless
+    category: Emerging technologies
+    summary: Private 5G networks are cellular networks owned or dedicated to a single site or enterprise, offering wide coverage, mobility and managed quality of service for connected machines, mobile robots and handheld devices.
+    details:
+      layer: ot
+      what_it_does: Connects mobile robots, tools, cameras, sensors and reconfigurable equipment wirelessly with controlled performance and SIM-based device identity.
+      why_it_matters: Wireless connectivity enables flexible factory layouts and mobile automation, but radio links can be disrupted and add new infrastructure that must be secured and managed.
+      role_in_manufacturing: Supports autonomous mobile robots in vehicle plants, connected torque tools and quality devices, and coverage across large outdoor areas such as steel yards and shipyards.
+      related_systems:
+        - Autonomous mobile robots and connected tools
+        - Edge computing platforms
+        - Industrial Ethernet and Wi-Fi networks
+        - Network management systems, sometimes operated by a carrier or integrator
+      safety_considerations: Safety-relevant communication over wireless must be engineered so that loss of signal results in a safe state, and wireless should not be the only path for emergency stop functions unless designed and validated for that use.
+      defensive_practices:
+        - Integrate private cellular into the site's zone and conduit design
+        - Manage device identity and SIM provisioning centrally
+        - Clarify security responsibilities with carriers and integrators in contracts
+        - Plan for degraded operation during radio interference or outages
+      standards_and_resources:
+        - 3GPP specifications for 5G security (summarised)
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+    sources: [nist-sp-800-82r3, isa-62443]
+    related:
+      - technology:industrial-networks
+      - technology:autonomous-mobile-robots
+      - technology:edge-computing
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:supplier-governance"
+      - threat:denial-of-service
+      - threat:it-ot-convergence-exposure
+    last_verified: 2026-12-19
+
+  - slug: smart-factory-integration
+    name: Smart factory integration
+    category: Emerging technologies
+    summary: Smart factory integration connects machines, production systems, enterprise applications, suppliers and customers through shared data and standard interfaces, so that operations can be monitored, coordinated and improved end to end.
+    details:
+      layer: cross
+      what_it_does: Links shop-floor data to MES, ERP, PLM and cloud analytics using standard information models and integration layers, enabling real-time visibility and closed-loop improvement.
+      why_it_matters: Integration drives productivity and responsiveness, but every new connection between OT, IT, cloud and partners can widen exposure. Integration is safest when designed with security architecture from the start.
+      role_in_manufacturing: Coordinates just-in-sequence supply between OEMs and suppliers, links metals producers' order systems with customers' schedules, and provides plant-to-enterprise dashboards across multi-site manufacturers.
+      related_systems:
+        - Unified namespace or integration middleware
+        - OPC UA and MTConnect data sources
+        - MES, ERP and PLM
+        - Cloud platforms and supplier portals
+      safety_considerations: Integration projects can introduce new write paths to equipment. Each is identified, risk-assessed and approved, and safety functions remain independent of integration layers.
+      defensive_practices:
+        - Design integration architecture with defined zones, brokered data flows and least privilege
+        - Prefer publish-subscribe and outbound-only patterns from OT
+        - Assess the security of integration vendors and cloud services
+        - Monitor integration layers as critical infrastructure in their own right
+      standards_and_resources:
+        - NIST Cybersecurity Framework Manufacturing Profile (NIST IR 8183)
+        - ISA-95 / IEC 62264 (summarised)
+        - NIST Manufacturing Extension Partnership resources on smart manufacturing
+    sources: [nist-ir-8183, nist-mep, manufacturing-usa]
+    related:
+      - technology:mes
+      - technology:erp
+      - technology:edge-computing
+      - technology:digital-twins
+      - "PROTECTED_BY control:it-ot-separation"
+      - "PROTECTED_BY control:controlled-communication"
+      - threat:it-ot-convergence-exposure
+      - threat:cloud-and-saas-dependency
+      - "GUIDED_BY regulation:nist-ir-8183-manufacturing-profile"
+    last_verified: 2026-12-19
+
+  - slug: advanced-materials-processing
+    name: Advanced materials processing
+    category: Emerging technologies
+    summary: Advanced materials processing covers new and improved ways of making and shaping materials such as advanced high-strength steels, lightweight aluminum and magnesium alloys, composites, electrical steels and battery materials.
+    details:
+      layer: ot
+      what_it_does: Uses precisely controlled thermal, mechanical and chemical processing, including advanced heat treatment, powder metallurgy, composite layup and curing, and coating, to achieve demanding material properties.
+      why_it_matters: Lightweighting, electrification and energy efficiency depend on materials with tightly controlled properties. Process parameters and recipes are valuable know-how and directly determine product quality.
+      role_in_manufacturing: Supports electrical steel for motors and transformers, lightweight vehicle structures, aircraft composites, turbine alloys and battery electrode production.
+      related_systems:
+        - Distributed control systems and PLCs on processing lines
+        - Laboratory and quality systems
+        - Data historians and process models
+        - PLM for material specifications
+      safety_considerations: Processes may involve high temperatures, reactive metals, fine powders, solvents and resins. Hazards are managed with engineering controls, ventilation, combustible dust practices and process safety disciplines where applicable.
+      defensive_practices:
+        - Protect process recipes and parameters as intellectual property
+        - Control changes to process setpoints through change management
+        - Trace material lots and certificates through the supply chain
+        - Diversify sources of critical materials where practical
+      standards_and_resources:
+        - DOE Advanced Materials and Manufacturing Technologies Office
+        - DOE critical materials resources
+        - Manufacturing USA institutes
+    sources: [doe-amo, doe-critical-materials, manufacturing-usa]
+    related:
+      - technology:additive-manufacturing
+      - technology:distributed-control-system
+      - material:electrical-steel
+      - material:carbon-fiber-composites
+      - guidance:critical-minerals-resilience
+      - threat:intellectual-property-theft
+      - threat:counterfeit-and-nonconforming-parts
+      - segment:primary-metals
+      - segment:batteries-and-energy-storage
+    last_verified: 2026-12-19
+
+  - slug: quantum-safe-cryptography
+    name: Quantum-safe (post-quantum) cryptography
+    category: Emerging technologies
+    summary: Quantum-safe cryptography refers to encryption and digital signature methods designed to resist attack by future large-scale quantum computers. NIST has published post-quantum cryptography standards, and organisations are planning migrations.
+    details:
+      layer: cross
+      what_it_does: Replaces or supplements today's public-key algorithms used for secure connections, code signing, device identity and data protection with algorithms believed to resist quantum attacks.
+      why_it_matters: Manufacturing equipment and the products it makes often stay in service for decades. Long-lived data such as designs, and long-lived devices such as controllers, vehicles and grid equipment, may need cryptography that remains trustworthy far into the future.
+      role_in_manufacturing: Affects secure firmware signing for controllers and embedded products, protection of design data shared with suppliers, and secure communications in connected vehicles, aircraft systems and electrical equipment.
+      related_systems:
+        - Public key infrastructure and certificate management
+        - Firmware and software signing processes
+        - Embedded products such as automotive electronics and smart grid devices
+        - Secure remote access and VPN systems
+      safety_considerations: Cryptographic changes in OT and embedded products can affect timing, performance and compatibility. Migrations are tested carefully so that they do not disrupt control or safety functions.
+      defensive_practices:
+        - Inventory where and how cryptography is used across products and plant systems
+        - Ask suppliers about their post-quantum migration plans
+        - Design new products and systems for cryptographic agility
+        - Prioritise long-lived data and devices in migration planning
+      standards_and_resources:
+        - NIST Post-Quantum Cryptography project and published standards (FIPS 203, 204 and 205)
+        - CISA Secure by Design principles
+    sources: [nist-pqc, cisa-secure-by-design]
+    related:
+      - technology:remote-access-systems
+      - technology:plm
+      - product:automotive-electronics-and-sensors
+      - "PROTECTED_BY control:technology-lifecycle-management"
+      - "PROTECTED_BY control:supplier-governance"
+      - threat:intellectual-property-theft
+      - threat:legacy-and-unsupported-systems
+      - "GUIDED_BY regulation:cisa-secure-by-design"
+    last_verified: 2026-12-19

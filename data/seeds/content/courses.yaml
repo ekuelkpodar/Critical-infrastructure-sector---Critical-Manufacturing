@@ -1,0 +1,1541 @@
+table: learning_courses
+items:
+  # ------------------------------------------------------------------ BEGINNER
+  - slug: introduction-to-critical-manufacturing
+    name: Introduction to critical manufacturing (Sector 04)
+    category: Beginner
+    level: beginner
+    summary: What the Critical Manufacturing Sector is, which four subsectors it covers, who coordinates it, and why the machines, metals and vehicles it makes matter to every other infrastructure sector.
+    details:
+      objectives:
+        - Explain what critical infrastructure is and where the Critical Manufacturing Sector fits among the 16 sectors
+        - Name the four Critical Manufacturing subsectors and the NAICS subsectors that correspond to them
+        - Describe the role of CISA as the Sector Risk Management Agency and of private owners and operators
+        - Explain why manufacturing disruptions spread to other sectors
+      further_reading: [cisa-critical-manufacturing, cisa-sectors, census-naics, fema-preparedness]
+    sources: [cisa-critical-manufacturing, cisa-sectors, census-naics]
+    related: ["sector:critical-manufacturing", "segment:primary-metals", "segment:machinery", "segment:electrical-equipment", "segment:transportation-equipment"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-is-critical-infrastructure
+        title: Critical infrastructure and the 16 sectors
+        body:
+          - "Critical infrastructure is the set of systems and assets a society depends on so heavily that losing them would seriously harm security, the economy, public health or safety. United States national policy groups this infrastructure into 16 sectors so that government and industry share a common vocabulary for planning and information sharing."
+          - "This platform numbers the 16 sectors in alphabetical order, which makes Critical Manufacturing Sector 04. The number is an organizing label inside this Atlas and its companion sector atlases; it is not an official ranking of importance."
+          - "Most critical infrastructure in the United States is owned and operated by private companies. Protection therefore relies on partnership, voluntary guidance and information sharing as well as on laws and regulations."
+        key_terms:
+          - {term: Critical infrastructure, definition: "Systems and assets whose loss or disruption would have a debilitating effect on security, the economy, public health or safety."}
+          - {term: Sector, definition: "One of 16 groupings of related infrastructure used for national planning and coordination."}
+          - {term: Owner and operator, definition: "The organization that owns or runs an asset and is responsible for its day-to-day safety and security."}
+        see_also: [/overview, /cross-sector]
+      - slug: the-four-subsectors
+        title: The four subsectors
+        body:
+          - "CISA describes the Critical Manufacturing Sector through four subsectors. Primary Metals Manufacturing covers iron and steel mills, aluminum production, other nonferrous metals and foundries. Machinery Manufacturing covers engines, turbines, power transmission equipment and the machines used in farming, construction, mining and factories."
+          - "Electrical Equipment, Appliance and Component Manufacturing covers electric motors, generators, transformers, switchgear, batteries, wire and cable, lighting and household appliances. Transportation Equipment Manufacturing covers motor vehicles and parts, aerospace products, railroad rolling stock, ships and boats and other transportation equipment."
+          - "Each subsector lines up with a three-digit code in the North American Industry Classification System: 331 Primary Metal Manufacturing, 333 Machinery Manufacturing, 335 Electrical Equipment, Appliance, and Component Manufacturing, and 336 Transportation Equipment Manufacturing. Statistics in this Atlas use those codes, while the sector itself also includes the people, technology and services that support these factories."
+        key_terms:
+          - {term: Subsector, definition: "One of the four groupings CISA uses to describe the Critical Manufacturing Sector."}
+          - {term: NAICS, definition: "The North American Industry Classification System, which assigns codes to establishments by their main activity."}
+          - {term: Establishment, definition: "A single physical business location, such as one plant; one company may operate many establishments."}
+        see_also: [/subsectors, /industries, /segments/primary-metals, /segments/transportation-equipment]
+      - slug: why-it-matters
+        title: Why manufacturing is critical
+        body:
+          - "Critical manufacturing turns raw materials into the metals, machines, electrical equipment and vehicles that other sectors use to operate. Power utilities need transformers and turbines, transportation systems need vehicles, rail cars and aircraft, and the defense industrial base needs metals and components."
+          - "Because so many sectors draw on the same products, a disruption at a key supplier can ripple outward. Long lead times for some heavy equipment mean that replacing a damaged item can take far longer than repairing a software system."
+          - "CISA is the Sector Risk Management Agency for Critical Manufacturing. It works with companies, industry associations and government partners on risk, guidance and information sharing. Owners and operators remain responsible for their own facilities."
+        key_terms:
+          - {term: Sector Risk Management Agency, definition: "The federal agency designated to lead coordination for a critical infrastructure sector; for Critical Manufacturing this is CISA."}
+          - {term: Interdependency, definition: "A two-way reliance between sectors, where each needs goods or services from the other."}
+          - {term: Lead time, definition: "The time between ordering an item and receiving it."}
+        see_also: [/cross-sector, /supply-chain, /resilience]
+    quiz:
+      - q: Which agency is the Sector Risk Management Agency for the Critical Manufacturing Sector?
+        options: ["The Cybersecurity and Infrastructure Security Agency", "The Census Bureau", "The Federal Aviation Administration", "The Environmental Protection Agency"]
+        answer: 0
+        explain: CISA is the designated Sector Risk Management Agency for Critical Manufacturing.
+      - q: Which of these is NOT one of the four Critical Manufacturing subsectors?
+        options: ["Primary Metals Manufacturing", "Machinery Manufacturing", "Chemical Manufacturing", "Transportation Equipment Manufacturing"]
+        answer: 2
+        explain: Chemical manufacturing is its own critical infrastructure sector; the four subsectors are primary metals, machinery, electrical equipment and transportation equipment.
+      - q: Which NAICS code corresponds to the Electrical Equipment, Appliance and Component subsector?
+        options: ["331", "333", "336", "335"]
+        answer: 3
+        explain: NAICS 335 is Electrical Equipment, Appliance, and Component Manufacturing.
+      - q: What does the label Sector 04 mean in this Atlas?
+        options: ["It is an official federal priority ranking", "It is this platform's alphabetical numbering of the 16 sectors", "It is the number of subsectors", "It is a NAICS code"]
+        answer: 1
+        explain: Sector numbers are an organizing label inside this platform, based on alphabetical order.
+      - q: Why can a disruption at one manufacturer affect other sectors?
+        options: ["Because manufacturers own all utilities", "Because manufacturing is regulated by every agency", "Because many sectors depend on the same manufactured products and some have long lead times", "It cannot"]
+        answer: 2
+        explain: Shared dependence on manufactured goods, combined with long lead times, lets disruptions spread.
+
+  - slug: primary-metals-subsector
+    name: The primary metals subsector
+    category: Beginner
+    level: beginner
+    summary: How iron, steel, aluminum, copper and other metals are produced, shaped and cast, and why these basic materials sit at the start of almost every manufacturing supply chain.
+    details:
+      objectives:
+        - Describe the main industry groups in NAICS 331 Primary Metal Manufacturing
+        - Distinguish making metal from shaping it and from casting it
+        - Identify the main raw materials that primary metals producers rely on
+        - Explain why metals production is energy intensive and why that matters for resilience
+      further_reading: [cisa-critical-manufacturing, census-naics, usgs-mcs, doe-amo]
+    sources: [cisa-critical-manufacturing, census-naics, usgs-mcs]
+    related: ["segment:primary-metals", "segment:iron-and-steel", "segment:aluminum", "segment:nonferrous-metals", "segment:foundries"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-primary-metals-covers
+        title: What the subsector covers
+        body:
+          - "NAICS 331 Primary Metal Manufacturing groups establishments that smelt or refine metals from ore, scrap or pig iron, and those that roll, draw, extrude or alloy metals into basic shapes. It also includes foundries, which pour molten metal into molds to make castings."
+          - "The industry groups are Iron and Steel Mills and Ferroalloy Manufacturing (3311), Steel Product Manufacturing from Purchased Steel (3312), Alumina and Aluminum Production and Processing (3313), Nonferrous Metal (except Aluminum) Production and Processing (3314), and Foundries (3315)."
+          - "Products include steel plate and sheet, pipe and tube, aluminum sheet and extrusions, copper wire and cable, and iron, steel and nonferrous castings. Almost all of them are sold to other manufacturers rather than to consumers."
+        key_terms:
+          - {term: Smelting, definition: "Extracting a metal from its ore using heat and a chemical reducing agent."}
+          - {term: Rolling, definition: "Passing metal between rolls to reduce its thickness and shape it into plate, sheet or bars."}
+          - {term: Foundry, definition: "A facility that makes metal castings by pouring molten metal into molds."}
+        see_also: [/segments/primary-metals, /industries, /products]
+      - slug: inputs-energy-and-hazards
+        title: Inputs, energy and hazards
+        body:
+          - "Primary metals producers depend on raw materials such as iron ore, ferrous scrap, metallurgical coal and coke, bauxite and alumina, and alloying elements such as manganese, chromium and nickel. Several of these are tracked by the U.S. Geological Survey in its annual Mineral Commodity Summaries."
+          - "Making and melting metal takes large amounts of electricity, natural gas or coal. This makes metals producers sensitive to energy prices and supply, and it is why energy efficiency and emissions are recurring themes in the subsector."
+          - "Molten metal, heavy loads moved by overhead cranes, combustible metal dusts and high-energy electrical systems are among the workplace hazards. Later courses cover molten metal safety, combustible dust and hazardous energy control in more depth."
+        key_terms:
+          - {term: Ferroalloy, definition: "An alloy of iron with a high proportion of another element, used to add that element to steel."}
+          - {term: Energy intensity, definition: "The amount of energy used per unit of output."}
+          - {term: Alloying element, definition: "A metal or other element added to a base metal to change its properties."}
+        see_also: [/raw-materials, /environment, /industrial-safety]
+    quiz:
+      - q: Which NAICS industry group covers foundries?
+        options: ["3315", "3311", "3313", "3314"]
+        answer: 0
+        explain: NAICS 3315 is Foundries.
+      - q: What does a foundry do?
+        options: ["Mines iron ore", "Assembles vehicles", "Designs software", "Pours molten metal into molds to make castings"]
+        answer: 3
+        explain: Foundries produce castings by pouring molten metal into molds.
+      - q: Who are the main customers of primary metals producers?
+        options: ["Households", "Other manufacturers", "Retail shoppers", "Government agencies only"]
+        answer: 1
+        explain: Primary metals are mainly intermediate goods sold to other manufacturers.
+      - q: Which U.S. agency publishes the annual Mineral Commodity Summaries?
+        options: ["The U.S. Geological Survey", "The Bureau of Labor Statistics", "The Department of Transportation", "The Federal Reserve"]
+        answer: 0
+        explain: The USGS National Minerals Information Center publishes the Mineral Commodity Summaries.
+      - q: Why are metals producers sensitive to energy supply?
+        options: ["They rarely use energy", "They generate all their own power from wind", "Making and melting metal is energy intensive", "Energy is not used in metal processing"]
+        answer: 2
+        explain: Smelting, melting and reheating metal require large amounts of energy.
+
+  - slug: machinery-subsector
+    name: The machinery subsector
+    category: Beginner
+    level: beginner
+    summary: The machines that make, move, power and build things - from tractors and excavators to machine tools, turbines, pumps and HVAC equipment - and how the machinery subsector serves other industries.
+    details:
+      objectives:
+        - Describe the industry groups in NAICS 333 Machinery Manufacturing
+        - Give examples of machinery used by agriculture, construction, mining, energy and manufacturing itself
+        - Explain why machinery is often called capital equipment
+        - Describe how aftermarket parts and service keep machinery in operation
+      further_reading: [cisa-critical-manufacturing, census-naics, nist-mep]
+    sources: [cisa-critical-manufacturing, census-naics]
+    related: ["segment:machinery", "segment:agricultural-construction-mining-machinery", "segment:industrial-and-metalworking-machinery", "segment:engines-turbines-power-transmission"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-machinery-covers
+        title: What the subsector covers
+        body:
+          - "NAICS 333 Machinery Manufacturing includes Agriculture, Construction, and Mining Machinery (3331); Industrial Machinery (3332); Commercial and Service Industry Machinery (3333); Ventilation, Heating, Air-Conditioning, and Commercial Refrigeration Equipment (3334); Metalworking Machinery (3335); Engine, Turbine, and Power Transmission Equipment (3336); and Other General Purpose Machinery (3339)."
+          - "In practice this means tractors and combines, excavators and mining equipment, machine tools such as CNC lathes and mills, gas, steam and wind turbines, engines, gears and bearings, pumps, compressors, valves, material handling equipment and heating and cooling systems."
+          - "Machinery manufacturers are large customers of the primary metals subsector and buy many components such as bearings, hydraulics, motors and electronic controls from other suppliers."
+        key_terms:
+          - {term: Machine tool, definition: "A powered machine that shapes metal or other material by cutting, grinding, forming or similar processes."}
+          - {term: CNC, definition: "Computer numerical control: automatic control of a machine tool by a stored program."}
+          - {term: Power transmission equipment, definition: "Components such as gears, bearings and couplings that transfer mechanical power."}
+        see_also: [/segments/machinery, /products, /industries]
+      - slug: capital-equipment-and-aftermarket
+        title: Capital equipment and the aftermarket
+        body:
+          - "Machinery is capital equipment: businesses buy it to produce other goods and services over many years. Demand therefore rises and falls with business investment, farm income, construction activity and energy projects."
+          - "Because machines stay in service for a long time, spare parts, repair and maintenance - often called the aftermarket or MRO (maintenance, repair and operations) - are a large part of the business and essential to the customers who depend on the equipment."
+          - "Modern machines increasingly include sensors, controllers and network connections. That allows remote monitoring and predictive maintenance, and it also means machinery makers must think about cybersecurity across the life of the product."
+        key_terms:
+          - {term: Capital equipment, definition: "Long-lived equipment bought to produce other goods or services."}
+          - {term: Aftermarket, definition: "The parts, service and support supplied after the original sale of equipment."}
+          - {term: Predictive maintenance, definition: "Using condition data to schedule maintenance before a failure occurs."}
+        see_also: [/technology, /cyber, /segments/machinery]
+    quiz:
+      - q: Which NAICS industry group covers engines, turbines and power transmission equipment?
+        options: ["3331", "3335", "3334", "3336"]
+        answer: 3
+        explain: NAICS 3336 is Engine, Turbine, and Power Transmission Equipment Manufacturing.
+      - q: What does CNC stand for?
+        options: ["Central network control", "Computer numerical control", "Certified national component", "Continuous nonferrous casting"]
+        answer: 1
+        explain: CNC means computer numerical control of a machine by a stored program.
+      - q: Why is machinery called capital equipment?
+        options: ["It is only sold in capital cities", "It is always government owned", "It is bought to produce other goods and services over many years", "It has no moving parts"]
+        answer: 2
+        explain: Capital equipment is long-lived and used to produce other output.
+      - q: What does MRO stand for in the aftermarket?
+        options: ["Maintenance, repair and operations", "Manufacturing resource office", "Metal rolling operations", "Machine registration order"]
+        answer: 0
+        explain: MRO covers maintenance, repair and operations supplies and services.
+      - q: Which of these is an example of HVAC equipment in NAICS 3334?
+        options: ["A combine harvester", "A jet engine", "A steel coil", "A commercial refrigeration unit"]
+        answer: 3
+        explain: NAICS 3334 includes ventilation, heating, air-conditioning and commercial refrigeration equipment.
+
+  - slug: electrical-equipment-subsector
+    name: The electrical equipment, appliance and component subsector
+    category: Beginner
+    level: beginner
+    summary: The motors, generators, transformers, switchgear, batteries, wire and appliances that generate, distribute and use electricity - and why this subsector is central to grid reliability and electrification.
+    details:
+      objectives:
+        - Describe the industry groups in NAICS 335
+        - Explain what transformers, switchgear, motors and generators do in simple terms
+        - Describe the link between this subsector and the Energy Sector
+        - Identify key materials such as copper and electrical steel
+      further_reading: [cisa-critical-manufacturing, census-naics, doe-critical-materials, eia]
+    sources: [cisa-critical-manufacturing, census-naics, eia]
+    related: ["segment:electrical-equipment", "segment:grid-electrical-equipment", "segment:batteries-and-energy-storage", "sector:energy"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-electrical-equipment-covers
+        title: What the subsector covers
+        body:
+          - "NAICS 335 Electrical Equipment, Appliance, and Component Manufacturing includes Electric Lighting Equipment (3351), Household Appliances (3352), Electrical Equipment such as motors, generators, transformers and switchgear (3353), and Other Electrical Equipment and Components (3359), which covers batteries, wire and cable and wiring devices."
+          - "A transformer changes voltage so electricity can travel long distances efficiently and then be delivered safely. Switchgear and circuit breakers protect equipment by interrupting current when there is a fault. Motors turn electricity into motion, and generators turn motion into electricity."
+          - "The subsector also produces products used every day, such as refrigerators, washing machines and light fixtures, and components that other manufacturers build into machinery and vehicles."
+        key_terms:
+          - {term: Transformer, definition: "Equipment that raises or lowers voltage using magnetic coupling between windings."}
+          - {term: Switchgear, definition: "Assemblies of switches, fuses and circuit breakers used to control and protect electrical equipment."}
+          - {term: Electrical steel, definition: "Specialized steel with magnetic properties used in transformer and motor cores."}
+        see_also: [/segments/electrical-equipment, /products, /industries]
+      - slug: grid-and-electrification
+        title: The grid and electrification
+        body:
+          - "Electric utilities depend on this subsector for the transformers, breakers, meters and cables that make up the grid. Some large grid equipment is custom built and has long lead times, so spares and supplier planning are part of grid resilience."
+          - "Electrification - using electricity in place of fuels for vehicles, heating and industrial processes - increases demand for motors, batteries, chargers and grid equipment. The Energy Information Administration publishes data on electricity use and generation that helps put these trends in context."
+          - "Key materials include copper for windings and wire, electrical steel for cores, and battery materials such as lithium, nickel, cobalt and graphite. Their supply is a recurring topic in the critical minerals course."
+        key_terms:
+          - {term: Electrification, definition: "Shifting energy uses from fuels to electricity."}
+          - {term: Lead time, definition: "The time between ordering an item and receiving it."}
+          - {term: Battery cell, definition: "The basic electrochemical unit of a battery; cells are combined into modules and packs."}
+        see_also: [/cross-sector, /segments/electrical-equipment, /raw-materials]
+    quiz:
+      - q: What does a transformer do?
+        options: ["Stores electricity chemically", "Raises or lowers voltage", "Turns motion into heat", "Measures temperature"]
+        answer: 1
+        explain: Transformers change voltage levels for efficient transmission and safe delivery.
+      - q: Which NAICS industry group includes batteries and wire and cable?
+        options: ["3359", "3351", "3352", "3353"]
+        answer: 0
+        explain: NAICS 3359 Other Electrical Equipment and Component Manufacturing includes batteries and wire.
+      - q: Which sector depends most directly on transformers and switchgear?
+        options: ["Financial Services", "Commercial Facilities only", "Energy", "None"]
+        answer: 2
+        explain: The electric grid in the Energy Sector relies on this equipment.
+      - q: What is electrical steel used for?
+        options: ["Car body panels", "Bridge cables", "Cookware", "Transformer and motor cores"]
+        answer: 3
+        explain: Its magnetic properties make it suited to transformer and motor cores.
+      - q: Why do long lead times matter for grid equipment?
+        options: ["They make equipment cheaper", "Replacing damaged equipment can take a long time, so spares and planning matter", "They have no effect", "They shorten outages"]
+        answer: 1
+        explain: Long lead times make spares and supplier planning part of resilience.
+
+  - slug: transportation-equipment-subsector
+    name: The transportation equipment subsector
+    category: Beginner
+    level: beginner
+    summary: How cars, trucks, aircraft, rail cars and ships are built through layered supplier networks, and what makes the motor vehicle and aerospace industries distinctive.
+    details:
+      objectives:
+        - Describe the industry groups in NAICS 336
+        - Explain the role of original equipment manufacturers and tiered suppliers
+        - Contrast motor vehicle production with aerospace production
+        - Identify safety and certification authorities for vehicles and aircraft
+      further_reading: [cisa-critical-manufacturing, census-naics, nhtsa, faa-aircraft-cert]
+    sources: [cisa-critical-manufacturing, census-naics, nhtsa, faa-aircraft-cert]
+    related: ["segment:transportation-equipment", "segment:motor-vehicles-and-parts", "segment:aerospace", "segment:rail-and-shipbuilding", "sector:transportation-systems"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-transportation-equipment-covers
+        title: What the subsector covers
+        body:
+          - "NAICS 336 Transportation Equipment Manufacturing includes Motor Vehicle Manufacturing (3361), Motor Vehicle Body and Trailer Manufacturing (3362), Motor Vehicle Parts Manufacturing (3363), Aerospace Product and Parts Manufacturing (3364), Railroad Rolling Stock Manufacturing (3365), Ship and Boat Building (3366) and Other Transportation Equipment Manufacturing (3369)."
+          - "These products move people and goods for every other sector. They are also complex assemblies of thousands of parts drawn from metals, machinery, electrical and electronics suppliers."
+          - "Transportation equipment links Critical Manufacturing closely to the Transportation Systems Sector, which operates the vehicles, and to the Defense Industrial Base, which relies on many of the same suppliers for military aircraft, ships and vehicles."
+        key_terms:
+          - {term: Rolling stock, definition: "Locomotives and railcars that run on a railway."}
+          - {term: Assembly, definition: "Joining parts and subassemblies into a finished product."}
+          - {term: Subassembly, definition: "A group of parts assembled separately and later installed in a larger product."}
+        see_also: [/segments/transportation-equipment, /industries, /cross-sector]
+      - slug: oems-and-tiers
+        title: OEMs and tiered suppliers
+        body:
+          - "An original equipment manufacturer, or OEM, designs and assembles the finished vehicle or aircraft and sells it under its brand. Tier 1 suppliers deliver major systems such as seats, electronics or powertrains directly to the OEM. Tier 2 suppliers make components for tier 1 suppliers, and tier 3 suppliers provide materials and simple parts further upstream."
+          - "Many vehicle plants use just-in-time or sequenced delivery, where parts arrive close to when they are needed. This reduces inventory and cost but means a missing part can stop an assembly line quickly."
+          - "Visibility below tier 1 is often limited. An OEM may not know every company several tiers down, which is why supplier mapping is an important resilience practice."
+        key_terms:
+          - {term: OEM, definition: "Original equipment manufacturer: the company that designs and assembles the finished product."}
+          - {term: Tier 1 supplier, definition: "A supplier that delivers systems or components directly to the OEM."}
+          - {term: Just-in-time, definition: "A production approach in which materials arrive close to when they are used, minimizing inventory."}
+        see_also: [/supply-chain, /ecosystem, /simulation]
+      - slug: vehicles-versus-aircraft
+        title: Vehicles, aircraft, rail and ships
+        body:
+          - "Motor vehicle production is high volume, with highly automated body shops, paint shops and assembly lines. Vehicle safety standards in the United States are set by the National Highway Traffic Safety Administration."
+          - "Aerospace production is lower volume and longer cycle, with strict traceability for every part. The Federal Aviation Administration certifies aircraft designs and production systems, and aerospace suppliers commonly use the AS9100 quality management standard."
+          - "Rail cars, locomotives, ships and boats are built in smaller numbers and often to order. Shipyards and rail plants combine heavy fabrication, welding and outfitting, and some also serve defense customers."
+        key_terms:
+          - {term: Traceability, definition: "The ability to trace a part's history, origin and processing through records."}
+          - {term: Certification, definition: "Formal approval by an authority that a design or production system meets requirements."}
+          - {term: AS9100, definition: "A quality management system standard widely used in aviation, space and defense manufacturing."}
+        see_also: [/segments/transportation-equipment, /regulations, /facilities]
+    quiz:
+      - q: What is an OEM?
+        options: ["A raw material supplier", "A government regulator", "The company that designs and assembles the finished product", "A logistics provider"]
+        answer: 2
+        explain: The OEM designs and assembles the finished product and sells it under its brand.
+      - q: Which agency sets federal vehicle safety standards in the United States?
+        options: ["NHTSA", "FAA", "OSHA", "EPA"]
+        answer: 0
+        explain: The National Highway Traffic Safety Administration sets the Federal Motor Vehicle Safety Standards.
+      - q: Which NAICS industry group is Aerospace Product and Parts Manufacturing?
+        options: ["3361", "3366", "3365", "3364"]
+        answer: 3
+        explain: NAICS 3364 covers aerospace products and parts.
+      - q: What is a downside of just-in-time delivery?
+        options: ["It increases inventory costs", "A missing part can stop production quickly", "It requires no suppliers", "It slows assembly lines permanently"]
+        answer: 1
+        explain: Low inventory leaves little buffer when a part is late.
+      - q: Why is supplier mapping below tier 1 important?
+        options: ["OEMs often lack visibility into deeper tiers where disruptions can start", "It is a legal requirement for all companies", "Tier 1 suppliers never have problems", "It replaces quality inspections"]
+        answer: 0
+        explain: Disruptions often originate several tiers down where visibility is limited.
+
+  - slug: how-steel-is-made
+    name: How steel is made - blast furnace and electric arc furnace routes
+    category: Beginner
+    level: beginner
+    summary: The two main routes to steel - the integrated blast furnace and basic oxygen furnace route and the electric arc furnace route - and what happens after melting, from casting to rolling.
+    details:
+      objectives:
+        - Describe the integrated BF-BOF steelmaking route and its main inputs
+        - Describe the electric arc furnace route and the role of scrap and direct reduced iron
+        - Explain casting, rolling and finishing steps
+        - Compare the routes in terms of inputs, energy and emissions without inventing figures
+      further_reading: [usgs-mcs, doe-amo, epa-caa, osha-cranes]
+    sources: [usgs-mcs, doe-amo, applied-insight-editorial]
+    related: ["segment:iron-and-steel", "facility:integrated-steel-mill", "facility:electric-arc-furnace-mill", "material:iron-ore", "material:ferrous-scrap", "material:metallurgical-coal-and-coke", "safety:molten-metal-safety"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: integrated-route
+        title: The integrated route (BF-BOF)
+        body:
+          - "In the integrated route, iron ore is reduced to molten iron in a blast furnace. Coke, made by heating metallurgical coal, provides both heat and the carbon that removes oxygen from the ore. Limestone helps remove impurities as slag."
+          - "The molten iron, often called hot metal or pig iron, is carried to a basic oxygen furnace (BOF). Oxygen blown into the vessel burns off excess carbon and other elements, turning iron into steel. A share of scrap is usually added to help control temperature."
+          - "Integrated mills are large, continuous operations with coke ovens, blast furnaces, steelmaking shops and rolling mills on one site. A blast furnace is designed to run continuously for long campaigns, so unplanned stoppages are costly and restarting is a careful process."
+        key_terms:
+          - {term: Blast furnace, definition: "A tall furnace in which iron ore is reduced to molten iron using coke and hot air."}
+          - {term: Basic oxygen furnace, definition: "A vessel in which oxygen is blown into molten iron to make steel."}
+          - {term: Slag, definition: "The layer of impurities that separates from molten metal."}
+        see_also: [/segments/primary-metals, /facilities, /raw-materials]
+      - slug: electric-arc-furnace-route
+        title: The electric arc furnace route (EAF)
+        body:
+          - "An electric arc furnace melts mostly recycled ferrous scrap using electric arcs from graphite electrodes. Producers can also feed direct reduced iron or pig iron to dilute impurities found in scrap."
+          - "EAF mills, sometimes called minimills, can be started and stopped more flexibly than blast furnaces and are often located near scrap supplies and customers. They depend heavily on reliable electricity and on the quality and availability of scrap."
+          - "Because the EAF route uses electricity rather than coke to melt metal, its emissions depend strongly on how the electricity is generated. Comparisons between routes should cite a named source and year rather than rely on a single headline number."
+        key_terms:
+          - {term: Electric arc furnace, definition: "A furnace that melts scrap or iron units using an electric arc."}
+          - {term: Direct reduced iron, definition: "Iron produced by removing oxygen from ore in solid form, usually with natural gas or hydrogen."}
+          - {term: Ferrous scrap, definition: "Recycled iron and steel collected for remelting."}
+        see_also: [/facilities, /environment, /raw-materials]
+      - slug: casting-rolling-finishing
+        title: Casting, rolling and finishing
+        body:
+          - "After steelmaking, molten steel is usually refined in a ladle to adjust its chemistry, then solidified in a continuous caster into slabs, blooms or billets."
+          - "Hot rolling reduces these shapes into plate, coil, bars, rails and structural sections. Cold rolling, annealing and coating, such as galvanizing with zinc, produce thinner, smoother or corrosion-resistant sheet for vehicles and appliances."
+          - "These steps involve molten metal, heavy overhead cranes, rotating machinery and high-energy electrical systems. Molten metal safety, crane safety and lockout/tagout are core elements of mill safety programs."
+        key_terms:
+          - {term: Continuous casting, definition: "Solidifying molten steel continuously into semi-finished shapes such as slabs."}
+          - {term: Hot rolling, definition: "Rolling steel at high temperature to reduce thickness and form shapes."}
+          - {term: Galvanizing, definition: "Coating steel with zinc to protect it from corrosion."}
+        see_also: [/industrial-safety, /products, /segments/primary-metals]
+    quiz:
+      - q: In a blast furnace, what is the main role of coke?
+        options: ["It cools the furnace", "It is the finished product", "It provides heat and carbon to remove oxygen from iron ore", "It replaces iron ore entirely"]
+        answer: 2
+        explain: Coke supplies both heat and the reducing agent for iron ore.
+      - q: What is the main feedstock of an electric arc furnace?
+        options: ["Bauxite", "Crude oil", "Copper concentrate", "Recycled ferrous scrap"]
+        answer: 3
+        explain: EAFs mainly melt recycled ferrous scrap, sometimes with direct reduced iron or pig iron.
+      - q: What happens in a basic oxygen furnace?
+        options: ["Aluminum is smelted", "Oxygen is blown into molten iron to remove excess carbon", "Coal is turned into coke", "Steel is painted"]
+        answer: 1
+        explain: The BOF converts hot metal into steel by oxygen blowing.
+      - q: What does a continuous caster produce?
+        options: ["Finished cars", "Iron ore pellets", "Slabs, blooms or billets", "Electric power"]
+        answer: 2
+        explain: Continuous casters solidify steel into semi-finished shapes.
+      - q: Why should emissions comparisons between steelmaking routes cite a named source and year?
+        options: ["Because figures depend on assumptions such as the electricity mix and change over time", "Because emissions are secret", "Because only one route emits", "It does not matter"]
+        answer: 0
+        explain: Results depend on methods and electricity sources, so dated, sourced figures are needed.
+
+  - slug: aluminum-and-nonferrous-metals
+    name: Aluminum and nonferrous metals
+    category: Beginner
+    level: beginner
+    summary: How aluminum is made from bauxite through alumina refining and electrolytic smelting, how it is recycled, and the roles of copper, nickel, titanium and other nonferrous metals in manufacturing.
+    details:
+      objectives:
+        - Describe the bauxite to alumina to aluminum chain, including the Bayer and Hall-Heroult processes
+        - Explain why primary aluminum smelting depends on large, reliable electricity supplies
+        - Describe secondary (recycled) aluminum production
+        - Name major nonferrous metals and their manufacturing uses
+      further_reading: [usgs-mcs, usgs-nmic, doe-amo, osha-combustible-dust]
+    sources: [usgs-mcs, usgs-nmic, applied-insight-editorial]
+    related: ["segment:aluminum", "segment:nonferrous-metals", "facility:aluminum-smelter", "facility:rolling-and-extrusion-mill", "material:bauxite-and-alumina", "material:copper", "material:titanium"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: from-bauxite-to-aluminum
+        title: From bauxite to aluminum
+        body:
+          - "Aluminum begins as bauxite ore. In the Bayer process, bauxite is digested in a hot caustic soda solution to extract aluminum oxide, called alumina, which is a white powder."
+          - "In the Hall-Heroult process, alumina is dissolved in molten cryolite inside electrolytic cells called pots. A strong direct current splits the oxygen from the aluminum, which collects as molten metal at the bottom of the cell. Smelters run long lines of pots continuously."
+          - "Smelting uses a great deal of electricity, so smelters are typically located where power is plentiful and reliable. A prolonged power interruption can let the metal in the pots freeze, which makes restart slow and expensive. This is a clear example of a manufacturing process that depends on the Energy Sector."
+          - "Secondary aluminum producers remelt scrap, such as used beverage cans and production offcuts. Remelting takes far less energy than primary smelting, which makes recycling central to the aluminum industry. Rolling mills and extruders then turn aluminum into sheet, foil and profiles."
+        key_terms:
+          - {term: Bauxite, definition: "The main ore of aluminum."}
+          - {term: Alumina, definition: "Aluminum oxide refined from bauxite and used as smelter feed."}
+          - {term: Hall-Heroult process, definition: "The electrolytic process used to smelt aluminum from alumina."}
+          - {term: Secondary aluminum, definition: "Aluminum produced by remelting scrap rather than from ore."}
+        see_also: [/segments/primary-metals, /raw-materials, /cross-sector]
+      - slug: other-nonferrous-metals
+        title: Copper, nickel, titanium and other nonferrous metals
+        body:
+          - "Nonferrous metals are metals other than iron and steel. NAICS 3314 covers their production and processing apart from aluminum, including copper rolling, drawing and extruding and the making of wire and cable."
+          - "Copper conducts electricity and heat well, so it is essential for wire, motors, transformers and electronics. Nickel and chromium are used in stainless steel and high-performance alloys. Titanium combines strength and low weight and is important in aerospace. Zinc protects steel from corrosion."
+          - "Fine powders of aluminum, magnesium, titanium and some other metals can be combustible. Facilities that grind, polish, machine or sieve these metals need dust hazard analysis and housekeeping programs, covered in the combustible metal dust course."
+        key_terms:
+          - {term: Nonferrous metal, definition: "A metal that does not contain iron as its main component, such as aluminum, copper or titanium."}
+          - {term: Wire drawing, definition: "Pulling metal through progressively smaller dies to make wire."}
+          - {term: Superalloy, definition: "A high-performance alloy, often nickel-based, that keeps its strength at high temperatures."}
+        see_also: [/raw-materials, /products, /industrial-safety]
+    quiz:
+      - q: What is alumina?
+        options: ["A type of steel", "Recycled aluminum cans", "A copper ore", "Aluminum oxide refined from bauxite"]
+        answer: 3
+        explain: Alumina is aluminum oxide and is the feed for aluminum smelters.
+      - q: Why are aluminum smelters typically located near plentiful, reliable power?
+        options: ["Smelting uses very little energy", "Electrolytic smelting requires large amounts of electricity", "Power plants supply bauxite", "Regulations require it everywhere"]
+        answer: 1
+        explain: The Hall-Heroult process is electricity intensive.
+      - q: Which metal is most closely associated with wire, motors and transformers because of its conductivity?
+        options: ["Copper", "Titanium", "Zinc", "Magnesium"]
+        answer: 0
+        explain: Copper's high electrical conductivity makes it essential for electrical products.
+      - q: Why is secondary aluminum important?
+        options: ["It is stronger than all steel", "It is made without any energy", "It requires much less energy than smelting from alumina", "It is only used in jewelry"]
+        answer: 2
+        explain: Remelting scrap uses far less energy than primary smelting.
+
+  - slug: hazardous-energy-and-machine-guarding
+    name: Industrial safety - hazardous energy control and machine guarding
+    category: Beginner
+    level: beginner
+    summary: The basics of keeping people safe around machines - the hierarchy of controls, lockout/tagout to control hazardous energy during servicing, and guarding that keeps body parts out of danger zones.
+    details:
+      objectives:
+        - Explain the hierarchy of controls and apply it to machine hazards
+        - Describe the purpose and key steps of a lockout/tagout program under OSHA's hazardous energy standard
+        - Identify common machine hazards and the main types of guards and safeguarding devices
+        - Describe how electrical and arc flash hazards are addressed
+      further_reading: [osha-loto, osha-machine-guarding, osha-electrical, nfpa-70e, niosh]
+    sources: [osha-loto, osha-machine-guarding, osha-electrical, niosh]
+    related: ["safety:lockout-tagout", "safety:machine-guarding", "safety:hierarchy-of-controls", "safety:electrical-safety-and-arc-flash", "regulation:osha-loto-1910-147", "regulation:osha-machine-guarding-1910-212", "regulation:nfpa-70e"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: hierarchy-of-controls
+        title: The hierarchy of controls
+        body:
+          - "The hierarchy of controls, promoted by NIOSH, ranks ways to reduce hazards from most to least effective: elimination, substitution, engineering controls, administrative controls and personal protective equipment."
+          - "On a factory floor, elimination might mean redesigning a task so nobody has to reach into a machine. Engineering controls include fixed guards, interlocked doors and light curtains. Administrative controls include procedures, training and signs. Personal protective equipment such as gloves and safety glasses is the last line of defense."
+          - "Good safety programs combine several layers and involve workers who know the equipment, because they often see hazards that are not obvious from drawings."
+        key_terms:
+          - {term: Hierarchy of controls, definition: "An ordered list of hazard controls from elimination, the most effective, to personal protective equipment, the least."}
+          - {term: Engineering control, definition: "A physical change to equipment or the workplace that reduces exposure to a hazard."}
+          - {term: Administrative control, definition: "A change in work procedures, training or scheduling that reduces exposure."}
+        see_also: [/industrial-safety, /academy]
+      - slug: lockout-tagout
+        title: Lockout/tagout and hazardous energy
+        body:
+          - "Machines store and use many kinds of energy: electrical, mechanical, hydraulic, pneumatic, thermal and gravitational. If a machine starts up or releases stored energy while someone is servicing it, the result can be severe injury."
+          - "OSHA's standard for the control of hazardous energy (29 CFR 1910.147) requires employers to have an energy control program with written procedures, training and periodic inspections. The general idea is to shut the machine down, isolate every energy source, apply personal locks and tags, release or block stored energy and verify that the machine cannot start before work begins."
+          - "Each authorized worker applies their own lock, so the machine cannot be re-energized until everyone has finished and removed their lock. Automation, robotics and remote control make clear lockout procedures more important, not less."
+        key_terms:
+          - {term: Lockout, definition: "Placing a lock on an energy-isolating device so equipment cannot be operated until the lock is removed."}
+          - {term: Tagout, definition: "Placing a warning tag on an energy-isolating device to show that equipment must not be operated."}
+          - {term: Stored energy, definition: "Energy that remains after a machine is shut off, such as in springs, capacitors, raised parts or pressurized lines."}
+        see_also: [/industrial-safety, /regulations]
+      - slug: machine-guarding-and-electrical-safety
+        title: Machine guarding and electrical safety
+        body:
+          - "Common machine hazards include points of operation where cutting or forming happens, rotating parts, in-running nip points and flying chips or sparks. OSHA's general requirements for machine guarding (29 CFR 1910.212) require guards that protect the operator and others from these hazards."
+          - "Safeguards include fixed guards, interlocked guards that stop the machine when opened, adjustable guards, presence-sensing devices such as light curtains, and two-hand controls. Safety-rated control systems that implement these functions are designed to standards such as ISO 13849 and IEC 62061."
+          - "Electrical hazards include shock and arc flash. NFPA 70E is the consensus standard for electrical safety in the workplace and describes establishing an electrically safe work condition, risk assessment and protective equipment."
+        key_terms:
+          - {term: Point of operation, definition: "The area of a machine where work is actually performed on the material."}
+          - {term: Interlock, definition: "A device that stops or prevents hazardous motion when a guard is opened."}
+          - {term: Arc flash, definition: "A release of energy from an electric arc that can cause burns and other injuries."}
+        see_also: [/industrial-safety, /technology, /regulations]
+    quiz:
+      - q: Which control is at the top of the hierarchy of controls?
+        options: ["Personal protective equipment", "Administrative controls", "Engineering controls", "Elimination"]
+        answer: 3
+        explain: Eliminating the hazard is the most effective control.
+      - q: Which OSHA standard covers the control of hazardous energy?
+        options: ["29 CFR 1910.119", "29 CFR 1910.147", "29 CFR 1910.1200", "29 CFR 1910.95"]
+        answer: 1
+        explain: 29 CFR 1910.147 is the lockout/tagout standard.
+      - q: Why does each authorized worker apply their own lock?
+        options: ["To save money on locks", "Because tags are not allowed", "So the machine cannot be restarted until everyone has removed their lock", "To speed up production"]
+        answer: 2
+        explain: Individual locks give each worker personal control over re-energization.
+      - q: Which of these is an example of an engineering control for a machine hazard?
+        options: ["An interlocked guard", "A warning poster", "Safety training", "Gloves"]
+        answer: 0
+        explain: Guards and interlocks physically keep people from the hazard.
+      - q: Which standard addresses electrical safety in the workplace, including arc flash?
+        options: ["AS9100", "IATF 16949", "ISO 9001", "NFPA 70E"]
+        answer: 3
+        explain: NFPA 70E is the consensus standard for workplace electrical safety.
+
+  - slug: industrial-control-systems-basics
+    name: Industrial control systems basics
+    category: Beginner
+    level: beginner
+    summary: What PLCs, HMIs, SCADA, DCS, CNC controllers and safety systems do on a factory floor, explained in plain language, and why these systems are treated differently from office IT.
+    details:
+      objectives:
+        - Explain the roles of sensors, actuators, PLCs and HMIs in a production cell
+        - Distinguish SCADA from a distributed control system and from discrete machine control
+        - Describe supervisory and business systems such as historians, MES and ERP
+        - Explain why availability, integrity and safety come first in operational technology
+      further_reading: [nist-sp-800-82r3, cisa-ics, isa-62443, nist-ir-8183]
+    sources: [nist-sp-800-82r3, cisa-ics, isa-62443]
+    related: ["technology:plc", "technology:hmi", "technology:scada", "technology:distributed-control-system", "technology:cnc-controllers", "technology:safety-plc-and-machine-safety-systems", "technology:mes"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: sensors-plcs-and-hmis
+        title: Sensors, PLCs and HMIs
+        body:
+          - "Sensors measure things such as position, temperature, pressure, speed or the presence of a part. Actuators, such as motors, valves and cylinders, make things move. A controller reads the sensors and decides what the actuators should do."
+          - "The programmable logic controller, or PLC, is the workhorse controller of discrete manufacturing. It runs a program in a fast, repeating cycle and is built to survive heat, vibration and electrical noise. A single production line may contain many PLCs."
+          - "A human-machine interface, or HMI, is the screen or panel where operators see the state of the machine, acknowledge alarms and enter commands. CNC controllers play a similar role for machine tools, running part programs that define tool paths."
+        key_terms:
+          - {term: PLC, definition: "Programmable logic controller: a ruggedized computer that controls machines and processes."}
+          - {term: HMI, definition: "Human-machine interface: the display and controls operators use to monitor and command equipment."}
+          - {term: Actuator, definition: "A device such as a motor or valve that produces physical action."}
+        see_also: [/technology, /graph]
+      - slug: scada-dcs-and-safety-systems
+        title: SCADA, DCS and safety systems
+        body:
+          - "Supervisory control and data acquisition (SCADA) systems gather data from controllers across a wide area and let operators supervise them centrally. A distributed control system (DCS) is typically used for continuous processes, such as those in parts of steel and aluminum plants, with control spread across many coordinated controllers."
+          - "Safety-related control systems, such as safety PLCs, emergency stop circuits and safety relays, are designed specifically to bring machines to a safe state when a hazard is detected. They follow functional safety standards and should be kept independent from ordinary control functions."
+          - "Industrial networks connect these devices using industrial protocols. Many older protocols were designed for reliability in closed environments and do not include built-in authentication, which is one reason network architecture matters so much."
+        key_terms:
+          - {term: SCADA, definition: "Supervisory control and data acquisition: systems that monitor and supervise distributed equipment."}
+          - {term: DCS, definition: "Distributed control system: coordinated controllers that run a continuous or batch process."}
+          - {term: Safety PLC, definition: "A controller certified for safety functions such as emergency stops and guard monitoring."}
+        see_also: [/technology, /industrial-safety, /cyber-defense]
+      - slug: from-the-floor-to-the-enterprise
+        title: From the floor to the enterprise
+        body:
+          - "Above the control layer, a data historian stores time-series data from machines. A manufacturing execution system (MES) tracks work orders, materials, quality and genealogy on the shop floor. Enterprise resource planning (ERP) systems handle orders, purchasing, inventory and finance."
+          - "Operational technology, or OT, is the hardware and software that monitors and controls physical equipment. Information technology, or IT, handles business data. In OT, safety, availability and integrity usually come before confidentiality, and equipment may stay in service for decades."
+          - "Because changes to control systems can affect safety and production, updates and security tools must be evaluated, tested and scheduled with operations and engineering staff. NIST SP 800-82 is a widely used guide to securing operational technology."
+        key_terms:
+          - {term: MES, definition: "Manufacturing execution system: software that manages and tracks production on the shop floor."}
+          - {term: ERP, definition: "Enterprise resource planning: business software for orders, inventory, purchasing and finance."}
+          - {term: Data historian, definition: "A database optimized to store time-stamped process and machine data."}
+        see_also: [/technology, /cyber, /graph]
+    quiz:
+      - q: What is the main job of a PLC?
+        options: ["Sending email", "Controlling machines by reading sensors and driving actuators", "Managing payroll", "Hosting websites"]
+        answer: 1
+        explain: PLCs execute control logic for machines and processes.
+      - q: What does an HMI provide?
+        options: ["A display and controls for operators", "Electrical power", "Raw materials", "Network cables"]
+        answer: 0
+        explain: The HMI is the operator's window into the machine.
+      - q: Which system tracks work orders, materials and quality on the shop floor?
+        options: ["HMI", "Safety relay", "MES", "Sensor"]
+        answer: 2
+        explain: A manufacturing execution system manages shop-floor production.
+      - q: Why should safety control functions be kept independent from ordinary control?
+        options: ["To reduce cost", "Because safety systems never need maintenance", "Because regulators forbid PLCs", "So a fault or change in normal control does not defeat the safety function"]
+        answer: 3
+        explain: Independence helps ensure safety functions work even when other systems fail.
+      - q: In OT, which priorities usually come first?
+        options: ["Confidentiality above all", "Safety, availability and integrity", "Marketing reach", "Lowest purchase price"]
+        answer: 1
+        explain: Physical processes put safety and reliable operation first.
+
+  # -------------------------------------------------------------- INTERMEDIATE
+  - slug: manufacturing-supply-chains-and-tiering
+    name: Manufacturing supply chains and tiering
+    category: Intermediate
+    level: intermediate
+    summary: How manufacturing supply chains are structured into tiers, why lean and just-in-time practices create both efficiency and fragility, and how disruptions propagate and are managed.
+    details:
+      objectives:
+        - Map a supply chain from raw materials through tier 3, tier 2 and tier 1 suppliers to the OEM and the aftermarket
+        - Explain just-in-time, sequencing and lean production and their trade-offs
+        - Describe how single points of failure and the bullwhip effect arise
+        - Identify practical resilience options such as dual sourcing, buffers and supplier mapping
+      further_reading: [nist-sp-800-161, nist-mep, census-trade, fema-preparedness]
+    sources: [nist-mep, nist-sp-800-161, applied-insight-editorial]
+    related: ["category:raw-material-suppliers", "category:tier-2-3-component-suppliers", "category:tier-1-system-suppliers", "category:original-equipment-manufacturers", "guidance:supplier-risk-management", "guidance:multi-sourcing-and-dual-sourcing", "incident:automotive-chip-shortage-2021"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: tiers-and-flows
+        title: Tiers, flows and visibility
+        body:
+          - "A manufacturing supply chain moves materials, parts, information and money between companies. Raw material suppliers and metals producers sit upstream. Tier 3 and tier 2 suppliers make materials, castings, forgings and components. Tier 1 suppliers integrate systems and deliver them to the OEM, which assembles the finished product. Distributors, dealers and aftermarket service providers sit downstream."
+          - "The same company can be a tier 1 supplier to one customer and a tier 2 supplier to another, so tiers describe relationships rather than fixed identities."
+          - "Visibility usually fades with distance. Companies know their direct suppliers well but may not know who supplies their suppliers. Disruptions that start deep in the chain, such as a shortage of a particular chip or resin, can surprise everyone downstream."
+        key_terms:
+          - {term: Tier, definition: "A supplier's position relative to the final assembler, counted upstream from tier 1."}
+          - {term: Upstream, definition: "Toward the raw materials end of a supply chain."}
+          - {term: Supplier mapping, definition: "Identifying suppliers beyond tier 1 and the parts and sites they provide."}
+        see_also: [/supply-chain, /ecosystem, /graph]
+      - slug: lean-and-just-in-time
+        title: Lean production and just-in-time
+        body:
+          - "Lean production aims to remove waste, including excess inventory. Just-in-time delivery brings parts to the line shortly before they are needed, and sequenced delivery brings them in the exact order of the vehicles being built."
+          - "These practices lower costs, free up space and expose quality problems quickly. They also reduce the buffers that would otherwise absorb a late shipment, a supplier fire or a transport disruption."
+          - "Many manufacturers now treat resilience as a design choice: holding strategic buffers of critical or long-lead parts, qualifying second sources and agreeing on how to share information during disruptions, while keeping lean practices elsewhere."
+        key_terms:
+          - {term: Lean production, definition: "A management approach focused on eliminating waste and improving flow."}
+          - {term: Sequenced delivery, definition: "Delivering parts in the exact order in which they will be installed."}
+          - {term: Safety stock, definition: "Inventory held to protect against variability or disruption."}
+        see_also: [/supply-chain, /resilience, /simulation]
+      - slug: disruption-and-propagation
+        title: How disruptions propagate
+        body:
+          - "A single point of failure is a supplier, site, route or component that has no ready substitute. When it fails, every downstream user is affected. Natural disasters, fires, cyber incidents, logistics blockages and quality escapes can all trigger such failures."
+          - "The bullwhip effect describes how small changes in end demand can become large swings in orders further upstream, as each company reacts to delays and adjusts its own inventory. The Simulation Laboratory includes a fictional bullwhip model to explore this."
+          - "Supply chain risk management also covers cyber risk from suppliers and software. NIST SP 800-161 provides guidance on cybersecurity supply chain risk management practices."
+        key_terms:
+          - {term: Single point of failure, definition: "A component whose failure stops the whole system because there is no substitute."}
+          - {term: Bullwhip effect, definition: "The amplification of order variability as one moves upstream in a supply chain."}
+          - {term: Dual sourcing, definition: "Qualifying two suppliers for the same item to reduce dependence on one."}
+        see_also: [/simulation, /incidents, /resilience]
+    quiz:
+      - q: Who delivers integrated systems directly to the OEM?
+        options: ["Tier 3 suppliers", "Dealers", "Tier 1 suppliers", "Raw material miners"]
+        answer: 2
+        explain: Tier 1 suppliers deliver directly to the OEM.
+      - q: What is a key trade-off of just-in-time delivery?
+        options: ["Lower cost but less buffer against disruption", "Higher inventory and higher cost", "No need for suppliers", "Slower quality feedback"]
+        answer: 0
+        explain: JIT reduces inventory cost but leaves little buffer.
+      - q: What is the bullwhip effect?
+        options: ["A type of machine guard", "A shipping container standard", "A welding technique", "Amplification of order swings moving upstream"]
+        answer: 3
+        explain: Order variability grows as it moves upstream in a supply chain.
+      - q: Why might a company be both tier 1 and tier 2?
+        options: ["Because of tax law", "Tiers describe relationships with particular customers, not fixed identities", "It is impossible", "Because tiers depend on company size"]
+        answer: 1
+        explain: A supplier's tier depends on which customer it is selling to.
+      - q: Which NIST publication addresses cybersecurity supply chain risk management?
+        options: ["SP 800-161", "SP 800-61", "SP 800-171", "SP 800-82"]
+        answer: 0
+        explain: NIST SP 800-161 covers cybersecurity supply chain risk management practices.
+
+  - slug: critical-minerals-and-materials
+    name: Critical minerals and materials
+    category: Intermediate
+    level: intermediate
+    summary: Why some minerals and materials are designated critical, which ones matter most to metals, electrical equipment, batteries and aerospace, and how manufacturers manage concentrated supply.
+    details:
+      objectives:
+        - Explain what makes a mineral or material critical in U.S. government usage
+        - Identify materials important to each Critical Manufacturing subsector
+        - Describe the sources of authoritative information on mineral supply, such as USGS and DOE
+        - Describe resilience strategies including recycling, substitution and diversification
+      further_reading: [usgs-mcs, usgs-nmic, doe-critical-materials, census-trade]
+    sources: [usgs-mcs, usgs-nmic, doe-critical-materials]
+    related: ["material:lithium", "material:cobalt", "material:nickel", "material:rare-earth-elements", "material:graphite", "material:electrical-steel", "guidance:critical-minerals-resilience"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-makes-a-material-critical
+        title: What makes a material critical
+        body:
+          - "In U.S. government usage, a critical mineral is one that is essential to the economy or national security and whose supply chain is vulnerable to disruption. The U.S. Geological Survey maintains the official list of critical minerals, and the Department of Energy assesses critical materials for energy technologies."
+          - "Criticality combines importance and supply risk. A material can be important but low risk if it is widely produced, or risky because production or processing is concentrated in a few places, depends on a by-product of another mine or has few substitutes."
+          - "Lists are reviewed periodically and change as technology and markets change, so always cite the edition you are using. The USGS Mineral Commodity Summaries, published each year, provide production, trade and use information by commodity."
+        key_terms:
+          - {term: Critical mineral, definition: "A mineral essential to the economy or national security with a supply chain vulnerable to disruption, as designated by the U.S. government."}
+          - {term: By-product, definition: "A material recovered as a secondary output of mining or refining another material."}
+          - {term: Processing concentration, definition: "When refining or processing of a material is concentrated in few places, even if mining is spread more widely."}
+        see_also: [/raw-materials, /trade, /data]
+      - slug: materials-by-subsector
+        title: Materials by subsector and resilience options
+        body:
+          - "Primary metals depend on iron ore, scrap, metallurgical coal, bauxite and alloying elements such as manganese, chromium and nickel. Aerospace uses titanium, nickel-based superalloys and carbon fiber composites. Machine tools and cutting tools use tungsten and cobalt."
+          - "Electrical equipment depends on copper and on grain-oriented electrical steel for transformer cores. Batteries use lithium, nickel, cobalt, manganese and graphite. Many high-performance electric motors use permanent magnets containing rare earth elements."
+          - "Manufacturers manage material risk through diversified and qualified suppliers, longer-term agreements, strategic inventory, design changes that allow substitution, and recycling. Recycling of scrap metals is long established, and recovery of battery and magnet materials is an active area of development."
+        key_terms:
+          - {term: Permanent magnet, definition: "A magnet that keeps its magnetism without electric power, used in many motors and generators."}
+          - {term: Substitution, definition: "Redesigning a product or process to use a different, less risky material."}
+          - {term: Strategic inventory, definition: "Stock of a critical input held deliberately to ride out disruptions."}
+        see_also: [/raw-materials, /resilience, /segments/electrical-equipment]
+    quiz:
+      - q: Which agency maintains the official U.S. list of critical minerals?
+        options: ["The Census Bureau", "OSHA", "The U.S. Geological Survey", "NHTSA"]
+        answer: 2
+        explain: USGS maintains the critical minerals list.
+      - q: Criticality combines importance with what?
+        options: ["Color", "Weight", "Price alone", "Supply risk"]
+        answer: 3
+        explain: Criticality reflects both importance and vulnerability of supply.
+      - q: Which material is used in transformer cores?
+        options: ["Lithium", "Grain-oriented electrical steel", "Tungsten", "Titanium"]
+        answer: 1
+        explain: Grain-oriented electrical steel has the magnetic properties transformers need.
+      - q: Rare earth elements are commonly used in which component?
+        options: ["Steel slag", "Concrete foundations", "Permanent magnets for motors and generators", "Paper filters"]
+        answer: 2
+        explain: High-performance permanent magnets often contain rare earth elements.
+      - q: Why should you cite the edition of a critical minerals list?
+        options: ["Lists are reviewed periodically and can change", "Lists never change", "Only the oldest edition is valid", "Editions are secret"]
+        answer: 0
+        explain: Lists are updated as technology and markets change.
+
+  - slug: it-ot-convergence-and-the-purdue-model
+    name: IT/OT convergence and the Purdue model
+    category: Intermediate
+    level: intermediate
+    summary: Why factory networks are increasingly connected to business systems and the cloud, how the Purdue reference model and the ISA/IEC 62443 zones and conduits concept help organize that connectivity, and what defenders should watch for.
+    details:
+      objectives:
+        - Describe the levels of the Purdue reference model and give manufacturing examples of each
+        - Explain the purpose of an industrial demilitarized zone between IT and OT
+        - Apply the zones and conduits concept from ISA/IEC 62443 at a conceptual level
+        - Describe the benefits and risks that convergence brings
+      further_reading: [isa-62443, nist-sp-800-82r3, cisa-ics, nist-ir-8183]
+    sources: [isa-62443, nist-sp-800-82r3, cisa-ics]
+    related: ["threat:it-ot-convergence-exposure", "control:it-ot-separation", "control:network-segmentation", "control:controlled-communication", "technology:industrial-networks", "regulation:isa-iec-62443"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: the-purdue-model
+        title: The Purdue reference model
+        body:
+          - "The Purdue model is a reference architecture that arranges industrial systems in levels. Level 0 is the physical process: sensors, drives and actuators. Level 1 is basic control, such as PLCs and CNC controllers. Level 2 is supervisory control, such as HMIs and SCADA. Level 3 covers site operations, such as MES, historians and engineering workstations. Levels 4 and 5 are enterprise business systems and networks."
+          - "Many architectures place an industrial demilitarized zone (often called level 3.5) between levels 3 and 4. Systems in the DMZ broker data between IT and OT, so business users do not need direct connections into control networks."
+          - "The model is a teaching and design aid, not a rulebook. Real plants with wireless sensors, cloud analytics and vendor connections rarely fit it perfectly, but it still provides a shared vocabulary for deciding where boundaries belong."
+        key_terms:
+          - {term: Purdue model, definition: "A reference architecture that organizes industrial and enterprise systems into hierarchical levels."}
+          - {term: Industrial DMZ, definition: "A buffer network between enterprise IT and OT that brokers data so the two do not connect directly."}
+          - {term: Engineering workstation, definition: "A computer used to program and configure controllers."}
+        see_also: [/technology, /cyber-defense, /graph]
+      - slug: zones-conduits-and-convergence
+        title: Zones, conduits and convergence
+        body:
+          - "ISA/IEC 62443 describes grouping assets with similar security requirements into zones and controlling the communication paths between them, called conduits. In a factory, a zone might be a single production cell, a paint shop or a set of safety systems."
+          - "Convergence brings real benefits: production data supports quality, maintenance and planning; remote support shortens repairs; and cloud analytics can improve energy use. It also creates paths by which problems in business systems, such as ransomware, can reach or disrupt operations."
+          - "Defensive principles include documenting every connection, allowing only the communication each zone needs, brokering remote access, monitoring OT networks passively, and planning how the plant will run if IT systems are unavailable."
+        key_terms:
+          - {term: Zone, definition: "A group of assets that share common security requirements."}
+          - {term: Conduit, definition: "A controlled communication path between zones."}
+          - {term: Convergence, definition: "The growing integration of IT and OT systems and networks."}
+        see_also: [/cyber-defense, /cyber, /regulations]
+    quiz:
+      - q: At which Purdue level are PLCs and CNC controllers usually placed?
+        options: ["Level 0", "Level 4", "Level 5", "Level 1"]
+        answer: 3
+        explain: Level 1 is basic control.
+      - q: What is the purpose of an industrial DMZ?
+        options: ["To store spare parts", "To broker data between IT and OT so they do not connect directly", "To host the company website", "To replace firewalls"]
+        answer: 1
+        explain: The DMZ provides a controlled exchange point between IT and OT.
+      - q: In ISA/IEC 62443, what is a conduit?
+        options: ["A controlled communication path between zones", "An electrical cable tray", "A type of PLC", "A backup tape"]
+        answer: 0
+        explain: Conduits are the controlled paths between zones.
+      - q: Which is a risk of IT/OT convergence?
+        options: ["Better data for maintenance", "Faster remote support", "Problems in business systems can disrupt operations", "Improved energy analytics"]
+        answer: 2
+        explain: Connectivity creates paths for IT incidents to affect production.
+      - q: How should the Purdue model be treated?
+        options: ["As a legally binding rule", "As obsolete", "As a product specification", "As a reference and teaching aid for deciding where boundaries belong"]
+        answer: 3
+        explain: It is a shared vocabulary, not a rulebook.
+
+  - slug: manufacturing-cybersecurity-fundamentals
+    name: Manufacturing cybersecurity fundamentals
+    category: Intermediate
+    level: intermediate
+    summary: The threats manufacturers face, described at category level, and how the NIST Cybersecurity Framework 2.0, its Manufacturing Profile and CISA's Cross-Sector Cybersecurity Performance Goals help organize a defensive program.
+    details:
+      objectives:
+        - Describe the main categories of cyber threat to manufacturers without technical attack detail
+        - Explain the six functions of NIST CSF 2.0 and how a profile tailors it
+        - Describe the purpose of the CSF Manufacturing Profile (NIST IR 8183)
+        - Identify foundational defensive practices aligned with CISA's Cybersecurity Performance Goals
+      further_reading: [nist-csf-2, nist-ir-8183, cisa-cpg, nist-sp-800-82r3, cisa-ics]
+    sources: [nist-csf-2, nist-ir-8183, cisa-cpg, nist-sp-800-82r3]
+    related: ["regulation:nist-csf-2", "regulation:nist-ir-8183-manufacturing-profile", "regulation:cisa-cpgs", "threat:ransomware", "threat:intellectual-property-theft", "threat:phishing-and-social-engineering", "control:asset-inventory", "control:multifactor-authentication"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: threat-landscape
+        title: The threat landscape in plain language
+        body:
+          - "Manufacturers are attractive to criminals because downtime is expensive, which creates pressure to pay ransoms. They also hold valuable intellectual property such as designs, process know-how and customer data, which can be targeted for theft."
+          - "Most incidents begin with familiar techniques: phishing, stolen or weak passwords, unpatched internet-facing systems and poorly controlled remote access by vendors or employees. Other concerns include compromised software or suppliers, insider misuse, counterfeit parts and unauthorized changes to control programs."
+          - "Even when an incident only affects business systems, a plant may stop production because it cannot schedule, track or ship orders safely. This Atlas describes threats at the level needed to understand and defend against them and does not provide attack techniques."
+        key_terms:
+          - {term: Threat category, definition: "A class of potential harm, such as ransomware or insider misuse, described without technical attack detail."}
+          - {term: Intellectual property theft, definition: "Unauthorized taking of designs, formulas, processes or other proprietary information."}
+          - {term: Attack surface, definition: "The set of points where an unauthorized user could try to enter or extract data from a system."}
+        see_also: [/cyber, /incidents]
+      - slug: csf-and-manufacturing-profile
+        title: NIST CSF 2.0 and the Manufacturing Profile
+        body:
+          - "The NIST Cybersecurity Framework 2.0 organizes cybersecurity outcomes into six functions: Govern, Identify, Protect, Detect, Respond and Recover. Govern, added in version 2.0, emphasizes strategy, roles, policy and supply chain risk management."
+          - "A profile tailors the framework to a particular context by selecting and prioritizing outcomes. NIST's Cybersecurity Framework Manufacturing Profile (NIST IR 8183) maps framework outcomes to manufacturing business objectives such as human safety, environmental safety, quality of product, production goals and protection of trade secrets."
+          - "The framework is voluntary and describes outcomes, not specific products. Organizations use it to describe their current state, set a target and plan the steps between them. The self-assessment in this Atlas follows the same idea for private, educational use."
+        key_terms:
+          - {term: CSF function, definition: "One of the six top-level groupings of cybersecurity outcomes in NIST CSF 2.0."}
+          - {term: Profile, definition: "A tailored selection of framework outcomes reflecting an organization's or sector's priorities."}
+          - {term: Target profile, definition: "The desired future state of cybersecurity outcomes."}
+        see_also: [/regulations, /assessment, /cyber-defense]
+      - slug: foundational-practices
+        title: Foundational defensive practices
+        body:
+          - "CISA's Cross-Sector Cybersecurity Performance Goals describe a baseline of practices with high impact. For manufacturers, foundational steps include an inventory of IT and OT assets, multifactor authentication for remote and privileged access, separation of IT and OT networks, logging, tested offline backups, and training staff to recognize and report phishing."
+          - "In OT, every security change must respect safety and production. Scans, patches and new tools should be risk-assessed, tested where possible and scheduled with operations. Backups should include PLC and robot programs, CNC part programs, HMI projects and recipes, not just servers."
+          - "Security is also a product issue. Machinery and equipment makers increasingly follow secure-by-design principles and provide software bills of materials so customers can understand what software components are inside the equipment they buy."
+        key_terms:
+          - {term: Cybersecurity Performance Goals, definition: "CISA's voluntary baseline of high-impact cybersecurity practices for critical infrastructure."}
+          - {term: Secure by design, definition: "Building products so that security is a core requirement from the start rather than an add-on."}
+          - {term: SBOM, definition: "Software bill of materials: a list of the software components inside a product."}
+        see_also: [/cyber-defense, /assessment, /technology]
+    quiz:
+      - q: Which function was added to the NIST Cybersecurity Framework in version 2.0?
+        options: ["Detect", "Govern", "Recover", "Protect"]
+        answer: 1
+        explain: Govern was added in CSF 2.0.
+      - q: What is NIST IR 8183?
+        options: ["A welding standard", "An export control regulation", "The Cybersecurity Framework Manufacturing Profile", "A vehicle safety standard"]
+        answer: 2
+        explain: NIST IR 8183 is the CSF Manufacturing Profile.
+      - q: Why might a plant stop production during an incident that only affects business systems?
+        options: ["Because it cannot safely schedule, track or ship orders", "Because OT always fails at the same time", "Because regulators require all plants to stop", "It never happens"]
+        answer: 0
+        explain: Production depends on business systems for scheduling, tracking and shipping.
+      - q: Which items should OT backups include besides servers?
+        options: ["Only email archives", "Office documents only", "Nothing else", "PLC and robot programs, CNC part programs, HMI projects and recipes"]
+        answer: 3
+        explain: Control logic and recipes are essential for restoring production.
+      - q: What does an SBOM describe?
+        options: ["A bill for raw materials", "The software components inside a product", "Shipping documents", "A list of employees"]
+        answer: 1
+        explain: A software bill of materials lists software components.
+
+  - slug: combustible-metal-dust
+    name: Combustible metal dust
+    category: Intermediate
+    level: intermediate
+    summary: Why fine particles of aluminum, magnesium, titanium, iron and other metals can burn or explode, how dust hazard analysis and housekeeping prevent incidents, and what Chemical Safety Board investigations teach.
+    details:
+      objectives:
+        - Explain the dust fire and explosion pentagon
+        - Identify manufacturing operations that generate combustible metal dust
+        - Describe the purpose of a dust hazard analysis and key prevention measures
+        - Summarize lessons from Chemical Safety Board investigations of metal dust incidents
+      further_reading: [osha-combustible-dust, nfpa, csb, niosh]
+    sources: [osha-combustible-dust, nfpa, csb]
+    related: ["safety:combustible-metal-dust", "regulation:nfpa-660-combustible-dust", "regulation:osha-general-duty-clause", "incident:hoeganaes-iron-dust-2011", "incident:al-solutions-metal-dust-2010", "incident:hayes-lemmerz-aluminum-dust-2003"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: why-metal-dust-burns
+        title: Why metal dust burns and explodes
+        body:
+          - "Many solid materials that are hard to ignite in bulk become hazardous when they are finely divided. Metal powders and dusts have a large surface area relative to their mass, so they can ignite easily and burn rapidly."
+          - "A dust explosion needs five elements, often called the dust explosion pentagon: a combustible dust, an oxidizer such as air, an ignition source, dispersion of the dust in a cloud, and confinement. A small initial event can lift accumulated dust from surfaces and cause a larger secondary explosion."
+          - "Some metal dust fires react with water, so ordinary firefighting methods can make them worse. Metal fires require specialized extinguishing agents and pre-planned response with local fire departments."
+          - "Operations that can generate metal dust include grinding, polishing, sanding, machining, cutting, sieving, powder handling and additive manufacturing with metal powders."
+        key_terms:
+          - {term: Combustible dust, definition: "Fine particles that present a fire or explosion hazard when dispersed in air and ignited."}
+          - {term: Dust explosion pentagon, definition: "The five conditions needed for a dust explosion: fuel, oxidizer, ignition, dispersion and confinement."}
+          - {term: Secondary explosion, definition: "A larger explosion caused when an initial event disperses and ignites accumulated dust."}
+        see_also: [/industrial-safety, /incidents]
+      - slug: prevention-and-lessons
+        title: Prevention and lessons learned
+        body:
+          - "A dust hazard analysis systematically identifies where combustible dust is present, how it could be dispersed and ignited, and what safeguards are needed. NFPA standards on combustible dust, now consolidated in NFPA 660, describe this approach and the specific provisions for metals."
+          - "Prevention includes capturing dust at the source with properly designed collection systems, frequent housekeeping that avoids dispersing dust, controlling ignition sources such as hot work and static electricity, and designing equipment with explosion protection where needed."
+          - "OSHA has no single comprehensive combustible dust standard for general industry but addresses dust hazards through existing standards, the General Duty Clause and a National Emphasis Program. The U.S. Chemical Safety Board has investigated several metal dust incidents and repeatedly found accumulated dust, inadequate hazard recognition and missing safeguards."
+        key_terms:
+          - {term: Dust hazard analysis, definition: "A systematic review of combustible dust hazards and the safeguards needed to manage them."}
+          - {term: Housekeeping, definition: "Regular cleaning to prevent hazardous accumulations of dust."}
+          - {term: General Duty Clause, definition: "The provision of the Occupational Safety and Health Act requiring employers to keep workplaces free of recognized serious hazards."}
+        see_also: [/industrial-safety, /regulations, /incidents]
+    quiz:
+      - q: Which of these is NOT one of the five elements of the dust explosion pentagon?
+        options: ["Water", "Combustible dust", "Ignition source", "Dispersion"]
+        answer: 0
+        explain: The five elements are fuel, oxidizer, ignition, dispersion and confinement.
+      - q: What causes a secondary dust explosion?
+        options: ["Water spray", "Cooling of the dust", "An initial event disperses accumulated dust which then ignites", "Electric motors running normally"]
+        answer: 2
+        explain: Accumulated dust lifted by a first event can fuel a larger explosion.
+      - q: Why can water be dangerous on some metal dust fires?
+        options: ["It is too expensive", "Water spreads dust evenly", "It is never dangerous", "Some burning metals react with water"]
+        answer: 3
+        explain: Some reactive metals react with water, so specialized agents are needed.
+      - q: Which NFPA standard consolidates combustible dust requirements?
+        options: ["NFPA 70E", "NFPA 660", "NFPA 101", "NFPA 13"]
+        answer: 1
+        explain: NFPA 660 consolidates the earlier combustible dust standards.
+      - q: What is the purpose of a dust hazard analysis?
+        options: ["To estimate sales", "To design a logo", "To identify dust hazards and the safeguards needed", "To count employees"]
+        answer: 2
+        explain: A DHA identifies where dust hazards exist and what safeguards are required.
+
+  - slug: robotics-and-automation-safety
+    name: Robotics and automation safety
+    category: Intermediate
+    level: intermediate
+    summary: How industrial robots, collaborative robots and autonomous mobile robots are safeguarded, which standards apply, and why maintenance and programming tasks deserve special attention.
+    details:
+      objectives:
+        - Distinguish traditional industrial robots, collaborative robots and autonomous mobile robots
+        - Describe common robot safeguarding methods and the role of risk assessment
+        - Identify the main robot and machine functional safety standards
+        - Explain why programming, teaching and maintenance are high-risk tasks
+      further_reading: [osha-robotics, ansi-ria-r15-06, iec-62061-iso-13849, niosh]
+    sources: [osha-robotics, ansi-ria-r15-06, iec-62061-iso-13849]
+    related: ["safety:industrial-robot-safety", "safety:functional-safety-of-machinery", "technology:industrial-robots-and-cobots", "technology:autonomous-mobile-robots", "regulation:ansi-ria-r15-06", "safety:lockout-tagout"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: robots-cobots-and-amrs
+        title: Robots, cobots and mobile robots
+        body:
+          - "Traditional industrial robots are fast and powerful and normally work inside guarded cells that keep people out while the robot is running. They weld, paint, handle materials and tend machines."
+          - "Collaborative robots, or cobots, are designed for applications where people and robots share a workspace. Safety depends on the whole application, including the tool the robot carries and the parts it handles, not just the robot arm. Autonomous mobile robots move materials around facilities and use sensors to detect and avoid people and obstacles."
+          - "OSHA does not have a robot-specific standard, but robot hazards are addressed through general standards such as machine guarding and hazardous energy control, and through consensus standards such as ANSI/A3 R15.06, which draws on the international ISO 10218 robot safety standards."
+        key_terms:
+          - {term: Robot cell, definition: "A guarded area containing a robot and its associated equipment."}
+          - {term: Collaborative application, definition: "An application in which a robot and people work in a shared space under specific safety measures."}
+          - {term: Autonomous mobile robot, definition: "A robot that navigates a facility on its own to move materials."}
+        see_also: [/industrial-safety, /technology]
+      - slug: risk-assessment-and-safeguarding
+        title: Risk assessment and safeguarding
+        body:
+          - "Robot safety starts with a risk assessment of the complete robot system and its tasks, including normal operation, programming, troubleshooting, cleaning and maintenance. Safeguards are then chosen using the hierarchy of controls."
+          - "Common safeguards include fixed perimeter guarding, interlocked gates, light curtains and laser scanners that slow or stop the robot when someone enters a zone, enabling devices on teach pendants, reduced speed for teaching, and emergency stops. Safety functions are typically implemented with safety-rated controllers designed to ISO 13849 or IEC 62061."
+          - "Many robot incidents happen during non-routine tasks when a person is inside the cell. Lockout/tagout, clear procedures and training for teaching and maintenance work are essential. Changes to robot programs or safety configurations should be controlled and reviewed, which also links robot safety to cybersecurity."
+        key_terms:
+          - {term: Teach pendant, definition: "A handheld device used to program and jog a robot."}
+          - {term: Enabling device, definition: "A switch that must be held in a middle position for the robot to move during teaching."}
+          - {term: Functional safety, definition: "The part of overall safety that depends on control systems performing their safety functions correctly."}
+        see_also: [/industrial-safety, /cyber-defense, /technology]
+    quiz:
+      - q: Which consensus standard addresses industrial robot safety in the United States?
+        options: ["ANSI/A3 R15.06", "IATF 16949", "NIST SP 800-171", "NFPA 660"]
+        answer: 0
+        explain: ANSI/A3 R15.06 is the U.S. industrial robot safety standard.
+      - q: What determines whether a collaborative application is safe?
+        options: ["Only the robot brand", "The color of the robot", "Whether it is new", "The whole application, including the tool and parts handled"]
+        answer: 3
+        explain: Collaborative safety depends on the complete application.
+      - q: When do many robot incidents occur?
+        options: ["Only at night", "During non-routine tasks such as programming and maintenance with a person in the cell", "When the robot is switched off and locked out", "Never"]
+        answer: 1
+        explain: Non-routine tasks with people inside the cell are high risk.
+      - q: What is the function of an enabling device on a teach pendant?
+        options: ["To allow motion only while held in a middle position", "To charge the battery", "To connect to Wi-Fi", "To print reports"]
+        answer: 0
+        explain: Enabling devices stop motion if released or squeezed hard.
+
+  - slug: smart-manufacturing-and-additive
+    name: Smart manufacturing, Industry 4.0 and additive manufacturing
+    category: Intermediate
+    level: intermediate
+    summary: What smart manufacturing and Industry 4.0 mean in practice - connected sensors, data, digital twins and AI - and how additive manufacturing (3D printing) is changing prototyping, tooling and production, along with the security and safety questions they raise.
+    details:
+      objectives:
+        - Describe the main technologies associated with smart manufacturing and Industry 4.0
+        - Explain digital twins and predictive maintenance in plain language
+        - Describe the main families of additive manufacturing processes and where they are used
+        - Identify cybersecurity and safety considerations for connected and additive production
+      further_reading: [manufacturing-usa, nist-mep, doe-amo, nist-ir-8183, osha-combustible-dust]
+    sources: [manufacturing-usa, nist-mep, doe-amo]
+    related: ["technology:smart-factory-integration", "technology:digital-twins", "technology:industrial-ai", "technology:additive-manufacturing", "technology:iiot-sensors", "technology:predictive-maintenance", "technology:private-5g"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-smart-manufacturing-means
+        title: What smart manufacturing means
+        body:
+          - "Smart manufacturing, often discussed under the label Industry 4.0, is the use of connected sensors, data, software and automation to make production more flexible, efficient and responsive. It builds on decades of automation by connecting machines, systems and supply chains."
+          - "Typical building blocks include industrial internet of things sensors, edge computing near machines, wireless networks including private 5G, cloud analytics, machine vision, MES and ERP integration, and industrial AI that detects patterns in quality and maintenance data."
+          - "Manufacturing USA institutes and NIST's Manufacturing Extension Partnership help manufacturers, including small and medium firms, adopt these technologies and build workforce skills."
+        key_terms:
+          - {term: Industry 4.0, definition: "A term for the integration of digital technologies, data and automation across manufacturing."}
+          - {term: IIoT, definition: "Industrial internet of things: networked sensors and devices in industrial settings."}
+          - {term: Edge computing, definition: "Processing data close to where it is generated rather than in a distant data center."}
+        see_also: [/emerging-tech, /technology]
+      - slug: digital-twins-and-data
+        title: Digital twins, predictive maintenance and their risks
+        body:
+          - "A digital twin is a virtual model of a product, machine, line or process that is updated with data from its real counterpart. Engineers use twins to test changes, train operators and predict performance before touching the real equipment."
+          - "Predictive maintenance uses vibration, temperature, current and other condition data to estimate when equipment will need service, reducing unplanned downtime. Machine vision inspects parts automatically for defects."
+          - "More connectivity means more to protect. Smart manufacturing projects should include asset inventory, segmentation, secure remote access, data governance and plans for operating safely if cloud or network services are unavailable. Decisions made by AI systems that affect production or safety should have clear human oversight."
+        key_terms:
+          - {term: Digital twin, definition: "A virtual representation of a physical asset or process kept up to date with real data."}
+          - {term: Machine vision, definition: "Cameras and software that inspect or guide production automatically."}
+          - {term: Human oversight, definition: "Keeping qualified people responsible for reviewing and approving automated decisions."}
+        see_also: [/emerging-tech, /cyber-defense, /technology]
+      - slug: additive-manufacturing
+        title: Additive manufacturing
+        body:
+          - "Additive manufacturing builds parts layer by layer from a digital model, in contrast to subtractive methods such as machining that remove material. Process families include powder bed fusion, directed energy deposition, material extrusion, binder jetting and vat photopolymerization."
+          - "Manufacturers use additive methods for rapid prototypes, tooling and fixtures, spare parts that are hard to source, and production parts with complex internal shapes, such as some aerospace components. Qualifying additive parts for demanding uses requires careful control of materials, process parameters and inspection."
+          - "Because the product is defined by a digital file, protecting the integrity and confidentiality of design files and build parameters is important. Metal powders used in some processes are combustible and may present inhalation hazards, so powder handling needs dust controls and appropriate protective equipment."
+        key_terms:
+          - {term: Additive manufacturing, definition: "Making parts by adding material layer by layer from a digital model."}
+          - {term: Powder bed fusion, definition: "An additive process that uses a laser or electron beam to fuse powder layer by layer."}
+          - {term: Build file, definition: "The digital instructions and parameters that define how an additive part is produced."}
+        see_also: [/emerging-tech, /industrial-safety, /research]
+    quiz:
+      - q: What is a digital twin?
+        options: ["A backup PLC", "A second factory", "A virtual model kept up to date with data from a real asset", "A duplicate employee badge"]
+        answer: 2
+        explain: Digital twins mirror real assets using live or recent data.
+      - q: What does predictive maintenance aim to do?
+        options: ["Replace all parts every week", "Eliminate maintenance staff", "Run machines until they break", "Service equipment before it fails, based on condition data"]
+        answer: 3
+        explain: Condition data helps schedule service before failure.
+      - q: How does additive manufacturing differ from machining?
+        options: ["It removes material", "It builds parts layer by layer", "It only works with wood", "It requires no digital model"]
+        answer: 1
+        explain: Additive processes add material layer by layer.
+      - q: Why is protecting build files important in additive manufacturing?
+        options: ["Build files are paper documents", "They contain payroll data", "The product is defined by the digital file, so its integrity and confidentiality matter", "They are never shared"]
+        answer: 2
+        explain: Altered or stolen files directly affect the part produced.
+      - q: Which programs help manufacturers adopt advanced technologies and build skills?
+        options: ["Manufacturing USA institutes and the NIST Manufacturing Extension Partnership", "The Federal Reserve", "The Securities and Exchange Commission", "None"]
+        answer: 0
+        explain: Both support technology adoption and workforce development.
+
+  - slug: quality-management-systems
+    name: Quality systems - ISO 9001, IATF 16949 and AS9100
+    category: Intermediate
+    level: intermediate
+    summary: How quality management systems work, how automotive and aerospace standards build on ISO 9001, and why quality, traceability and counterfeit-part prevention are resilience and safety issues.
+    details:
+      objectives:
+        - Describe the purpose and core ideas of ISO 9001
+        - Explain how IATF 16949 and AS9100 extend ISO 9001 for automotive and aerospace
+        - Describe common automotive quality tools such as PPAP and FMEA at a conceptual level
+        - Explain why traceability and counterfeit prevention matter
+      further_reading: [iso-9001, iatf-16949, as9100, faa-aircraft-cert, nhtsa]
+    sources: [iso-9001, iatf-16949, as9100]
+    related: ["regulation:iso-9001", "regulation:iatf-16949", "regulation:as9100", "threat:counterfeit-and-nonconforming-parts", "technology:quality-management-systems", "segment:aerospace", "segment:motor-vehicles-and-parts"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: iso-9001-basics
+        title: ISO 9001 basics
+        body:
+          - "A quality management system is the set of policies, processes and records an organization uses to consistently meet customer and regulatory requirements and to improve. ISO 9001 is the most widely used international standard for quality management systems."
+          - "Core ideas include understanding the organization's context and interested parties, leadership commitment, risk-based thinking, a process approach, control of documented information, monitoring and measurement, internal audit, management review and continual improvement, often summarized as plan-do-check-act."
+          - "Certification to ISO 9001 is performed by accredited third-party bodies. It shows that a system meets the standard's requirements; it does not by itself guarantee the quality of a particular product."
+        key_terms:
+          - {term: Quality management system, definition: "The organized set of processes and records used to achieve quality objectives."}
+          - {term: Plan-do-check-act, definition: "An iterative cycle for planning, doing, checking results and acting to improve."}
+          - {term: Nonconformance, definition: "A failure to meet a specified requirement."}
+        see_also: [/regulations, /technology]
+      - slug: automotive-and-aerospace
+        title: Automotive and aerospace extensions
+        body:
+          - "IATF 16949 is the quality management system standard for automotive production and relevant service parts organizations. It is used together with ISO 9001 and adds automotive requirements, including customer-specific requirements and core tools such as the production part approval process (PPAP), failure mode and effects analysis (FMEA) and statistical process control."
+          - "AS9100 builds on ISO 9001 for aviation, space and defense organizations. It emphasizes product safety, configuration management, prevention of counterfeit parts, first article inspection and control of special processes such as heat treating and welding."
+          - "Traceability lets manufacturers identify which products contain a suspect lot of material or parts. Together with supplier controls, it limits the impact of quality escapes and helps keep counterfeit and nonconforming parts out of safety-critical products."
+        key_terms:
+          - {term: PPAP, definition: "Production part approval process: a structured way for suppliers to demonstrate that a production process can consistently meet requirements."}
+          - {term: FMEA, definition: "Failure mode and effects analysis: a systematic method for identifying potential failures and their effects."}
+          - {term: Counterfeit part, definition: "A part misrepresented as genuine or as meeting specifications it does not meet."}
+        see_also: [/regulations, /supply-chain, /cyber]
+    quiz:
+      - q: What is ISO 9001?
+        options: ["A cybersecurity regulation", "An export control list", "A vehicle crash test", "An international standard for quality management systems"]
+        answer: 3
+        explain: ISO 9001 specifies requirements for a quality management system.
+      - q: Which standard is the automotive quality management system standard used with ISO 9001?
+        options: ["AS9100", "IATF 16949", "ISO 14001", "ISO 22301"]
+        answer: 1
+        explain: IATF 16949 adds automotive requirements to ISO 9001.
+      - q: Which industries primarily use AS9100?
+        options: ["Aviation, space and defense", "Food service", "Retail banking", "Agriculture"]
+        answer: 0
+        explain: AS9100 is used in aviation, space and defense.
+      - q: What does traceability make possible?
+        options: ["Faster email", "Avoiding all audits", "Identifying which products contain a suspect lot of material or parts", "Lower electricity bills"]
+        answer: 2
+        explain: Traceability narrows the impact of quality escapes.
+      - q: What does ISO 9001 certification show?
+        options: ["Every product is defect-free", "The company is regulated by OSHA", "The company is profitable", "The quality management system meets the standard's requirements"]
+        answer: 3
+        explain: Certification covers the management system, not individual products.
+
+  - slug: reading-manufacturing-statistics
+    name: Reading manufacturing statistics
+    category: Intermediate
+    level: intermediate
+    summary: How to read official manufacturing data correctly - NAICS codes, County Business Patterns, suppression and noise, and why County Business Patterns figures should not be mixed with the Economic Census or other programs.
+    details:
+      objectives:
+        - Navigate NAICS from sector to subsector, industry group and industry for codes 331, 333, 335 and 336
+        - Describe what County Business Patterns measures and what it leaves out
+        - Explain disclosure avoidance, including suppression, ranges and noise flags
+        - Explain why County Business Patterns is not the Economic Census and why programs should not be mixed in one trend
+      further_reading: [census-cbp, census-naics, census-ecn, census-asm, bls-ces, bea-io]
+    sources: [census-cbp, census-naics, census-ecn, bls-ces]
+    related: ["industry:331", "industry:333", "industry:335", "industry:336", "source:census-cbp"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: naics-hierarchy
+        title: The NAICS hierarchy
+        body:
+          - "NAICS codes get more specific as they get longer. Manufacturing is sectors 31-33. Three-digit codes are subsectors, such as 336 Transportation Equipment Manufacturing. Four-digit codes are industry groups, such as 3363 Motor Vehicle Parts Manufacturing. Five- and six-digit codes identify industries and national industries."
+          - "Each establishment is classified by its primary activity. A plant that makes both castings and machined parts is coded by whichever activity is primary, so industry totals are approximations of real-world activity."
+          - "NAICS is revised periodically. When comparing years, check that the codes and definitions have not changed between editions."
+        key_terms:
+          - {term: Subsector, definition: "A three-digit NAICS code, such as 331 Primary Metal Manufacturing."}
+          - {term: Industry group, definition: "A four-digit NAICS code, such as 3311 Iron and Steel Mills and Ferroalloy Manufacturing."}
+          - {term: Primary activity, definition: "The activity that determines an establishment's NAICS classification."}
+        see_also: [/industries, /statistics]
+      - slug: county-business-patterns
+        title: County Business Patterns and disclosure avoidance
+        body:
+          - "County Business Patterns (CBP) is an annual Census Bureau series that reports the number of establishments, employment during the pay period including March 12, first-quarter payroll and annual payroll by industry and geography. It covers most private employer establishments; it excludes self-employed people without employees and most government employers."
+          - "To protect the confidentiality of individual businesses, the Census Bureau applies disclosure avoidance. In CBP this includes noise infusion, with flags that show how much a value was affected, and the withholding or replacement of some values. A missing or suppressed cell does not mean zero."
+          - "This Atlas stores CBP values exactly as published, with their year, flags and source file, and never fills suppressed cells with estimates presented as official."
+        key_terms:
+          - {term: County Business Patterns, definition: "An annual Census Bureau series on establishments, employment and payroll by industry and geography."}
+          - {term: Disclosure avoidance, definition: "Methods used to prevent published statistics from revealing information about individual businesses."}
+          - {term: Noise infusion, definition: "Adding small controlled changes to values so individual businesses cannot be identified."}
+        see_also: [/statistics, /data]
+      - slug: do-not-mix-programs
+        title: Why CBP is not the Economic Census
+        body:
+          - "The Economic Census is conducted every five years, for years ending in 2 and 7, and collects detailed data such as value of shipments, materials consumed and product lines. CBP is annual and focuses on establishments, employment and payroll. They use different methods, coverage and timing."
+          - "Other sources answer other questions. The Bureau of Labor Statistics Current Employment Statistics program estimates monthly employment, the Annual Survey of Manufactures has provided estimates for years between censuses (check the Census Bureau for its current status as annual business surveys are consolidated), and the Bureau of Economic Analysis produces input-output accounts that show how industries buy from one another."
+          - "Never splice numbers from different programs into one trend line or ranking as if they were the same measure. Always state the program, year, geography and NAICS code, and note when a value is suppressed or flagged."
+        key_terms:
+          - {term: Economic Census, definition: "The Census Bureau's five-yearly census of U.S. business activity, conducted for years ending in 2 and 7."}
+          - {term: Current Employment Statistics, definition: "A monthly BLS survey that estimates employment, hours and earnings by industry."}
+          - {term: Input-output accounts, definition: "BEA tables that show how industries supply and use each other's output."}
+        see_also: [/statistics, /economy, /data]
+    quiz:
+      - q: How many digits does a NAICS industry group code have?
+        options: ["Two", "Four", "Three", "Six"]
+        answer: 1
+        explain: Industry groups are four-digit codes.
+      - q: What does a suppressed or withheld CBP cell mean?
+        options: ["The value is zero", "The industry does not exist", "The value was withheld or altered to protect confidentiality", "The data are from another year"]
+        answer: 2
+        explain: Suppression protects confidentiality and does not mean zero.
+      - q: How often is the Economic Census conducted?
+        options: ["Every five years, for years ending in 2 and 7", "Every year", "Every month", "Every ten years"]
+        answer: 0
+        explain: The Economic Census is quinquennial.
+      - q: Which group does County Business Patterns generally exclude?
+        options: ["Private employer establishments", "Manufacturing plants", "Retail stores", "Self-employed people without employees"]
+        answer: 3
+        explain: CBP excludes nonemployer businesses and most government employers.
+      - q: Why should CBP figures not be spliced with Economic Census figures in one trend?
+        options: ["One of them is secret", "They use different methods, coverage and timing", "They are identical", "CBP is only for agriculture"]
+        answer: 1
+        explain: Different programs measure different things in different ways.
+
+  - slug: grid-equipment-electrification-and-batteries
+    name: Grid equipment, electrification and batteries
+    category: Intermediate
+    level: intermediate
+    summary: How transformers, switchgear and other grid equipment are made and why they are hard to replace quickly, and how electrification and battery manufacturing are reshaping the electrical equipment and vehicle industries.
+    details:
+      objectives:
+        - Describe the main types of grid equipment and the materials and processes used to make them
+        - Explain why large power transformers are a resilience concern
+        - Describe the battery value chain from materials to cells, modules and packs
+        - Identify safety and supply considerations for battery manufacturing
+      further_reading: [doe-critical-materials, eia, usgs-mcs, nfpa, cisa-critical-manufacturing]
+    sources: [doe-critical-materials, eia, cisa-critical-manufacturing]
+    related: ["segment:grid-electrical-equipment", "segment:batteries-and-energy-storage", "product:power-transformers", "product:switchgear-and-circuit-breakers", "product:lithium-ion-batteries", "facility:transformer-and-switchgear-plant", "facility:battery-cell-plant", "guidance:long-lead-time-equipment-spares", "sector:energy"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: grid-equipment
+        title: Grid equipment and how it is made
+        body:
+          - "The grid depends on generators, power transformers, distribution transformers, switchgear, circuit breakers, protective relays, meters and cables. Most of these are built in NAICS 3353 Electrical Equipment Manufacturing and NAICS 3359 for wire and cable."
+          - "Transformer manufacturing involves stacking cores from thin sheets of grain-oriented electrical steel, winding copper or aluminum conductors, drying and insulating the active part, filling the tank with insulating fluid and testing the finished unit. Much of the work is skilled and labor intensive."
+          - "Large power transformers are often custom designed for a particular substation, are very heavy to transport and can take a long time to build. Utilities and government programs therefore treat spare transformers, standardized designs and supplier capacity as parts of grid resilience."
+        key_terms:
+          - {term: Large power transformer, definition: "A high-voltage transformer used in transmission substations, often custom built."}
+          - {term: Distribution transformer, definition: "A smaller transformer that lowers voltage for delivery to homes and businesses."}
+          - {term: Protective relay, definition: "A device that detects faults and signals circuit breakers to open."}
+        see_also: [/segments/electrical-equipment, /cross-sector, /resilience]
+      - slug: electrification-demand
+        title: Electrification and its supply chain effects
+        body:
+          - "Electrification of vehicles, buildings and industrial heat increases demand for electric motors, power electronics, chargers, batteries and the grid equipment needed to connect new loads and generation."
+          - "For manufacturers, this means new product lines, retooled plants and new supplier relationships, as well as greater dependence on materials such as copper, electrical steel, lithium, nickel, cobalt, graphite and rare earth elements."
+          - "Electrification also links sectors more tightly. Vehicle makers depend on the grid for charging customers, utilities depend on equipment makers for expansion, and both depend on mineral and materials supply chains. Figures on electricity use should be cited from named sources such as the Energy Information Administration with their year."
+        key_terms:
+          - {term: Power electronics, definition: "Devices that convert and control electric power, such as inverters and converters."}
+          - {term: Load, definition: "Equipment or customers that consume electricity."}
+          - {term: Retooling, definition: "Changing a plant's equipment and processes to make a different product."}
+        see_also: [/cross-sector, /raw-materials, /emerging-tech]
+      - slug: battery-manufacturing
+        title: Battery manufacturing
+        body:
+          - "The lithium-ion battery value chain runs from mining and refining of materials, through production of cathode and anode active materials, to cell manufacturing, module and pack assembly, integration into vehicles or storage systems, and recycling."
+          - "Cell manufacturing typically includes mixing electrode slurries, coating and drying them on metal foils, calendering, cutting, assembling cells, filling with electrolyte, and formation and aging, in which cells are charged and tested. Much of this happens in tightly controlled dry rooms."
+          - "Battery plants manage hazards such as thermal runaway, flammable electrolytes and solvents, fine powders and high-voltage systems. Fire protection, process controls and emergency planning with local responders are central, and NFPA codes provide guidance on energy storage systems."
+        key_terms:
+          - {term: Cathode active material, definition: "The material in the positive electrode that stores and releases lithium ions."}
+          - {term: Formation, definition: "The first controlled charging of new cells, which stabilizes and tests them."}
+          - {term: Thermal runaway, definition: "A self-accelerating rise in temperature in a battery cell that can lead to fire."}
+        see_also: [/segments/electrical-equipment, /industrial-safety, /emerging-tech]
+    quiz:
+      - q: Which material is used to build transformer cores?
+        options: ["Grain-oriented electrical steel", "Carbon fiber", "Glass", "Lead"]
+        answer: 0
+        explain: Electrical steel's magnetic properties make it the core material.
+      - q: Why are large power transformers a resilience concern?
+        options: ["They are disposable", "They are made in every town", "They are often custom built, heavy to move and slow to replace", "They never fail"]
+        answer: 2
+        explain: Custom design and long build times make replacement slow.
+      - q: What happens during cell formation?
+        options: ["Mining lithium", "Painting the pack", "Recycling old cells", "First controlled charging and testing of new cells"]
+        answer: 3
+        explain: Formation stabilizes and tests new cells.
+      - q: What is thermal runaway?
+        options: ["A marketing term", "A self-accelerating temperature rise in a cell that can lead to fire", "A cooling system", "A software update"]
+        answer: 1
+        explain: Thermal runaway is a key battery safety hazard.
+
+  # ------------------------------------------------------------------ ADVANCED
+  - slug: ransomware-resilience-for-factories
+    name: Ransomware resilience for factories
+    category: Advanced
+    level: advanced
+    summary: How ransomware affects manufacturing operations even when control systems are not directly hit, and how to prepare, respond and recover - backups of control programs and recipes, manual operating modes, segmentation and exercised plans.
+    details:
+      objectives:
+        - Explain why ransomware often halts production through IT dependencies
+        - Design a backup and restoration approach that covers OT assets and production data
+        - Describe preparation steps including segmentation, isolation decisions and manual fallback
+        - Outline response and safe restart principles and the role of reporting and coordination
+      further_reading: [cisa-stopransomware, nist-sp-800-61, nist-sp-800-82r3, cisa-cpg, nist-csf-2]
+    sources: [cisa-stopransomware, nist-sp-800-61, nist-sp-800-82r3, cisa-cpg]
+    related: ["threat:ransomware", "control:offline-backups", "control:restoration-testing", "control:incident-response-plans", "control:network-segmentation", "control:safe-operational-recovery", "guidance:cyber-recovery-and-restoration", "incident:norsk-hydro-ransomware-2019"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: how-ransomware-stops-production
+        title: How ransomware stops production
+        body:
+          - "Ransomware encrypts systems and data and is often combined with data theft and extortion. In manufacturing, it most commonly affects business systems first, but production still stops when plants cannot receive orders, schedule work, print labels, track genealogy, manage quality records or ship."
+          - "Shared services such as identity systems, file servers, historians and remote access platforms can link IT and OT. Organizations sometimes disconnect plants proactively to contain an incident, which is a valid choice but should be planned in advance rather than improvised."
+          - "Publicly reported cases, such as the 2019 ransomware incident at Norsk Hydro, show manufacturers switching some operations to manual methods while restoring systems. The Incidents module summarizes documented facts from public sources."
+        key_terms:
+          - {term: Ransomware, definition: "Malicious software that blocks access to systems or data and demands payment, often with threats to leak stolen data."}
+          - {term: Double extortion, definition: "Combining encryption of systems with threats to publish stolen data."}
+          - {term: Proactive isolation, definition: "Deliberately disconnecting systems or sites to limit the spread of an incident."}
+        see_also: [/cyber, /incidents]
+      - slug: prepare-respond-recover
+        title: Prepare, respond and recover
+        body:
+          - "Preparation starts with knowing what is needed to make product: asset inventories, dependency maps and defined recovery priorities. Backups should be offline or immutable and include PLC, robot and safety controller programs, CNC part programs, HMI and SCADA projects, recipes, historian configuration and engineering software licenses, with restoration tested on a schedule."
+          - "Segmentation and a controlled IT/OT boundary allow plants to keep running or be isolated cleanly. Manual or degraded operating procedures, such as paper travelers and local labeling, let critical production continue for a time. Plans should name who decides to disconnect, how communications work if email is down, and how regulators, customers and law enforcement are notified."
+          - "Recovery must be safe as well as fast. Restore from known-good sources, verify control logic and safety configurations against baselines, involve operations and safety staff in restart decisions, and capture lessons. CISA's StopRansomware resources and NIST SP 800-61 provide guidance on incident response."
+        key_terms:
+          - {term: Immutable backup, definition: "A backup that cannot be altered or deleted for a set period, even by administrators."}
+          - {term: Recovery priority, definition: "The agreed order in which systems are restored to resume critical operations."}
+          - {term: Known-good baseline, definition: "A verified copy of a configuration or program used to check and restore systems."}
+        see_also: [/cyber-defense, /resilience, /emergency, /assessment]
+    quiz:
+      - q: Why can ransomware stop production even when control systems are not encrypted?
+        options: ["Machines need email to run", "PLCs cannot operate at night", "Production depends on business systems for orders, scheduling, quality records and shipping", "It cannot"]
+        answer: 2
+        explain: IT dependencies often halt production.
+      - q: Which items should factory backups include?
+        options: ["PLC, robot and safety programs, CNC part programs, HMI projects and recipes, among others", "Only the ERP database", "Only email", "Nothing in OT"]
+        answer: 0
+        explain: Control programs and production data are essential for recovery.
+      - q: What is an immutable backup?
+        options: ["A backup stored on the same server", "A printed report", "A backup taken once a decade", "A backup that cannot be altered or deleted for a set period"]
+        answer: 3
+        explain: Immutability protects backups from tampering.
+      - q: Why should restart decisions involve operations and safety staff?
+        options: ["To slow recovery", "Because recovery must be safe as well as fast, with verified logic and safety configurations", "Because IT cannot restart servers", "It is a legal formality only"]
+        answer: 1
+        explain: Safe restart requires verification of control and safety functions.
+      - q: Which NIST publication provides guidance on incident response?
+        options: ["SP 800-61", "SP 800-171", "SP 800-161", "IR 8183"]
+        answer: 0
+        explain: NIST SP 800-61 addresses incident response.
+
+  - slug: securing-remote-vendor-access
+    name: Securing remote vendor access
+    category: Advanced
+    level: advanced
+    summary: Why machine builders, integrators and service providers need remote access to factory equipment, the risks that creates, and how to govern it with brokered, approved, time-bound and monitored connections.
+    details:
+      objectives:
+        - Explain why remote vendor access is common in manufacturing
+        - Describe the risks of unmanaged remote access paths at a category level
+        - Design a governance process covering inventory, approval, authentication, session control and logging
+        - Describe contract and supplier management practices for remote access
+      further_reading: [cisa-cpg, nist-sp-800-82r3, isa-62443, nist-sp-800-161, cisa-ics]
+    sources: [cisa-cpg, nist-sp-800-82r3, isa-62443]
+    related: ["threat:third-party-remote-access", "control:remote-access-governance", "control:secure-remote-access-architecture", "control:multifactor-authentication", "control:supplier-governance", "technology:remote-access-systems", "guidance:visitor-and-contractor-management"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: why-vendors-connect
+        title: Why vendors connect and what can go wrong
+        body:
+          - "Machine builders, robot and automation integrators, and equipment service providers often support their equipment remotely. Remote diagnostics can shorten downtime and reduce travel, and some service agreements depend on it."
+          - "Over time, plants can accumulate many access paths: vendor-installed modems or cellular routers, remote desktop tools, shared accounts and always-on connections. Each is a potential entry point if credentials are stolen or a vendor's own environment is compromised."
+          - "The goal is not to eliminate vendor support but to make every connection known, justified, controlled and visible to the plant."
+        key_terms:
+          - {term: Remote access, definition: "Connecting to a system from another location."}
+          - {term: Shared account, definition: "A login used by more than one person, which makes individual accountability difficult."}
+          - {term: Shadow connection, definition: "An access path that exists without the knowledge or approval of the asset owner."}
+        see_also: [/cyber, /supply-chain]
+      - slug: governing-remote-access
+        title: Governing remote access
+        body:
+          - "Start with an inventory of every remote access path to OT, including vendor-installed devices. Remove those without a business need and route the rest through a single brokered architecture, such as a jump host or remote access platform located in the industrial DMZ."
+          - "Require individual named accounts and multifactor authentication. Grant access per session, approved by the asset owner for a specific task and time window, limited to the equipment involved, and disabled by default. Record or log sessions and allow plant staff to watch and terminate them."
+          - "Write expectations into contracts: security requirements, incident notification, protection of plant data and personnel changes. Review vendor accounts regularly and coordinate remote work with operations so that changes follow management of change and do not surprise people on the floor."
+        key_terms:
+          - {term: Jump host, definition: "A hardened intermediate system through which remote users must connect to reach protected networks."}
+          - {term: Time-bound access, definition: "Access that is enabled only for an approved window and then removed."}
+          - {term: Session recording, definition: "Capturing a record of activity during a remote session for review."}
+        see_also: [/cyber-defense, /assessment, /physical-security]
+    quiz:
+      - q: Why is remote vendor access common in manufacturing?
+        options: ["It is legally required", "Vendors own the plants", "Remote diagnostics can shorten downtime and reduce travel", "It eliminates the need for maintenance"]
+        answer: 2
+        explain: Remote support helps restore equipment quickly.
+      - q: What is the first step in governing remote access to OT?
+        options: ["Buying new PLCs", "Disabling all logging", "Sharing one password with all vendors", "Inventorying every remote access path, including vendor-installed devices"]
+        answer: 3
+        explain: You cannot control paths you do not know about.
+      - q: Which practice supports individual accountability?
+        options: ["Shared vendor accounts", "Named accounts with multifactor authentication", "Always-on connections", "Default passwords"]
+        answer: 1
+        explain: Named accounts with MFA tie actions to individuals.
+      - q: What does time-bound access mean?
+        options: ["Access that never expires", "Access only on weekends", "Access enabled only for an approved window", "Access for an unlimited number of people"]
+        answer: 2
+        explain: Access is granted for a specific task and time window.
+      - q: Where are security expectations for vendors typically formalized?
+        options: ["Contracts and service agreements", "Social media posts", "Marketing brochures", "Product labels"]
+        answer: 0
+        explain: Contracts define security requirements and incident notification duties.
+
+  - slug: cmmc-and-nist-sp-800-171-for-defense-suppliers
+    name: CMMC and NIST SP 800-171 for defense suppliers
+    category: Advanced
+    level: advanced
+    summary: A conceptual introduction for manufacturers in the defense supply chain to Controlled Unclassified Information, NIST SP 800-171 security requirements and the Department of Defense's Cybersecurity Maturity Model Certification program - and where to find authoritative, current requirements.
+    details:
+      objectives:
+        - Explain what Controlled Unclassified Information is and why it reaches manufacturers
+        - Describe the purpose and structure of NIST SP 800-171 at a high level
+        - Describe the purpose and tiered structure of the CMMC program at a conceptual level
+        - Explain why suppliers must rely on official program sources and their contracts for current requirements
+      further_reading: [dod-cmmc, nist-sp-800-171, bis-ear, ddtc-itar, nist-mep]
+    sources: [dod-cmmc, nist-sp-800-171]
+    related: ["regulation:cmmc", "regulation:nist-sp-800-171", "regulation:itar", "regulation:ear-export-administration-regulations", "threat:intellectual-property-theft", "guidance:export-controlled-areas", "sector:defense-industrial-base"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: cui-and-800-171
+        title: CUI and NIST SP 800-171
+        body:
+          - "Many machinery, metals, electrical and transportation equipment manufacturers supply parts to defense programs, often as lower-tier subcontractors. Drawings, specifications and technical data they receive may be designated Controlled Unclassified Information (CUI): information the government requires to be safeguarded even though it is not classified."
+          - "NIST SP 800-171 specifies security requirements for protecting the confidentiality of CUI in nonfederal systems. Its requirements are organized into families such as access control, awareness and training, audit and accountability, configuration management, identification and authentication, incident response, media protection, physical protection and system and communications protection."
+          - "Some technical data may also be subject to export controls under the Export Administration Regulations or the International Traffic in Arms Regulations. These are separate legal regimes, and suppliers should consult official agency guidance and qualified advisors."
+        key_terms:
+          - {term: Controlled Unclassified Information, definition: "Information that requires safeguarding or dissemination controls under law, regulation or government policy but is not classified."}
+          - {term: Nonfederal system, definition: "An information system owned or operated by a contractor or other non-government organization."}
+          - {term: Requirement family, definition: "A grouping of related security requirements in NIST SP 800-171."}
+        see_also: [/regulations, /cyber-defense]
+      - slug: cmmc-conceptually
+        title: CMMC, conceptually
+        body:
+          - "The Cybersecurity Maturity Model Certification (CMMC) program is the Department of Defense's approach to verifying that contractors protect Federal Contract Information and CUI. It uses tiered levels, with higher levels applying to contracts involving more sensitive information. Assessment can be by self-assessment, by an authorized third-party organization or by the government, depending on the level and the contract."
+          - "The level that applies to a supplier is set by its contracts, and requirements flow down from prime contractors to subcontractors. Program rules, phase-in schedules and assessment details are defined in official regulations and DoD program materials and can change, so suppliers should rely on those sources and their contract terms rather than summaries, including this one."
+          - "Practical preparation includes identifying where CUI enters, is stored and leaves the organization, limiting the systems and people in scope, documenting a system security plan and plans of action, and maintaining evidence. NIST MEP centers and other assistance programs offer resources aimed at small manufacturers. This course is educational and does not determine compliance."
+        key_terms:
+          - {term: CMMC, definition: "Cybersecurity Maturity Model Certification: the DoD program for verifying contractor cybersecurity for FCI and CUI."}
+          - {term: Flow-down, definition: "Passing contract requirements from a prime contractor to its subcontractors."}
+          - {term: System security plan, definition: "A document describing a system's boundary, environment and how security requirements are implemented."}
+        see_also: [/regulations, /assessment, /cross-sector]
+    quiz:
+      - q: What is Controlled Unclassified Information?
+        options: ["Classified secret information", "Any public web page", "Marketing material", "Information requiring safeguarding under law, regulation or policy that is not classified"]
+        answer: 3
+        explain: CUI requires protection but is not classified.
+      - q: What does NIST SP 800-171 address?
+        options: ["Vehicle crash testing", "Protecting the confidentiality of CUI in nonfederal systems", "Machine guarding", "Steel chemistry"]
+        answer: 1
+        explain: SP 800-171 sets requirements for protecting CUI in contractor systems.
+      - q: What determines which CMMC level applies to a supplier?
+        options: ["Its contracts and the information involved", "The supplier's preference", "Its number of buildings", "Its stock price"]
+        answer: 0
+        explain: Contract requirements, flowed down from primes, set the level.
+      - q: Which regulations govern export of certain defense-related technical data?
+        options: ["IATF 16949 and AS9100", "ISO 9001", "The EAR and the ITAR", "NFPA 70E"]
+        answer: 2
+        explain: Export controls are governed by the EAR and ITAR, separate from CMMC.
+      - q: Where should suppliers look for current CMMC requirements?
+        options: ["Social media", "Any course summary", "Competitors", "Official regulations, DoD program materials and their contracts"]
+        answer: 3
+        explain: Program details can change, so official sources and contracts govern.
+
+  - slug: business-continuity-for-manufacturers
+    name: Business continuity and resilience for manufacturers
+    category: Advanced
+    level: advanced
+    summary: How manufacturers plan to keep critical production and deliveries going through fires, storms, power loss, cyber incidents and supplier failures - business impact analysis, recovery objectives, supplier and inventory strategies, and exercises.
+    details:
+      objectives:
+        - Conduct a business impact analysis for a production site at a conceptual level
+        - Define recovery time and recovery point objectives for production systems
+        - Select continuity strategies for equipment, suppliers, energy, IT/OT and workforce
+        - Plan and learn from exercises
+      further_reading: [iso-22301, fema-preparedness, nist-csf-2, nist-mep, cisa-critical-manufacturing]
+    sources: [iso-22301, fema-preparedness, nist-csf-2]
+    related: ["guidance:business-continuity-planning", "guidance:supplier-risk-management", "guidance:inventory-and-buffer-strategy", "guidance:energy-resilience", "guidance:workforce-resilience", "control:business-continuity", "control:recovery-exercises", "regulation:iso-22301"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: impact-analysis-and-objectives
+        title: Business impact analysis and recovery objectives
+        body:
+          - "Business continuity management is the discipline of keeping critical activities going, or restoring them quickly, after a disruption. ISO 22301 is the international standard for business continuity management systems."
+          - "A business impact analysis identifies which products, customers, lines and processes matter most, what they depend on - people, equipment, tooling, materials, energy, IT and OT systems, suppliers and logistics - and how impacts grow over time if they stop."
+          - "From that analysis, organizations set recovery time objectives (how quickly an activity must resume) and recovery point objectives (how much data or work can be lost). For a plant, these apply to control programs and recipes as much as to business data."
+        key_terms:
+          - {term: Business impact analysis, definition: "An analysis of critical activities, their dependencies and the impacts of disruption over time."}
+          - {term: Recovery time objective, definition: "The target time within which an activity or system must be restored."}
+          - {term: Recovery point objective, definition: "The maximum acceptable amount of data or work that can be lost, measured back from the disruption."}
+        see_also: [/resilience, /emergency]
+      - slug: strategies-and-exercises
+        title: Continuity strategies and exercises
+        body:
+          - "Strategies include dual sourcing and qualified alternates for critical parts, buffer inventory for long-lead items, spare critical equipment and tooling, agreements to shift production between plants, backup power or orderly shutdown plans, tested OT backups, and cross-trained workforce."
+          - "Each strategy has a cost, so choices should follow the impact analysis. Simulation, such as the models in this Atlas's Simulation Laboratory, can help teams compare options in a fictional setting before committing resources."
+          - "Plans only work if people know them. Tabletop exercises walk leaders through scenarios such as a supplier fire, a ransomware incident or a regional power outage. Lessons should be tracked to closure and plans updated after exercises, real events and major changes."
+        key_terms:
+          - {term: Qualified alternate, definition: "A second supplier or process that has already been approved to produce a part."}
+          - {term: Tabletop exercise, definition: "A discussion-based exercise in which participants talk through their response to a scenario."}
+          - {term: Orderly shutdown, definition: "A planned sequence for safely stopping equipment when supply or utilities are lost."}
+        see_also: [/resilience, /simulation, /emergency]
+    quiz:
+      - q: Which international standard covers business continuity management systems?
+        options: ["ISO 9001", "ISO 22301", "ISO 14001", "ISO 45001"]
+        answer: 1
+        explain: ISO 22301 is the business continuity management standard.
+      - q: What does a recovery time objective define?
+        options: ["The maximum data loss", "The cost of insurance", "The target time to restore an activity or system", "The number of employees"]
+        answer: 2
+        explain: RTO is about how quickly something must resume.
+      - q: Why should continuity strategies follow a business impact analysis?
+        options: ["Because strategies cost money and should target what matters most", "Because the law forbids other approaches", "Because analysis is optional", "They should not"]
+        answer: 0
+        explain: The BIA shows where continuity investment is most valuable.
+      - q: What is a tabletop exercise?
+        options: ["A furniture inspection", "A live evacuation of the whole plant", "A software test", "A discussion-based walk-through of a response to a scenario"]
+        answer: 3
+        explain: Tabletop exercises are discussion based.
+
+  - slug: cross-sector-dependencies-for-manufacturing
+    name: Cross-sector dependencies
+    category: Advanced
+    level: advanced
+    summary: How Critical Manufacturing depends on energy, transportation, communications, IT, water and chemicals, how other sectors depend on it in turn, and how to reason about cascading effects with network thinking.
+    details:
+      objectives:
+        - Identify the main upstream sector dependencies of manufacturing plants
+        - Identify the main downstream sectors that depend on manufactured products
+        - Distinguish physical, cyber, geographic and logical interdependencies
+        - Reason about cascading failures and common-cause disruptions using network concepts
+      further_reading: [cisa-sectors, cisa-critical-manufacturing, bea-io, fema-preparedness]
+    sources: [cisa-sectors, cisa-critical-manufacturing, bea-io]
+    related: ["sector:energy", "sector:transportation-systems", "sector:communications", "sector:information-technology", "sector:water-and-wastewater", "sector:chemical", "sector:defense-industrial-base", "sector:healthcare-and-public-health"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: upstream-and-downstream
+        title: Upstream and downstream dependencies
+        body:
+          - "Manufacturing plants depend on the Energy Sector for electricity, natural gas and fuels; on Transportation Systems for inbound materials and outbound products; on Communications and Information Technology for networks, software and cloud services; on Water and Wastewater Systems for process and cooling water; and on the Chemical Sector for industrial gases, coatings, lubricants and process chemicals."
+          - "In turn, other sectors depend on manufactured products. Energy needs turbines, transformers and switchgear; Transportation Systems need vehicles, aircraft, rail cars and ships; the Defense Industrial Base relies on metals and components; Healthcare and Food and Agriculture rely on machinery and equipment."
+          - "BEA input-output accounts show these industry-to-industry relationships in the national economy, and the Cross-Sector module in this Atlas presents dependencies as a network shared with the other sector atlases on this platform."
+        key_terms:
+          - {term: Upstream dependency, definition: "A good or service a sector needs from another sector to operate."}
+          - {term: Downstream dependency, definition: "A sector that relies on the outputs of the sector being studied."}
+          - {term: Input-output accounts, definition: "Economic tables showing how industries supply and use one another's output."}
+        see_also: [/cross-sector, /graph, /economy]
+      - slug: cascades-and-network-thinking
+        title: Cascades and network thinking
+        body:
+          - "Interdependencies are often described as physical (a material or energy flow), cyber (information and control systems), geographic (a shared location exposed to the same hazard) and logical (other links such as financial or regulatory ones)."
+          - "A cascading failure occurs when a disruption in one system causes disruptions in others. A common-cause failure occurs when one event, such as a regional storm or a widely used software platform failing, affects many systems at once. Events such as the 2011 Tohoku earthquake and the 2021 automotive chip shortage are frequently studied examples of supply chain cascades."
+          - "Network concepts help reason about these effects. Nodes that many paths pass through, sparse alternative routes and long recovery times all increase vulnerability. This Atlas uses such measures to describe the structure of its knowledge base and fictional simulations, never to rank real facilities as targets."
+        key_terms:
+          - {term: Cascading failure, definition: "A failure in one system that triggers failures in dependent systems."}
+          - {term: Common-cause failure, definition: "Multiple failures resulting from a single shared event or dependency."}
+          - {term: Geographic interdependency, definition: "Systems linked because they share a location exposed to the same hazards."}
+        see_also: [/cross-sector, /simulation, /incidents, /graph]
+    quiz:
+      - q: Which sector supplies industrial gases and process chemicals to manufacturing plants?
+        options: ["Financial Services", "Chemical", "Dams", "Commercial Facilities"]
+        answer: 1
+        explain: The Chemical Sector supplies gases, coatings, lubricants and process chemicals.
+      - q: Which sector depends on manufactured transformers and turbines?
+        options: ["Energy", "Government Services only", "Financial Services", "None"]
+        answer: 0
+        explain: The grid and power generation depend on this equipment.
+      - q: What is a common-cause failure?
+        options: ["A failure that never repeats", "A planned shutdown", "A failure caused by a single shared event affecting many systems", "A quality audit"]
+        answer: 2
+        explain: One event or shared dependency causes multiple failures.
+      - q: Which type of interdependency describes two plants exposed to the same regional flood?
+        options: ["Cyber", "Logical", "Financial", "Geographic"]
+        answer: 3
+        explain: Shared location creates geographic interdependency.
+      - q: How does this Atlas use network measures?
+        options: ["To rank real facilities as targets", "To describe the structure of its knowledge base and fictional simulations", "To predict stock prices", "It does not use them"]
+        answer: 1
+        explain: Network measures are used descriptively and on fictional models only.

@@ -1,0 +1,470 @@
+table: safety_controls
+# Industrial safety education topics for the Critical Manufacturing sector (CISA Sector 04).
+# Educational only: this content does not replace a qualified safety professional, industrial
+# hygienist, electrical engineer, machine-safety specialist or compliance advisor, and it is not a
+# compliance determination. Requirements are summarised, never reproduced; confirm the current
+# official text (for example on the eCFR) before relying on any provision.
+sources:
+  - {slug: ecfr, name: Electronic Code of Federal Regulations, publisher: U.S. Government Publishing Office / Office of the Federal Register, url: "https://www.ecfr.gov/", license: U.S. Government work (public domain), access_method: manual}
+items:
+  # ---------------------------------------------------------------- energy control
+  - slug: lockout-tagout
+    name: Lockout/tagout (control of hazardous energy)
+    category: Energy control
+    summary: A set of procedures that isolates machines and equipment from every energy source and keeps them isolated while people service or maintain them, so nothing can start up or release stored energy unexpectedly.
+    details:
+      what_it_is: A program combining written energy control procedures, isolation devices such as disconnects and valves, personal locks and tags, and verification that equipment is in a zero-energy state before work begins. Energy sources include electrical, mechanical, hydraulic, pneumatic, thermal, chemical and gravitational energy, plus energy stored in springs, capacitors and raised parts.
+      why_it_matters: Maintenance, jam clearing, tool changes and setup put people inside the danger zone of presses, conveyors, robots and other machines. Unexpected start-up or release of stored energy during that work is a well-known cause of amputations and fatalities in manufacturing.
+      key_elements:
+        - Machine-specific written procedures that identify every energy source and isolation point
+        - Individually keyed personal locks applied by each authorized worker
+        - Release of stored and residual energy (bleeding, blocking, grounding) before work
+        - Verification of isolation, for example a try-start or test, before anyone enters the danger zone
+        - Group lockout, shift-change and contractor coordination procedures
+        - Training for authorized, affected and other employees, and periodic inspection of procedures
+      common_pitfalls:
+        - Relying on a stop button, interlocked guard or control-system command instead of true energy isolation
+        - Generic procedures that miss secondary sources such as accumulators, gravity or backup power
+        - Skipping verification because the job is "quick"
+        - Treating minor servicing exceptions too broadly
+        - Procedures that are not updated after equipment is modified or retrofitted
+      related_requirements:
+        - OSHA 29 CFR 1910.147 (control of hazardous energy)
+        - OSHA 29 CFR 1910.333 (electrical safety-related work practices)
+    sources: [osha-loto, ecfr, niosh]
+    related: ["GUIDED_BY regulation:osha-loto-1910-147", "safety:machine-guarding", "safety:electrical-safety-and-arc-flash", "safety:industrial-robot-safety", "safety:hierarchy-of-controls", "control:approved-maintenance-procedures", "facility:precision-machine-shop", "facility:vehicle-assembly-plant"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- machine safety
+  - slug: machine-guarding
+    name: Machine guarding
+    category: Machine safety
+    summary: Physical guards and safeguarding devices that keep people's hands and bodies out of moving machine parts during normal operation.
+    details:
+      what_it_is: The protection of points of operation, nip points, rotating parts, flying chips and sparks. Methods include fixed guards, interlocked guards, adjustable and self-adjusting guards, presence-sensing devices such as light curtains, two-hand controls, and safe distances. Guarding protects during production; lockout/tagout protects during servicing.
+      why_it_matters: Presses, saws, shears, lathes, mills, press brakes, conveyors and roll-forming equipment are common across all four critical manufacturing subsectors, and unguarded or bypassed machinery is a recurring cause of serious injuries such as amputations.
+      key_elements:
+        - Hazard assessment of every machine and every mode of operation, including setup and cleaning
+        - Guards that prevent contact, are securely attached and do not create new hazards
+        - Safeguarding devices selected and positioned according to stopping time and safe distance
+        - Periodic inspection and functional testing of interlocks and presence-sensing devices
+        - Management of change before guards are modified or machines are relocated
+        - Training operators and supervisors on why guards exist and how to report problems
+      common_pitfalls:
+        - Guards removed for setup or maintenance and not replaced
+        - Interlocks defeated because they slow production
+        - New or used equipment purchased without checking safeguarding
+        - Light curtains mounted too close to the hazard for the machine's stopping time
+      related_requirements:
+        - OSHA 29 CFR 1910.212 (general requirements for all machines)
+        - OSHA 29 CFR 1910 Subpart O (machinery and machine guarding)
+        - ISO 13849 and IEC 62061 (functional safety of machine control systems)
+    sources: [osha-machine-guarding, ecfr, iec-62061-iso-13849]
+    related: ["GUIDED_BY regulation:osha-machine-guarding-1910-212", "safety:lockout-tagout", "safety:functional-safety-of-machinery", "safety:industrial-robot-safety", "technology:safety-plc-and-machine-safety-systems", "facility:precision-machine-shop", "facility:forging-plant"]
+    last_verified: 2026-12-19
+
+  - slug: industrial-robot-safety
+    name: Industrial robot and cobot safety
+    category: Machine safety
+    summary: Protecting people who work near industrial robots and collaborative robots, from cell design and safeguarding through programming, teaching and maintenance.
+    details:
+      what_it_is: A risk-based approach to robot systems that considers the robot, its tooling, the workpiece and the surrounding cell. Safeguards include perimeter guarding, interlocked gates, presence-sensing devices, safety-rated speed and position monitoring, and, for collaborative applications, limits on speed, force and contact.
+      why_it_matters: Robots move quickly and can change motion unexpectedly. Many robot-related injuries happen during non-routine tasks such as programming, teaching, troubleshooting and maintenance, when people are inside or close to the cell.
+      key_elements:
+        - Risk assessment of the whole robot application, not just the robot arm
+        - Safeguarding chosen for each task, including teach mode and maintenance
+        - Safety functions implemented with safety-rated control components
+        - Collaborative applications validated for the actual tool, payload and task
+        - Lockout/tagout for maintenance inside the cell
+        - Change control for robot programs and safety configuration
+      common_pitfalls:
+        - Assuming a robot marketed as collaborative is safe in any application
+        - Muting or bypassing safety functions to recover from faults
+        - Unmanaged changes to safety configuration or zones
+        - Integrating several machines without assessing the combined cell
+      related_requirements:
+        - ANSI/A3 R15.06 and ISO 10218 (industrial robot safety)
+        - OSHA guidance on robotics (no robot-specific OSHA standard; general duty and machinery requirements apply)
+    sources: [osha-robotics, ansi-ria-r15-06, iec-62061-iso-13849]
+    related: ["GUIDED_BY regulation:ansi-ria-r15-06", "technology:industrial-robots-and-cobots", "technology:safety-plc-and-machine-safety-systems", "technology:autonomous-mobile-robots", "safety:machine-guarding", "safety:functional-safety-of-machinery", "threat:unauthorized-control-changes", "control:engineering-change-management"]
+    last_verified: 2026-12-19
+
+  - slug: functional-safety-of-machinery
+    name: Functional safety of machinery
+    category: Machine safety
+    summary: Making sure the control functions that keep a machine safe, such as emergency stops, guard interlocks and light curtains, work reliably when they are needed.
+    details:
+      what_it_is: An engineering discipline for designing, validating and maintaining safety-related parts of machine control systems. Standards such as ISO 13849-1 and IEC 62061 define how to specify required reliability (performance levels or safety integrity levels) and how to demonstrate that a design achieves it.
+      why_it_matters: Modern machines rely on programmable safety controllers, drives with integrated safety functions and networked sensors. A safety function that fails silently, or that is changed without review, can leave people exposed while everyone believes they are protected.
+      key_elements:
+        - Risk assessment that defines each safety function and its required reliability
+        - Design using safety-rated components and appropriate architectures
+        - Validation and documented functional testing before use and after changes
+        - Separation of safety functions from standard control logic where practical
+        - Access control and change management for safety configuration and code
+        - Periodic proof testing and records
+      common_pitfalls:
+        - Implementing safety functions in a standard (non-safety) controller
+        - Losing track of who may change safety parameters and passwords
+        - Skipping revalidation after a retrofit or software update
+        - Treating cybersecurity of safety controllers as out of scope
+      related_requirements:
+        - ISO 13849-1 and IEC 62061 (safety of machinery — safety-related control systems)
+        - IEC 61508 (functional safety of electrical/electronic/programmable electronic systems)
+    sources: [iec-62061-iso-13849, osha-machine-guarding]
+    related: ["technology:safety-plc-and-machine-safety-systems", "technology:plc", "safety:machine-guarding", "safety:industrial-robot-safety", "control:safety-system-independence", "control:engineering-change-management", "threat:unauthorized-control-changes"]
+    last_verified: 2026-12-19
+
+  - slug: cranes-and-rigging
+    name: Overhead cranes, hoists and rigging
+    category: Machine safety
+    summary: Safe lifting and movement of heavy loads such as coils, castings, dies, engines and assemblies using overhead cranes, hoists and rigging gear.
+    details:
+      what_it_is: A program covering crane and hoist selection, inspection and maintenance, rigging gear such as slings and below-the-hook devices, load planning, signalling and operator qualification.
+      why_it_matters: Steel mills, foundries, heavy equipment plants, transformer factories and shipyards move very heavy loads every day. Dropped loads, struck-by incidents and rigging failures can be fatal and can damage equipment that is hard to replace.
+      key_elements:
+        - Frequent and periodic inspections of cranes, hoists and rigging gear, with records
+        - Rated capacities clearly marked and never exceeded
+        - Lift planning for critical, unusual or tandem lifts
+        - Trained and evaluated operators, riggers and signal persons
+        - Keeping people out from under suspended loads
+        - Removing damaged slings and hardware from service
+      common_pitfalls:
+        - Using damaged or unmarked slings
+        - Side-pulling or dragging loads with an overhead crane
+        - Unclear signals or communication between operator and rigger
+        - Skipping pre-shift inspections
+      related_requirements:
+        - OSHA 29 CFR 1910.179 (overhead and gantry cranes)
+        - OSHA 29 CFR 1910.184 (slings)
+        - ASME B30 series of safety standards for cranes and rigging
+    sources: [osha-cranes, ecfr]
+    related: ["facility:integrated-steel-mill", "facility:ferrous-foundry", "facility:heavy-equipment-assembly-plant", "facility:transformer-and-switchgear-plant", "facility:shipyard", "safety:hierarchy-of-controls", "safety:molten-metal-safety"]
+    last_verified: 2026-12-19
+
+  - slug: powered-industrial-trucks
+    name: Powered industrial trucks (forklifts)
+    category: Machine safety
+    summary: Safe operation of forklifts, pallet jacks and similar vehicles that move materials around plants and warehouses.
+    details:
+      what_it_is: A program covering truck selection, operator training and evaluation, pre-use inspections, traffic management, charging and refuelling areas, and separation of pedestrians from vehicle routes.
+      why_it_matters: Forklifts move raw materials, parts and finished goods in nearly every manufacturing plant. Tip-overs, struck-by incidents and falls from loading docks cause serious injuries.
+      key_elements:
+        - Formal operator training, practical evaluation and periodic re-evaluation
+        - Daily pre-use inspection and removal of defective trucks from service
+        - Marked traffic routes, speed limits and pedestrian walkways
+        - Safe battery charging and refuelling areas with ventilation where needed
+        - Dock safety such as wheel chocks or vehicle restraints
+        - Coordination with autonomous mobile robots where they share space
+      common_pitfalls:
+        - Untrained or uncertified drivers using trucks "just this once"
+        - Carrying passengers or lifting people on forks without approved platforms
+        - Blind corners and congested aisles without traffic controls
+        - Operating with obstructed views from oversized loads
+      related_requirements:
+        - OSHA 29 CFR 1910.178 (powered industrial trucks)
+    sources: [osha-pit, ecfr]
+    related: ["technology:autonomous-mobile-robots", "category:logistics-and-distribution", "safety:ergonomics", "facility:automotive-parts-plant", "facility:vehicle-assembly-plant"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- metals hazards
+  - slug: combustible-metal-dust
+    name: Combustible metal dust
+    category: Metals hazards
+    summary: Fine particles of metals such as aluminum, magnesium, titanium, zinc and iron can burn or explode when dispersed in air and ignited. Controlling dust is essential in grinding, polishing, cutting, additive manufacturing and powder handling.
+    details:
+      what_it_is: A hazard that arises when combustible metal particles accumulate on surfaces, inside equipment or in dust collectors. A small primary event can lift settled dust and cause a larger secondary explosion. Some metal dusts react with water, which changes how fires must be fought.
+      why_it_matters: The U.S. Chemical Safety and Hazard Investigation Board has investigated several fatal metal dust explosions and fires, including incidents involving iron powder and aluminum dust. Metal dust hazards are often underestimated because the dust looks harmless.
+      key_elements:
+        - Dust hazard analysis for processes that generate or handle combustible dust
+        - Housekeeping that prevents accumulation on beams, ducts and equipment
+        - Dust collection systems designed for the specific dust, with explosion protection
+        - Control of ignition sources, including hot work and static electricity
+        - Fire-fighting plans suitable for metal fires (for example, appropriate extinguishing agents instead of water)
+        - Management of change when processes, materials or particle sizes change
+      common_pitfalls:
+        - Assuming a dust is not combustible without testing
+        - Allowing layers of dust to accumulate in hidden areas
+        - Using collectors or vacuums not suitable for combustible metal dust
+        - Using water on metal fires where it can make the fire worse
+      related_requirements:
+        - NFPA 660 (combustible dusts; consolidates NFPA 61, 484, 652, 654, 655 and 664)
+        - OSHA combustible dust guidance and the General Duty Clause
+        - OSHA 29 CFR 1910.22 (walking-working surfaces housekeeping)
+    sources: [osha-combustible-dust, nfpa, csb]
+    related: ["GUIDED_BY regulation:nfpa-660-combustible-dust", "regulation:osha-general-duty-clause", "incident:hoeganaes-iron-dust-2011", "incident:al-solutions-metal-dust-2010", "incident:hayes-lemmerz-aluminum-dust-2003", "segment:aluminum", "material:magnesium", "material:titanium", "technology:additive-manufacturing", "safety:hot-work-and-welding"]
+    last_verified: 2026-12-19
+
+  - slug: molten-metal-safety
+    name: Molten metal safety
+    category: Metals hazards
+    summary: Protecting people and equipment from the hazards of melting, pouring and casting metal, especially explosions caused when molten metal contacts water or moisture.
+    details:
+      what_it_is: The set of practices used in steelmaking, aluminum smelting and casting, and foundries to manage extreme heat, splashes, spills and molten metal–water explosions. Moisture can be hidden in scrap, tools, ladles, moulds, refractory and floors.
+      why_it_matters: When water is trapped under molten metal it can turn to steam almost instantly and cause a violent explosion. Splashes and spills cause severe burns, and furnace or ladle failures can damage critical production equipment.
+      key_elements:
+        - Inspection and drying of scrap, charge materials, tools and moulds before contact with molten metal
+        - Refractory inspection and maintenance for furnaces and ladles
+        - Dry, well-drained pouring areas and spill containment
+        - Appropriate flame-resistant and molten-metal-protective clothing and face protection
+        - Exclusion zones during tapping, pouring and ladle movement
+        - Emergency response planning for spills and furnace failures
+      common_pitfalls:
+        - Charging wet, sealed or contaminated scrap
+        - Using tools that have not been preheated
+        - Allowing water lines, roof leaks or condensation near melt areas
+        - Wearing clothing that can ignite or trap molten metal
+      related_requirements:
+        - OSHA 29 CFR 1910.132 (personal protective equipment)
+        - OSHA General Duty Clause for recognized hazards without a specific standard
+    sources: [niosh, osha-heat, applied-insight-editorial]
+    related: ["facility:integrated-steel-mill", "facility:electric-arc-furnace-mill", "facility:aluminum-smelter", "facility:ferrous-foundry", "facility:nonferrous-foundry", "segment:primary-metals", "safety:heat-stress", "safety:cranes-and-rigging", "regulation:osha-general-duty-clause"]
+    last_verified: 2026-12-19
+
+  - slug: hot-work-and-welding
+    name: Hot work, welding and cutting
+    category: Metals hazards
+    summary: Controlling fire, burn and fume hazards from welding, cutting, brazing and grinding, which are everyday tasks in fabrication, assembly and maintenance.
+    details:
+      what_it_is: A combination of hot work permits for work outside designated areas, fire prevention, fire watches, ventilation and fume control, and personal protection against radiation, burns and electric shock.
+      why_it_matters: Sparks and slag can travel far and ignite combustible materials or dust. Welding fume can contain metals such as manganese and, when welding stainless steel, hexavalent chromium.
+      key_elements:
+        - Hot work permits outside designated welding areas
+        - Removal or protection of combustibles and dust within the spark range
+        - Fire watch during and after the work
+        - Local exhaust ventilation and exposure assessment for welding fume
+        - Eye, face and skin protection against ultraviolet radiation and spatter
+        - Electrical safety for welding power sources
+      common_pitfalls:
+        - Performing hot work near combustible dust accumulations
+        - Ending the fire watch too soon
+        - Ignoring fume exposure because welding is intermittent
+        - Not checking concealed spaces behind walls or inside equipment
+      related_requirements:
+        - OSHA 29 CFR 1910 Subpart Q (welding, cutting and brazing)
+        - NFPA 51B (fire prevention during welding, cutting and other hot work)
+    sources: [osha-welding, nfpa, ecfr]
+    related: ["safety:combustible-metal-dust", "safety:hexavalent-chromium", "guidance:fire-prevention-and-response", "facility:shipyard", "facility:heavy-equipment-assembly-plant", "facility:railcar-plant"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- health hazards
+  - slug: respirable-crystalline-silica
+    name: Respirable crystalline silica
+    category: Health hazards
+    summary: Very fine silica dust created when working with sand, stone and some refractory materials. In manufacturing it is especially associated with foundry sand handling, mould and core making, shakeout and cleaning castings.
+    details:
+      what_it_is: An occupational health hazard from inhaling crystalline silica particles small enough to reach deep into the lungs. Long-term exposure can cause silicosis, lung cancer and other diseases.
+      why_it_matters: Foundries use large quantities of silica sand. Exposures can occur during sand preparation, moulding, shakeout, abrasive blasting and grinding, and in refractory maintenance.
+      key_elements:
+        - Exposure assessment against the permissible exposure limit and action level
+        - Engineering controls first, such as enclosure, local exhaust ventilation and wet methods
+        - Written exposure control plan
+        - Respiratory protection where engineering controls are not sufficient
+        - Medical surveillance for workers exposed above the action level
+        - Housekeeping that avoids dry sweeping and compressed air
+      common_pitfalls:
+        - Relying on respirators instead of fixing the source
+        - Dry sweeping or blowing down surfaces
+        - Not reassessing exposure when processes change
+      related_requirements:
+        - OSHA 29 CFR 1910.1053 (respirable crystalline silica, general industry)
+        - OSHA 29 CFR 1910.134 (respiratory protection)
+    sources: [osha-silica, niosh, ecfr]
+    related: ["GUIDED_BY regulation:osha-silica-standard", "facility:ferrous-foundry", "facility:nonferrous-foundry", "segment:foundries", "safety:hierarchy-of-controls"]
+    last_verified: 2026-12-19
+
+  - slug: hexavalent-chromium
+    name: Hexavalent chromium
+    category: Health hazards
+    summary: A toxic form of chromium that can be produced in welding and cutting of stainless steel and other chromium alloys, and that is used in some plating, coatings and surface treatments.
+    details:
+      what_it_is: An occupational health hazard. Exposure through inhalation is associated with lung cancer and damage to the nose and respiratory system; skin contact can cause irritation and ulcers.
+      why_it_matters: Chromium is an alloying element in stainless steels and many specialty alloys, and chromium compounds have been used in plating and corrosion-resistant coatings, including in aerospace and vehicle manufacturing.
+      key_elements:
+        - Exposure monitoring against the permissible exposure limit and action level
+        - Engineering controls such as local exhaust ventilation and process substitution where feasible
+        - Regulated areas, hygiene practices and protective clothing where required
+        - Respiratory protection when controls are not enough
+        - Medical surveillance for exposed workers
+      common_pitfalls:
+        - Overlooking hexavalent chromium in welding fume from stainless steel
+        - Eating or drinking in work areas
+        - Not assessing maintenance tasks such as cleaning plating lines or ventilation systems
+      related_requirements:
+        - OSHA 29 CFR 1910.1026 (chromium (VI), general industry)
+        - EPA air toxics standards that apply to some chromium electroplating and metal operations
+    sources: [osha-hexchrome, niosh, ecfr]
+    related: ["GUIDED_BY regulation:osha-hexavalent-chromium", "regulation:epa-neshap-metals", "material:chromium", "safety:hot-work-and-welding", "facility:aerospace-components-plant"]
+    last_verified: 2026-12-19
+
+  - slug: noise-and-hearing-conservation
+    name: Noise and hearing conservation
+    category: Health hazards
+    summary: Preventing hearing loss from loud equipment such as presses, forging hammers, grinders, compressors and furnaces.
+    details:
+      what_it_is: A hearing conservation program that measures noise, reduces it at the source where possible, provides hearing protection, and tests workers' hearing over time to catch changes early.
+      why_it_matters: Noise-induced hearing loss is permanent and preventable. Noise also makes it harder to hear alarms and warnings.
+      key_elements:
+        - Noise surveys and exposure monitoring
+        - Engineering controls such as enclosures, damping and quieter equipment
+        - Audiometric testing and follow-up of threshold shifts
+        - Hearing protection selection, fit-testing and training
+        - Signage for high-noise areas
+      common_pitfalls:
+        - Handing out earplugs without reducing noise at the source
+        - Poorly fitted hearing protection
+        - Not reviewing audiometric results
+      related_requirements:
+        - OSHA 29 CFR 1910.95 (occupational noise exposure)
+    sources: [osha-noise, niosh, ecfr]
+    related: ["facility:forging-plant", "facility:integrated-steel-mill", "facility:precision-machine-shop", "safety:hierarchy-of-controls"]
+    last_verified: 2026-12-19
+
+  - slug: heat-stress
+    name: Heat stress
+    category: Health hazards
+    summary: Protecting workers from heat-related illness near furnaces, molten metal, ovens and in hot plants and outdoor yards.
+    details:
+      what_it_is: A program to recognize heat hazards, reduce exposure, allow workers to acclimatize, provide water, rest and cooling, and respond quickly to symptoms of heat illness.
+      why_it_matters: Steel mills, foundries, forging shops and heat-treatment areas expose workers to intense radiant heat, and seasonal heat adds to the burden. Heat illness can be fatal and also increases the likelihood of other accidents.
+      key_elements:
+        - Heat hazard assessment for indoor and outdoor tasks
+        - Acclimatization schedules for new and returning workers
+        - Water, rest breaks and cool or shaded recovery areas
+        - Engineering controls such as radiant shielding, ventilation and spot cooling
+        - Training on symptoms and emergency response
+      common_pitfalls:
+        - Ignoring acclimatization for new hires and temporary workers
+        - Treating heat illness symptoms as a fitness issue rather than an emergency
+        - Not planning for heat waves
+      related_requirements:
+        - OSHA General Duty Clause and OSHA heat guidance (check OSHA for the status of heat-specific rulemaking)
+    sources: [osha-heat, niosh]
+    related: ["safety:molten-metal-safety", "regulation:osha-general-duty-clause", "guidance:severe-weather-and-natural-hazards", "facility:ferrous-foundry", "facility:forging-plant"]
+    last_verified: 2026-12-19
+
+  - slug: ergonomics
+    name: Ergonomics and musculoskeletal health
+    category: Health hazards
+    summary: Designing tasks, workstations and tools so that lifting, reaching, repetition and awkward postures do not injure workers' muscles, tendons and joints.
+    details:
+      what_it_is: The practice of fitting the work to the worker. In assembly, machining and inspection it covers workstation height, lifting aids, tool weight and vibration, line pace and job rotation.
+      why_it_matters: Musculoskeletal disorders are a common cause of lost work time in manufacturing, especially in repetitive assembly operations such as vehicle and appliance assembly.
+      key_elements:
+        - Job hazard analysis focused on force, repetition, posture and vibration
+        - Lift assists, balancers and adjustable workstations
+        - Involving workers in redesigning tasks
+        - Early reporting and medical management of symptoms
+        - Considering ergonomics when designing new lines
+      common_pitfalls:
+        - Relying on training in lifting technique instead of redesigning the task
+        - Retrofitting ergonomics after a line is built rather than in design
+        - Discouraging early reporting of discomfort
+      related_requirements:
+        - OSHA General Duty Clause and OSHA ergonomics guidance (no general-industry ergonomics standard)
+    sources: [osha-ergonomics, niosh]
+    related: ["facility:vehicle-assembly-plant", "facility:automotive-parts-plant", "facility:aerospace-assembly-plant", "safety:powered-industrial-trucks", "regulation:osha-general-duty-clause"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- electrical
+  - slug: electrical-safety-and-arc-flash
+    name: Electrical safety and arc flash
+    category: Electrical
+    summary: Protecting workers from shock, electrocution and arc flash when they work on or near electrical equipment such as switchgear, motor control centres, drives, furnaces and test stands.
+    details:
+      what_it_is: An electrical safety program that prefers establishing an electrically safe work condition, assesses shock and arc flash risk, limits energized work to justified cases, and requires appropriate training and protective equipment.
+      why_it_matters: Manufacturing plants run large electrical loads, from arc furnaces and induction melting to welding lines and robot cells. Electrical equipment makers also test high-voltage products such as transformers and switchgear. An arc flash can cause severe burns and blast injuries.
+      key_elements:
+        - Written electrical safety program
+        - Shock and arc flash risk assessments with equipment labelling
+        - Energized work permits and justification
+        - Establishing and verifying an electrically safe work condition
+        - Qualified-person training and appropriate protective equipment
+        - Maintenance of overcurrent protective devices
+      common_pitfalls:
+        - Working energized for convenience
+        - Outdated arc flash studies after system changes
+        - Unqualified people opening electrical enclosures
+        - Assuming de-energized without testing
+      related_requirements:
+        - NFPA 70E (standard for electrical safety in the workplace)
+        - OSHA 29 CFR 1910 Subpart S (electrical), including 1910.333
+    sources: [osha-electrical, nfpa-70e, ecfr]
+    related: ["GUIDED_BY regulation:nfpa-70e", "safety:lockout-tagout", "facility:electric-arc-furnace-mill", "facility:transformer-and-switchgear-plant", "facility:battery-cell-plant", "product:switchgear-and-circuit-breakers"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- confined spaces
+  - slug: confined-spaces
+    name: Confined spaces
+    category: Energy control
+    summary: Safe entry into spaces such as tanks, pits, ducts, furnaces, ship compartments and dust collectors that are not designed for continuous occupancy and can trap or overcome workers.
+    details:
+      what_it_is: A permit-required confined space program that identifies spaces, evaluates hazards such as oxygen deficiency, toxic or flammable atmospheres, engulfment and moving parts, and controls entry with permits, atmospheric testing, isolation, attendants and rescue planning.
+      why_it_matters: Confined space incidents frequently kill more than one person because would-be rescuers enter without protection. Shipyards, foundries, mills and plants with large process equipment have many such spaces.
+      key_elements:
+        - Inventory and labelling of confined spaces
+        - Entry permits with hazard evaluation
+        - Atmospheric testing before and during entry
+        - Energy isolation and lockout of connected equipment
+        - Trained attendants and a planned, practised rescue method
+      common_pitfalls:
+        - Untrained rescuers entering to help a collapsed worker
+        - Testing the atmosphere only at the entrance
+        - Not reclassifying spaces when conditions change
+      related_requirements:
+        - OSHA 29 CFR 1910.146 (permit-required confined spaces)
+        - OSHA 29 CFR 1915 Subpart B (confined and enclosed spaces in shipyard employment)
+    sources: [osha-confined-spaces, niosh, ecfr]
+    related: ["safety:lockout-tagout", "facility:shipyard", "facility:integrated-steel-mill", "guidance:medical-emergencies"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- safety management
+  - slug: process-safety-management
+    name: Process safety management in manufacturing
+    category: Safety management
+    summary: A management system for preventing fires, explosions and toxic releases where highly hazardous chemicals are used in a process. Some metals, battery and surface-treatment operations use chemicals that can bring a process within scope.
+    details:
+      what_it_is: A structured system covering process safety information, hazard analysis, operating procedures, training, contractor management, mechanical integrity, management of change, incident investigation, emergency planning and audits. In the United States, OSHA's PSM standard applies to processes involving listed highly hazardous chemicals above threshold quantities and to certain flammable liquids and gases.
+      why_it_matters: Critical manufacturing plants may store and use chemicals such as anhydrous ammonia for refrigeration or heat treatment, chlorine, acids for pickling and etching, and flammable gases. Even where PSM does not formally apply, its practices are a proven way to manage serious process hazards.
+      key_elements:
+        - Inventory of hazardous chemicals and determination of PSM applicability
+        - Process hazard analysis and management of change
+        - Mechanical integrity of tanks, piping and relief systems
+        - Contractor safety and pre-startup safety reviews
+        - Emergency planning coordinated with local responders
+      common_pitfalls:
+        - Assuming PSM is only for chemical plants
+        - Missing chemicals used in utilities, refrigeration or wastewater treatment
+        - Management of change that ignores control-system and software changes
+      related_requirements:
+        - OSHA 29 CFR 1910.119 (process safety management of highly hazardous chemicals)
+        - OSHA 29 CFR 1910.1200 (hazard communication)
+    sources: [osha-psm, osha-hazcom, csb]
+    related: ["GUIDED_BY regulation:osha-psm-1910-119", "sector:chemical", "guidance:hazardous-materials-response", "control:cyber-process-safety-coordination", "control:engineering-change-management", "facility:battery-cell-plant", "safety:hierarchy-of-controls"]
+    last_verified: 2026-12-19
+
+  - slug: hierarchy-of-controls
+    name: Hierarchy of controls
+    category: Safety management
+    summary: A ranked way of choosing safeguards. Removing or substituting a hazard is the most effective; engineering controls come next; administrative controls and personal protective equipment are the least reliable and should not be relied on alone.
+    details:
+      what_it_is: A widely used framework promoted by NIOSH and OSHA. From most to least effective - elimination, substitution, engineering controls, administrative controls and personal protective equipment. It sits alongside other safety models used in this atlas, such as the Swiss-cheese model of overlapping defences, bow-tie analysis of threats and consequences, and layers of protection.
+      why_it_matters: In manufacturing, it means designing out hazards when machines and lines are planned - for example guarding and automation, enclosed and ventilated processes, or lower-hazard materials - rather than depending on people always following rules and wearing equipment correctly.
+      key_elements:
+        - Elimination - remove the hazard, for example by redesigning a task so no one enters the danger zone
+        - Substitution - use a less hazardous material or process
+        - Engineering controls - guards, interlocks, ventilation, enclosures and isolation
+        - Administrative controls - procedures, permits, training, scheduling and signage
+        - Personal protective equipment - the last line of defence
+        - Considering higher-level controls during design and procurement, when changes are cheapest
+      common_pitfalls:
+        - Starting with personal protective equipment because it is quick
+        - Counting a procedure as equal to a physical safeguard
+        - Introducing new hazards with a control, such as a guard that encourages bypassing
+        - Not revisiting control choices when technology improves
+      related_requirements:
+        - OSHA recommended practices for safety and health programs
+        - ISO 45001 (occupational health and safety management systems)
+    sources: [niosh, iso-45001, applied-insight-editorial]
+    related: ["safety:machine-guarding", "safety:lockout-tagout", "safety:respirable-crystalline-silica", "safety:combustible-metal-dust", "safety:process-safety-management", "safety:functional-safety-of-machinery"]
+    last_verified: 2026-12-19

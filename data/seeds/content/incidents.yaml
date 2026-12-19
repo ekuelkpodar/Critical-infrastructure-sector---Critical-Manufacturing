@@ -1,0 +1,357 @@
+table: incidents
+# Historical incidents relevant to the Critical Manufacturing Sector (CISA Sector 04), summarized from
+# authoritative public reporting (investigating bodies, government agencies and company statements) for
+# lessons learned. Facts checked on 2026-12-19 against the cited official pages; anything not confirmed
+# is listed under `unknowns` or omitted. Cyber incidents are described only at the level of public
+# reporting: no attack techniques, tooling or procedures are described. Causes are not stated beyond
+# what investigators or the affected companies published. Casualty figures appear only where they are
+# part of an official investigation record (CSB).
+sources:
+  - {slug: csb-hoeganaes, name: "Hoeganaes Corporation Fatal Flash Fires - investigation", publisher: U.S. Chemical Safety Board, url: "https://www.csb.gov/hoeganaes-corporation-fatal-flash-fires/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: csb-al-solutions, name: "AL Solutions Fatal Dust Explosion - investigation", publisher: U.S. Chemical Safety Board, url: "https://www.csb.gov/al-solutions-fatal-dust-explosion/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: csb-al-solutions-final, name: "CSB news release on the final report into the AL Solutions metal dust explosion and fire", publisher: U.S. Chemical Safety Board, url: "https://www.csb.gov/final-report-on-al-solutions-metal-dust-explosion-and-fire-that-killed-three-in-west-virginia-leads-csb-to-reemphasize-call-for-osha-combustible-dust-standard-/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: csb-hayes-lemmerz, name: "Hayes Lemmerz Dust Explosions and Fire - investigation", publisher: U.S. Chemical Safety Board, url: "https://www.csb.gov/hayes-lemmerz-dust-explosions-and-fire/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: csb-combustible-dust-investigations, name: "CSB investigations with findings related to combustible dust", publisher: U.S. Chemical Safety Board, url: "https://www.csb.gov/recommendations/combustible-dust-investigations/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: hydro-cyber-attack, name: "Cyber-attack on Hydro (company information page)", publisher: Norsk Hydro ASA, url: "https://www.hydro.com/en/global/media/on-the-agenda/cyber-attack/", license: Company statement; facts summarised, access_method: manual}
+  - {slug: toyota-2022-03-01, name: "Toyota newsroom notice on domestic plant operations, 1 March 2022", publisher: Toyota Motor Corporation, url: "https://global.toyota/en/newsroom/corporate/36964956.html", license: Company statement; facts summarised, access_method: manual}
+  - {slug: bsi-lagebericht-2014, name: "The State of IT Security in Germany 2014", publisher: German Federal Office for Information Security (BSI), url: "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/Securitysituation/IT-Security-Situation-in-Germany-2014.pdf", license: Government publication; facts summarised, access_method: manual}
+  - {slug: jlr-cyber-statement, name: "JLR statement on cyber incident (September 2025)", publisher: JLR (Jaguar Land Rover), url: "https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident", license: Company statement; facts summarised, access_method: manual}
+  - {slug: jlr-restart, name: "JLR restarts manufacturing and introduces new financing solution to pay JLR suppliers early", publisher: JLR (Jaguar Land Rover), url: "https://media.jaguarlandrover.com/news/2025/10/jlr-restarts-manufacturing-and-introduces-new-financing-solution-pay-jlr-suppliers", license: Company statement; facts summarised, access_method: manual}
+  - {slug: renesas-naka-update-9, name: "Update 9: Notice regarding semiconductor manufacturing factory (Naka Factory) fire - production capacity", publisher: Renesas Electronics Corporation, url: "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity", license: Company statement; facts summarised, access_method: manual}
+items:
+  - slug: norsk-hydro-ransomware-2019
+    name: Norsk Hydro ransomware attack (2019)
+    category: Cyber incidents
+    summary: A ransomware attack on the aluminium producer Norsk Hydro disrupted IT systems across the company and forced several plants to switch to manual operation. The company's open public reporting made it a widely studied case in manufacturing cyber resilience.
+    date: "2019-03-19"
+    incident_category: Cyber incident
+    investigation_status: Company recovery complete; the company reported the attack to Norwegian police (Kripos), who opened an investigation
+    official_url: "https://www.hydro.com/en/global/media/on-the-agenda/cyber-attack/"
+    details:
+      documented_facts:
+        - Norsk Hydro publicly disclosed on 19 March 2019 that it had been hit by a ransomware attack affecting its IT systems.
+        - The company reported the attack to Norway's National Criminal Investigation Service (Kripos), which opened an investigation.
+        - Several plants switched to manual operations; the company reported that its Extruded Solutions business area was the most affected.
+        - The company said it would not pay a ransom and restored affected computers and servers, rebuilding encrypted machines from backups.
+        - The company published regular public updates throughout its recovery and later reported a return to normal operations.
+      consequences: Widespread disruption of business IT, reduced output in parts of the extrusion business, a lengthy restoration effort and significant financial impact reported by the company.
+      findings:
+        - The incident showed that an attack on business IT systems can disrupt production even where control systems are not the direct target, because production depends on IT for orders, scheduling and logistics.
+        - Manual fallback procedures and experienced staff allowed many operations to continue during the outage.
+        - Transparent communication with customers, investors and the public was widely cited as a positive example.
+      unknowns:
+        - Attribution of the attack to a specific actor has not been confirmed in the company's public reporting.
+      remediation: The company rebuilt and restored systems from backups in a phased recovery and published updates on progress; it reported resuming normal operations.
+    lessons:
+      - {lesson: "Maintain offline, tested backups and a rehearsed plan to rebuild business systems, because restoration speed determines how long production is disrupted.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Document and practise manual operating modes for critical production steps so plants can keep running safely when business IT is unavailable.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Prepare crisis communications in advance; timely, factual updates help maintain trust with customers, employees and investors.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [hydro-cyber-attack, cisa-stopransomware, applied-insight-editorial]
+    related: ["threat:ransomware", "threat:it-ot-convergence-exposure", "control:offline-backups", "control:restoration-testing", "control:communications-planning", "control:it-ot-separation", "guidance:cyber-recovery-and-restoration", "guidance:crisis-communications", "segment:aluminum", "facility:rolling-and-extrusion-mill"]
+    last_verified: 2026-12-19
+
+  - slug: honda-ransomware-2020
+    name: Honda cyberattack and production disruption (2020)
+    category: Cyber incidents
+    summary: Honda confirmed a cyberattack on its internal network in June 2020 that disrupted email and server access and temporarily affected production at some plants outside Japan.
+    date: "2020-06"
+    incident_category: Cyber incident
+    investigation_status: No public investigation report; information comes from company statements to the media
+    official_url: null
+    details:
+      documented_facts:
+        - In June 2020 Honda confirmed that a cyberattack had affected its internal network.
+        - Honda said the incident affected internal systems including email and access to servers.
+        - A Honda spokesperson stated that production at some plants was affected and that most plants resumed production within days.
+        - Honda stated there was no evidence that personal information had been lost.
+      consequences: Temporary production stoppages at some plants and disruption of internal communications and customer-facing services.
+      findings:
+        - The incident illustrated how a disruption of shared corporate networks can affect production at multiple plants in different countries at the same time.
+      unknowns:
+        - Honda did not publish a technical report; media and researcher statements about the malware involved are not confirmed by the company.
+        - The full list of affected plants and the duration of each stoppage were not officially published.
+      remediation: Honda restored internal systems and resumed production at affected plants; details of remediation were not published.
+    lessons:
+      - {lesson: "Segment plant networks from the corporate network so that an incident in shared enterprise systems does not spread to production at many sites at once.", kind: defensive_recommendation, evidence_status: preliminary}
+      - {lesson: "Include multi-site, multi-country scenarios in incident response exercises, with clear decision rights for stopping and restarting production.", kind: defensive_recommendation, evidence_status: preliminary}
+    sources: [cisa-stopransomware, applied-insight-editorial]
+    related: ["threat:ransomware", "threat:it-ot-convergence-exposure", "control:network-segmentation", "control:incident-response-plans", "control:recovery-exercises", "segment:motor-vehicles-and-parts", "facility:vehicle-assembly-plant"]
+    last_verified: 2026-12-19
+
+  - slug: toyota-supplier-cyberattack-2022
+    name: Toyota domestic production halt after supplier system failure (2022)
+    category: Supply chain disruptions
+    summary: A suspected cyberattack on a Toyota parts supplier caused a system failure that led Toyota to suspend all production lines at its plants in Japan for one day, showing how tightly coupled just-in-time supply chains propagate a single supplier's IT outage.
+    date: "2022-03-01"
+    incident_category: Cyber incident
+    investigation_status: Supplier reported a suspected cyberattack; no public investigation report
+    official_url: "https://global.toyota/en/newsroom/corporate/36964956.html"
+    details:
+      documented_facts:
+        - Toyota announced that it suspended operations of all production lines at its domestic plants in Japan on 1 March 2022 because of a system failure at a domestic supplier.
+        - The supplier, Kojima Industries, reported a failure of its server systems and a suspected cyberattack.
+        - Toyota announced that domestic plant operations would resume on 2 March 2022.
+      consequences: A one-day stoppage of Toyota's vehicle production in Japan despite no reported damage to Toyota's own systems.
+      findings:
+        - A single supplier's IT outage stopped an original equipment manufacturer's entire domestic production because parts ordering and delivery depended on the supplier's systems.
+      unknowns:
+        - The supplier did not publish a technical description of the attack or attribute it publicly.
+      remediation: The supplier restored its systems with temporary measures and Toyota resumed production the following day.
+    lessons:
+      - {lesson: "Map which suppliers' IT systems are on the critical path for production and include them in business continuity planning.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Set baseline cybersecurity expectations for suppliers and agree on how incidents will be reported and coordinated across the supply chain.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Just-in-time inventory reduces cost but also reduces tolerance for supplier outages; buffer strategies should be a deliberate risk decision.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [toyota-2022-03-01, cisa-stopransomware, applied-insight-editorial]
+    related: ["threat:ransomware", "threat:cloud-and-saas-dependency", "control:supplier-governance", "control:business-continuity", "guidance:supplier-risk-management", "guidance:inventory-and-buffer-strategy", "category:tier-1-system-suppliers", "segment:motor-vehicles-and-parts", "facility:automotive-parts-plant"]
+    last_verified: 2026-12-19
+
+  - slug: german-steel-mill-2014
+    name: Cyberattack causing damage at a German steel mill (reported 2014)
+    category: Cyber incidents
+    summary: Germany's Federal Office for Information Security (BSI) reported in its 2014 annual report that attackers gained access to the office network of an unnamed steel mill and then to its production network; failures of control components meant a blast furnace could not be shut down in a controlled way, causing massive damage.
+    date: "2014"
+    incident_category: Cyber incident
+    investigation_status: Described in a BSI annual situation report; the facility was not named and no detailed public investigation report was released
+    official_url: "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/Securitysituation/IT-Security-Situation-in-Germany-2014.pdf"
+    details:
+      documented_facts:
+        - The incident was described in the BSI report on the state of IT security in Germany in 2014.
+        - The BSI reported that attackers first gained access to the plant's office network using targeted social engineering and then reached the production network.
+        - The BSI reported that failures of individual control components and systems meant a blast furnace could not be shut down in a controlled manner, resulting in massive damage to the installation.
+        - The steel mill and its operator were not named.
+      consequences: Physical damage to production equipment, making it one of the few publicly documented cyber incidents causing physical damage in industry.
+      findings:
+        - The report highlighted that access to business networks can be a pathway to production networks when the two are not adequately separated.
+        - The attackers were described as having detailed knowledge of both office IT and industrial control systems.
+      unknowns:
+        - The date of the incident, the operator, the attackers and their motive have not been publicly disclosed.
+      remediation: Not publicly reported.
+    lessons:
+      - {lesson: "Separate business and production networks and tightly control any connections between them, so that a compromise of office IT does not reach control systems.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Train staff to recognise targeted phishing and social engineering, which are common first steps toward industrial networks.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Engineered safety functions and safe-shutdown capability should not depend on systems reachable from business networks.", kind: safety_lesson, evidence_status: preliminary}
+    sources: [bsi-lagebericht-2014, applied-insight-editorial]
+    related: ["threat:physical-and-cyber-physical-sabotage", "threat:phishing-and-social-engineering", "threat:it-ot-convergence-exposure", "control:it-ot-separation", "control:security-training", "control:safety-system-independence", "safety:molten-metal-safety", "segment:iron-and-steel", "facility:integrated-steel-mill"]
+    last_verified: 2026-12-19
+
+  - slug: jaguar-land-rover-cyberattack-2025
+    name: Jaguar Land Rover cyber incident and production shutdown (2025)
+    category: Cyber incidents
+    summary: JLR announced in September 2025 that it had been affected by a cyber incident and had proactively shut down its systems, halting vehicle production for several weeks before a phased restart, with knock-on effects for its supply chain.
+    date: "2025-09-02"
+    incident_category: Cyber incident
+    investigation_status: Company statements published; no public technical investigation report
+    official_url: "https://media.jaguarlandrover.com/news/2025/09/statement-cyber-incident"
+    details:
+      documented_facts:
+        - On 2 September 2025 JLR stated that it had been impacted by a cyber incident and had taken immediate action by proactively shutting down its systems.
+        - JLR extended its pause in production several times during September 2025 while working on a safe and secure restart.
+        - JLR reported a phased restart of its digital systems and, in October 2025, announced that it was restarting manufacturing.
+        - JLR announced measures to support suppliers, including a financing arrangement to pay suppliers early.
+        - The UK government announced support intended to help the company and its supply chain during the recovery.
+      consequences: A multi-week halt in vehicle manufacturing and serious financial pressure on suppliers dependent on JLR's production schedule.
+      findings:
+        - The incident showed how a prolonged OEM shutdown cascades to smaller suppliers whose cash flow depends on continuous production.
+        - Shutting down systems to contain an incident can protect the enterprise but makes the speed and order of restoration a central business decision.
+      unknowns:
+        - JLR has not published a technical account of how the incident occurred.
+        - Claims of responsibility reported in the media have not been confirmed by the company or authorities.
+      remediation: Phased restoration of IT systems followed by a phased manufacturing restart, together with supplier financing support.
+    lessons:
+      - {lesson: "Plan and rehearse the order in which business and production systems will be restored, including dependencies between them.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Include tier-2 and tier-3 suppliers in continuity planning; their financial resilience can determine how quickly production can restart.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Have pre-agreed decision criteria for proactively shutting down systems during an incident, balancing containment against operational impact.", kind: defensive_recommendation, evidence_status: preliminary}
+    sources: [jlr-cyber-statement, jlr-restart, cisa-stopransomware, applied-insight-editorial]
+    related: ["threat:ransomware", "threat:third-party-remote-access", "control:incident-response-plans", "control:restoration-testing", "control:business-continuity", "guidance:cyber-recovery-and-restoration", "guidance:supplier-risk-management", "category:original-equipment-manufacturers", "segment:motor-vehicles-and-parts", "facility:vehicle-assembly-plant"]
+    last_verified: 2026-12-19
+
+  - slug: hoeganaes-iron-dust-2011
+    name: Hoeganaes Corporation iron dust flash fires (2011)
+    category: Combustible dust incidents
+    summary: Three combustible iron dust flash fires and an explosion over six months in 2011 at a powdered iron plant in Gallatin, Tennessee killed five workers. The CSB investigation underscored that metal dusts can be serious fire and explosion hazards.
+    date: "2011-01-31"
+    incident_category: Combustible dust
+    investigation_status: CSB investigation complete; final report released January 2012; all recommendations closed
+    official_url: "https://www.csb.gov/hoeganaes-corporation-fatal-flash-fires/"
+    details:
+      documented_facts:
+        - The facility in Gallatin, Tennessee produced powdered iron.
+        - The CSB investigated three combustible dust incidents at the facility over a six-month period in 2011, the first on 31 January 2011.
+        - The CSB reported that the incidents caused fatal injuries to five workers.
+        - The CSB board approved the final report in December 2011 and released it in January 2012.
+      consequences: Loss of life, serious injuries and renewed national attention on combustible metal dust hazards.
+      findings:
+        - The CSB recommended that the company commission independent audits against NFPA combustible dust standards and train workers on combustible and metal dust hazards.
+        - The CSB also recommended preventive maintenance for flammable gas piping and a near-miss reporting program.
+        - The CSB recommended that OSHA issue a combustible dust standard covering metal dusts, and made recommendations to the city, the International Code Council and an industry association.
+      unknowns: []
+      remediation: The CSB issued 13 recommendations to the company, local and state authorities, OSHA, the International Code Council and the Metal Powders Producers Association; all are now closed.
+    lessons:
+      - {lesson: "Metal dusts, including iron, can fuel flash fires and explosions; facilities handling metal powders need a documented dust hazard analysis.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Accumulated dust must be controlled through housekeeping, dust collection design and ignition source control in line with NFPA combustible dust standards.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Near-miss reporting and investigation of small fires provide warning before a fatal event.", kind: safety_lesson, evidence_status: verified}
+    sources: [csb-hoeganaes, csb, osha-combustible-dust]
+    related: ["safety:combustible-metal-dust", "safety:hot-work-and-welding", "safety:hierarchy-of-controls", "regulation:nfpa-660-combustible-dust", "regulation:osha-general-duty-clause", "segment:primary-metals", "segment:iron-and-steel"]
+    last_verified: 2026-12-19
+
+  - slug: al-solutions-metal-dust-2010
+    name: AL Solutions titanium and zirconium dust explosion (2010)
+    category: Combustible dust incidents
+    summary: An explosion and fire at a plant in New Cumberland, West Virginia that processed titanium and zirconium metal killed three workers. The CSB found that combustible metal dust hazards were not adequately controlled.
+    date: "2010-12-09"
+    incident_category: Combustible dust
+    investigation_status: CSB investigation complete; final case study released July 2014
+    official_url: "https://www.csb.gov/al-solutions-fatal-dust-explosion/"
+    details:
+      documented_facts:
+        - The explosion occurred on 9 December 2010 at a facility in New Cumberland, West Virginia that processed titanium and zirconium.
+        - The CSB reported that three workers were fatally injured and a contractor was injured.
+        - The CSB reported that the facility had previously experienced fatal fires and explosions involving metal dust.
+        - The CSB released its final case study in July 2014.
+      consequences: Loss of life and closure of the plant.
+      findings:
+        - The CSB found that the company did not adequately control combustible metal dust hazards and did not sufficiently train employees on those hazards.
+        - The CSB reiterated its recommendation that OSHA promulgate a general industry combustible dust standard.
+      unknowns: []
+      remediation: The CSB issued recommendations, including to the company and on combustible dust regulation, and reiterated its call for an OSHA combustible dust standard.
+    lessons:
+      - {lesson: "Reactive metals such as titanium and zirconium require specialized dust control, ignition control and firefighting approaches.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Previous fires and explosions are a strong warning sign; their root causes must be investigated and corrected.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Workers handling combustible metal dusts need hazard-specific training.", kind: safety_lesson, evidence_status: verified}
+    sources: [csb-al-solutions, csb-al-solutions-final, csb, osha-combustible-dust]
+    related: ["safety:combustible-metal-dust", "safety:hierarchy-of-controls", "regulation:nfpa-660-combustible-dust", "material:titanium", "segment:nonferrous-metals"]
+    last_verified: 2026-12-19
+
+  - slug: hayes-lemmerz-aluminum-dust-2003
+    name: Hayes Lemmerz aluminum dust explosions and fire (2003)
+    category: Combustible dust incidents
+    summary: A series of aluminum dust explosions at a plant in Huntington, Indiana that made cast aluminum automotive wheels severely burned two workers, one of whom later died, and injured a third.
+    date: "2003-10-29"
+    incident_category: Combustible dust
+    investigation_status: CSB investigation complete; final report approved September 2005; all recommendations closed
+    official_url: "https://www.csb.gov/hayes-lemmerz-dust-explosions-and-fire/"
+    details:
+      documented_facts:
+        - The incident occurred on 29 October 2003 at a plant in Huntington, Indiana that manufactured cast aluminum automotive wheels.
+        - The CSB reported that a series of explosions severely burned two workers, one of whom later died, injured a third and caused property damage.
+        - The explosions were fueled by accumulated aluminum dust, a byproduct of the manufacturing process.
+        - The CSB board approved its final report on 27 September 2005.
+      consequences: A fatality, serious injuries and property damage.
+      findings:
+        - The CSB concluded the incident was most likely initiated by an explosion in the dust collection system.
+        - The CSB found that the company did not identify or control the hazards of aluminum dust.
+      unknowns: []
+      remediation: The CSB issued 20 recommendations to organizations including the company, the Aluminum Association, NFPA, the Fire Protection Research Foundation and Indiana agencies; all are closed.
+    lessons:
+      - {lesson: "Dust collection systems handling metal dust must be designed, maintained and protected against explosion in line with recognized standards.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Secondary explosions from accumulated dust can be more destructive than the initial event; housekeeping is a safety-critical activity.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Industry associations play an important role in communicating metal dust hazards to member companies.", kind: safety_lesson, evidence_status: verified}
+    sources: [csb-hayes-lemmerz, csb, osha-combustible-dust]
+    related: ["safety:combustible-metal-dust", "regulation:nfpa-660-combustible-dust", "segment:aluminum", "segment:motor-vehicles-and-parts", "facility:nonferrous-foundry"]
+    last_verified: 2026-12-19
+
+  - slug: renesas-naka-fab-fire-2021
+    name: Renesas Naka semiconductor factory fire (2021)
+    category: Supply chain disruptions
+    summary: A fire in a semiconductor wafer fabrication building at Renesas Electronics' Naka Factory in Japan halted production of chips used widely in vehicles, worsening an already severe automotive chip shortage.
+    date: "2021-03-19"
+    incident_category: Industrial fire / supply chain disruption
+    investigation_status: Company updates published; the company reported that authorities determined plating equipment caught fire due to overcurrent
+    official_url: "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity"
+    details:
+      documented_facts:
+        - The fire occurred on 19 March 2021 in the N3 building of the Naka Factory.
+        - Renesas reported that the investigation by police and fire authorities determined that plating equipment ignited due to overcurrent.
+        - Production in the N3 building restarted on 17 April 2021, initially at a small fraction of pre-fire capacity.
+        - Renesas published a series of updates on recovery of production capacity and on alternative production of affected products.
+      consequences: Production stoppage and reduced output of microcontrollers and other chips used by automotive and industrial customers, adding to vehicle production constraints in 2021.
+      findings:
+        - A single fabrication building can be a critical node for many downstream manufacturers because chip qualification makes rapid substitution difficult.
+      unknowns:
+        - The company's public updates did not establish why the overcurrent occurred.
+      remediation: Cleaning and replacement of damaged equipment, staged restart of production, and shifting some products to alternative in-house or outsourced production.
+    lessons:
+      - {lesson: "Identify single-source and long-qualification components, such as automotive chips, and plan alternative sources or buffer stock before a disruption.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Fire prevention and equipment electrical protection in high-value production areas are business continuity controls, not only safety controls.", kind: safety_lesson, evidence_status: verified}
+    sources: [renesas-naka-update-9, applied-insight-editorial]
+    related: ["product:semiconductors-in-manufacturing", "product:automotive-electronics-and-sensors", "guidance:multi-sourcing-and-dual-sourcing", "guidance:fire-prevention-and-response", "guidance:long-lead-time-equipment-spares", "segment:motor-vehicles-and-parts", "incident:automotive-chip-shortage-2021"]
+    last_verified: 2026-12-19
+
+  - slug: automotive-chip-shortage-2021
+    name: Automotive semiconductor shortage (2020-2022)
+    category: Supply chain disruptions
+    summary: Beginning in late 2020 and peaking in 2021, a shortage of semiconductors forced vehicle and equipment manufacturers worldwide to cut production, exposing how dependent transportation equipment manufacturing has become on electronic components.
+    date: "2021"
+    incident_category: Supply chain disruption
+    investigation_status: Not a single event; examined in U.S. government supply chain reviews and industry analyses
+    official_url: null
+    details:
+      documented_facts:
+        - Vehicle manufacturers in many countries reduced or paused production during 2021 because of semiconductor shortages.
+        - Demand shifts during the COVID-19 pandemic, combined with production disruptions such as the Renesas Naka fire, contributed to the shortage.
+        - The U.S. government examined semiconductor supply chains as part of its 2021 supply chain reviews.
+      consequences: Lost vehicle production, longer delivery times and increased attention to domestic semiconductor manufacturing and supply chain resilience.
+      findings:
+        - Low-inventory, just-in-time ordering for electronic components left manufacturers with little buffer when chip supply tightened.
+        - Automotive chips often require long qualification periods, limiting the ability to substitute suppliers quickly.
+      unknowns:
+        - Estimates of total lost production and economic impact vary by source and are not reproduced here.
+      remediation: Manufacturers increased visibility into deeper tiers of their electronics supply chains, revised inventory policies for critical components and in some cases redesigned products to use alternative parts; governments supported new semiconductor manufacturing investment.
+    lessons:
+      - {lesson: "Map supply chains below tier 1 for critical electronic components, since shortages often originate several tiers away.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Treat inventory policy for long-lead, hard-to-substitute components as a resilience decision, not only a cost decision.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [applied-insight-editorial]
+    related: ["product:semiconductors-in-manufacturing", "product:automotive-electronics-and-sensors", "guidance:supplier-risk-management", "guidance:inventory-and-buffer-strategy", "guidance:multi-sourcing-and-dual-sourcing", "segment:motor-vehicles-and-parts", "segment:transportation-equipment", "sector:information-technology"]
+    last_verified: 2026-12-19
+
+  - slug: tohoku-earthquake-supply-chain-2011
+    name: Great East Japan Earthquake and tsunami supply chain disruption (2011)
+    category: Natural hazards
+    summary: The earthquake and tsunami that struck northeastern Japan on 11 March 2011 caused a humanitarian disaster and damaged many manufacturing facilities, disrupting automotive and electronics supply chains worldwide.
+    date: "2011-03-11"
+    incident_category: Natural hazard
+    investigation_status: Extensively studied by governments, industry and researchers
+    official_url: null
+    details:
+      documented_facts:
+        - A very large earthquake and tsunami struck northeastern Japan on 11 March 2011.
+        - Damage to factories, infrastructure and power supply disrupted production of automotive parts and electronic components, including semiconductors.
+        - Vehicle manufacturers in Japan and other countries reduced production in the following months because of parts shortages.
+      consequences: Beyond the severe human toll, the disaster caused prolonged disruption of global manufacturing supply chains that rely on specialized Japanese suppliers.
+      findings:
+        - Many manufacturers discovered dependencies on single suppliers of specialized materials and components that were not visible at tier 1.
+      unknowns:
+        - Total supply chain losses are estimated differently across studies and are not reproduced here.
+      remediation: Many manufacturers increased supply chain mapping, regional diversification and business continuity planning for natural hazards.
+    lessons:
+      - {lesson: "Business continuity planning should include regional natural hazards affecting key suppliers, not only one's own sites.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Deep-tier supply chain mapping helps reveal hidden concentration in specialized materials and components.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [fema-preparedness, applied-insight-editorial]
+    related: ["guidance:severe-weather-and-natural-hazards", "guidance:business-continuity-planning", "guidance:supplier-risk-management", "guidance:multi-sourcing-and-dual-sourcing", "product:semiconductors-in-manufacturing", "segment:motor-vehicles-and-parts", "segment:transportation-equipment"]
+    last_verified: 2026-12-19
+
+  - slug: ever-given-suez-2021
+    name: Ever Given grounding in the Suez Canal (2021)
+    category: Supply chain disruptions
+    summary: The container ship Ever Given ran aground in the Suez Canal in March 2021 and blocked the canal for several days, delaying shipments of parts and materials between Asia and Europe.
+    date: "2021-03-23"
+    incident_category: Supply chain disruption
+    investigation_status: Vessel refloated; investigation and legal proceedings handled by maritime and canal authorities
+    official_url: null
+    details:
+      documented_facts:
+        - The container ship Ever Given ran aground in the Suez Canal on 23 March 2021.
+        - The ship was refloated on 29 March 2021, after which traffic resumed.
+        - Many vessels were delayed waiting to transit the canal, and some were rerouted around Africa.
+      consequences: Delays to deliveries of components, materials and finished goods, compounding shipping disruptions already present during the pandemic.
+      findings:
+        - Maritime chokepoints are a single point of failure for intercontinental supply chains that many manufacturers depend on.
+      unknowns:
+        - Estimates of total trade delayed vary and are not reproduced here.
+      remediation: Not applicable as a single remediation; many manufacturers reviewed logistics routing options and buffer stock for long-distance imports.
+    lessons:
+      - {lesson: "Logistics resilience planning should consider chokepoint disruptions and alternative routes or modes for critical inbound materials.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Monitor in-transit inventory for critical parts so the impact of a shipping disruption can be assessed quickly.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [applied-insight-editorial]
+    related: ["guidance:logistics-resilience", "guidance:inventory-and-buffer-strategy", "guidance:cargo-and-in-transit-security", "category:logistics-and-distribution", "sector:transportation-systems"]
+    last_verified: 2026-12-19

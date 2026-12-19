@@ -1,0 +1,454 @@
+# Sector-level and industry-level relationships only. No companies, facilities, locations,
+# quantities or operational dependency chains. Link widths in diagrams are NOT quantitative.
+# Critical Manufacturing (CISA Sector 04) = Primary Metals (NAICS 331), Machinery (NAICS 333),
+# Electrical Equipment, Appliance and Component (NAICS 335) and Transportation Equipment (NAICS 336).
+# direction: to_sector   = the other sector supplies Critical Manufacturing;
+#            from_sector = Critical Manufacturing supplies the other sector.
+# evidence_status: documented = described in the cited public source;
+#                  widely_accepted = general industry knowledge, not tied to one citation;
+#                  illustrative = simplified teaching example.
+cross_sector:
+  - sector: chemical
+    flows:
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "plastics, rubber, coatings, adhesives, lubricants and industrial gases", description: "Makers of metals, machinery, electrical equipment and vehicles use chemical products as materials and in their production processes, for example industrial gases in steelmaking and welding and coatings and polymers in vehicles and appliances."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "battery materials and process chemicals", description: "Battery cell production and metal finishing depend on processed chemical inputs such as electrode materials, electrolytes, acids and surface treatment chemicals."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "pumps, compressors, motors, electrical equipment and metals", description: "Chemical plants are built and maintained with pumps, compressors, motors, drives, switchgear and metal products made by critical manufacturing industries."}
+    direct_dependencies: [Steelmaking and metal fabrication use industrial gases, Vehicle, machinery and appliance production uses plastics, rubber, coatings and adhesives, Chemical plants need replacement rotating and electrical equipment]
+    indirect_dependencies: [Long lead times for specialised equipment affect how quickly chemical plants can be repaired, Chemical feedstock disruptions can reach manufacturers through coatings and polymer suppliers several tiers away]
+    economic_significance: The two sectors are each other's major customers. Chemical products are embedded in most manufactured goods, and chemical producers are major buyers of industrial equipment.
+    shared_infrastructure: [Freight rail and trucking, Electric power and natural gas, Industrial automation technologies and suppliers]
+    resilience_considerations: [Identify chemical inputs with few qualified sources and plan substitutes, Identify equipment with long replacement lead times and plan spares accordingly]
+    cooperation_opportunities: [Sharing lessons on operational technology security since both sectors use similar control systems, Supplier and customer continuity planning]
+    public_research: [cisa-sectors, nist-sp-800-82r3]
+    confidence: high
+    evidence_status: widely_accepted
+    sources: [cisa-critical-manufacturing, cisa-sectors, applied-insight-editorial]
+
+  - sector: commercial-facilities
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "HVAC equipment, elevators, lighting and appliances", description: "Offices, hotels, stores and venues are equipped with heating, ventilation and air-conditioning equipment, elevators and escalators, lighting fixtures and appliances made in the machinery and electrical equipment subsectors."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "backup generators and electrical distribution equipment", description: "Commercial buildings use generators, switchgear and transformers to receive power and keep operating during outages."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "retail, dealership and office space", description: "Vehicles and appliances reach buyers through dealerships and retail stores, and manufacturers occupy offices and showrooms in commercial buildings."}
+    direct_dependencies: [Building operations depend on HVAC, elevators and electrical equipment, Consumer durable goods are sold through retail and dealership facilities]
+    indirect_dependencies: [Replacement parts and service for building equipment flow through distributors and aftermarket networks]
+    economic_significance: Commercial buildings are a steady market for building equipment, lighting and appliances, and retail facilities are a main sales channel for consumer durable goods.
+    shared_infrastructure: [Local power, water and road networks, Building and energy management systems]
+    resilience_considerations: [Long lead times for some building electrical equipment can delay repairs after disasters, Building control systems connect manufacturer-supplied equipment to networks and should be secured]
+    cooperation_opportunities: [Secure-by-design building equipment and controls, Energy efficiency programmes for building equipment]
+    public_research: [cisa-sectors, epa-energy-star-industry]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, cisa-critical-manufacturing, applied-insight-editorial]
+
+  - sector: communications
+    flows:
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "voice and data connectivity", description: "Manufacturers rely on wired, wireless and satellite communications to link plants, suppliers and dealers, coordinate logistics and support connected products."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "communication cable, batteries and power equipment", description: "Copper and fiber optic communication cable, backup batteries, generators and electrical equipment made in the electrical equipment subsector support network sites."}
+    direct_dependencies: [Plant-to-plant and supplier coordination depends on telecommunications services, Network sites depend on cable, batteries and backup power equipment]
+    indirect_dependencies: [Connected vehicles and equipment depend on communications networks after sale, Communications backup power depends on fuels and batteries]
+    economic_significance: Communications services are a universal business input for manufacturers; the electrical equipment subsector in turn supplies cable and power equipment that networks require.
+    shared_infrastructure: [Electric power, Rights of way and utility poles]
+    resilience_considerations: [Plan how to operate plants and coordinate suppliers when primary communications are lost, Remote access paths into plants rely on communications services and need secure design]
+    cooperation_opportunities: [Priority restoration planning with carriers, Including communications loss in plant continuity exercises]
+    public_research: [cisa-sectors, nist-sp-800-82r3]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, census-naics, applied-insight-editorial]
+
+  - sector: dams
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "hydraulic turbines, generators, motors, hoists and controls", description: "Hydropower plants, locks and dams use turbines, generators, motors, hoists and electrical equipment made by the machinery and electrical equipment subsectors."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "hydropower, inland navigation and flood protection", description: "Dams and locks contribute hydroelectric power, keep inland waterways navigable for barges carrying bulk materials such as ore, scrap, coal and steel, and protect riverside industrial areas from floods."}
+    direct_dependencies: [Hydropower and navigation structures depend on heavy machinery and electrical equipment, Barge shipments of bulk metals inputs depend on locks and managed river levels]
+    indirect_dependencies: [Hydropower contributes to regional electricity supply used by energy-intensive metals production]
+    economic_significance: Inland waterways are a low-cost route for heavy bulk materials used and produced by primary metals industries, and dam operators are long-term buyers of large custom equipment.
+    shared_infrastructure: [Inland waterways, Regional electric grid]
+    resilience_considerations: [Large hydro equipment is custom engineered with long replacement lead times, Plan for lock closures, droughts and floods that interrupt barge movements]
+    cooperation_opportunities: [Spare parts and refurbishment planning for hydro equipment, Joint flood preparedness planning]
+    public_research: [cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, applied-insight-editorial]
+
+  - sector: defense-industrial-base
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "metals, engines, vehicles, aircraft, ships and components", description: "Defense production draws on the same primary metals, machinery, electrical equipment and transportation equipment industries; many suppliers serve both commercial and defense customers."}
+      - {direction: to_sector, type: DEPENDS_ON_CATEGORY, exchanged: "demand, requirements and research funding", description: "Defense programmes create demand, quality and cybersecurity requirements, and research support for some advanced manufacturing technologies and materials."}
+    direct_dependencies: [Defense platforms depend on aerospace, shipbuilding, vehicle and specialty metals production, Dual-use suppliers must meet defense contract security and quality requirements]
+    indirect_dependencies: [Lower-tier commercial suppliers of castings, bearings, electronics and specialty alloys also support defense programmes, Critical mineral availability affects both commercial and defense production]
+    economic_significance: The Critical Manufacturing and Defense Industrial Base sectors overlap heavily in industries and suppliers, so disruptions to shared manufacturing capability affect both.
+    shared_infrastructure: [Shared supplier base, Export-controlled technology and facilities, Research laboratories and universities]
+    resilience_considerations: [Awareness of single-source or foreign-dependent components and materials at the industry level, Qualification time before a substitute part or supplier can be used, Protection of controlled technical data across the supply chain]
+    cooperation_opportunities: [Public manufacturing research programmes, Supplier cybersecurity programmes aligned to NIST SP 800-171 and CMMC, Domestic supply chain resilience initiatives]
+    public_research: [cisa-sectors, nist-sp-800-171, dod-cmmc]
+    confidence: high
+    evidence_status: widely_accepted
+    sources: [cisa-critical-manufacturing, cisa-sectors, dod-cmmc, nist-sp-800-171, bis-ear, ddtc-itar]
+
+  - sector: emergency-services
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "fire apparatus, ambulances, police vehicles and generators", description: "Emergency response fleets are built on vehicles and specialty bodies from the transportation equipment subsector, and responders use generators and other equipment from the machinery and electrical subsectors."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "fire, rescue, medical and hazardous materials response", description: "Fire departments and emergency medical services respond to plant fires, molten metal and combustible dust incidents, machinery injuries and hazardous materials releases."}
+    direct_dependencies: [Response capability depends on available vehicles, apparatus and parts, Plants depend on local responders for incidents beyond on-site capability]
+    indirect_dependencies: [Vehicle parts shortages can delay fleet replacement and repair]
+    economic_significance: Emergency services are a specialised but important market for vehicles and equipment, and responders are an essential safety partner for manufacturing plants.
+    shared_infrastructure: [Local roads and communications, Mutual aid arrangements]
+    resilience_considerations: [Responders need pre-incident knowledge of hazards such as combustible metal dust and molten metal, Fleet parts availability affects response readiness]
+    cooperation_opportunities: [Pre-incident planning and site familiarisation visits, Joint exercises with plant emergency teams]
+    public_research: [cisa-sectors, nfpa]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, nfpa, osha-combustible-dust, applied-insight-editorial]
+
+  - sector: energy
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "transformers, switchgear, turbines, generators, wind turbines and batteries", description: "Power generation, transmission and distribution are built from equipment made by the machinery and electrical equipment subsectors, including power transformers, circuit breakers, gas and steam turbines, wind turbines, generators and energy storage."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "steel pipe and tube, compressors and pumps", description: "Oil and gas production and pipelines use steel pipe and tube from primary metals and steel products industries, and compressors and pumps from the machinery subsector."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "electricity, natural gas and fuels", description: "Electric arc furnaces, aluminum smelting and many forming and heat-treating processes are energy-intensive, and every plant depends on electricity; natural gas supplies process heat."}
+    direct_dependencies: [Grid reliability and expansion depend on transformers, switchgear and generation equipment, Energy-intensive metals production depends on reliable and affordable electricity and gas]
+    indirect_dependencies: [Grain-oriented electrical steel and copper availability affect transformer and motor production, Critical minerals affect batteries, wind turbines and electric motors]
+    economic_significance: The energy sector is one of the largest customers of heavy electrical and power generation equipment, and energy cost and reliability shape the competitiveness of metals production.
+    shared_infrastructure: [Electric grid, Natural gas pipelines, Freight rail and heavy-haul roads for oversized equipment]
+    resilience_considerations: [Large power transformers and turbines are custom built with long lead times, Power interruptions can freeze molten metal in furnaces and ladles and damage equipment, Spare equipment sharing and standardisation shorten recovery]
+    cooperation_opportunities: [Coordinated planning for long-lead grid equipment, Demand response and energy efficiency programmes for industrial loads, Shared operational technology security practices]
+    public_research: [eia, doe-amo, cisa-sectors]
+    confidence: high
+    evidence_status: widely_accepted
+    sources: [cisa-critical-manufacturing, cisa-sectors, eia, doe-amo]
+
+  - sector: financial-services
+    flows:
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "capital, credit, insurance and payments", description: "Capital-intensive plants depend on financing and insurance, suppliers depend on payment and trade finance, and buyers of vehicles and equipment often rely on loans and leases."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "backup power and electrical equipment for financial facilities", description: "Data centers and offices that run financial systems use generators, switchgear, transformers and cooling equipment made by critical manufacturing industries."}
+    direct_dependencies: [Manufacturing investment and trade depend on credit and payment systems, Financial data centers depend on power and cooling equipment]
+    indirect_dependencies: [Consumer and fleet financing influences vehicle and equipment demand, Insurance terms reflect plant safety and cyber risk management]
+    economic_significance: Financial services enable investment in plants and equipment and finance sales of high-value durable goods such as vehicles, aircraft and machinery.
+    shared_infrastructure: [Payment systems, Communications and data networks]
+    resilience_considerations: [Payment or trade finance disruption can stall supplier deliveries, Cyber incidents at manufacturers can affect financial counterparties and insurers]
+    cooperation_opportunities: [Cyber insurance requirements that encourage baseline controls, Supplier finance arrangements that support smaller suppliers during disruptions]
+    public_research: [cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, applied-insight-editorial]
+
+  - sector: food-and-agriculture
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "tractors, combines and farm machinery", description: "Farms depend on tractors, harvesting equipment and other agricultural machinery made in the machinery subsector."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "food processing, packaging and refrigeration machinery", description: "Food processing and distribution use processing and packaging machinery, refrigeration equipment, motors and trucks made by critical manufacturing industries."}
+    direct_dependencies: [Planting and harvest timing depends on working machinery and timely parts, Food processing lines depend on machinery and spare parts]
+    indirect_dependencies: [Farm equipment increasingly depends on electronics, software and dealer service networks]
+    economic_significance: Agriculture and food processing are major markets for machinery, and machinery availability during planting and harvest seasons directly affects food production.
+    shared_infrastructure: [Rural roads and rail, Dealer and service networks]
+    resilience_considerations: [Parts shortages during peak seasons have outsized effects, Connected farm equipment and its software need secure design and update practices]
+    cooperation_opportunities: [Seasonal parts planning with dealers, Secure-by-design practices for connected agricultural equipment]
+    public_research: [cisa-sectors, census-naics]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, census-naics, applied-insight-editorial]
+
+  - sector: government-services-and-facilities
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "vehicles, equipment and building systems", description: "Government agencies buy fleet vehicles, heavy equipment, generators and building electrical and HVAC equipment from critical manufacturing industries."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "standards, regulation, research, trade policy and public data", description: "Government sets safety, environmental, vehicle and aviation requirements, administers export controls and trade measures, funds manufacturing research and extension programmes, and publishes economic and materials data."}
+    direct_dependencies: [Government fleets and facilities depend on manufactured vehicles and equipment, Manufacturers depend on regulatory certifications and public standards]
+    indirect_dependencies: [Trade measures and export controls shape supply chains for metals and advanced technologies, Public data on minerals and industry support planning]
+    economic_significance: Government is both a significant buyer of manufactured goods and the source of the rules, certifications and research programmes that shape the sector.
+    shared_infrastructure: [Public roads, ports and research facilities]
+    resilience_considerations: [Changes in trade measures can rapidly change sourcing options, Certification capacity can affect how quickly new products or suppliers enter service]
+    cooperation_opportunities: [Manufacturing extension and research partnerships, Voluntary cybersecurity performance goals and information sharing with CISA]
+    public_research: [nist-mep, manufacturing-usa, usgs-mcs, census-asm]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-critical-manufacturing, nist-mep, manufacturing-usa, bis-ear, ustr-section-232, faa-aircraft-cert, nhtsa]
+
+  - sector: healthcare-and-public-health
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "backup generators, electrical equipment, HVAC and elevators", description: "Hospitals depend on generators, switchgear, ventilation and elevators made by critical manufacturing industries; most medical devices are made in other industries and are outside this sector."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "ambulance chassis and bodies", description: "Ambulances are built on vehicle chassis and specialty bodies from the transportation equipment subsector."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "occupational and emergency medical care", description: "Workers depend on occupational health services and emergency medical care for injuries such as burns, crush and amputation injuries and heat illness."}
+    direct_dependencies: [Hospital continuity depends on backup power and ventilation equipment, Manufacturing workforces depend on occupational and emergency medical services]
+    indirect_dependencies: [Equipment lead times affect hospital construction and repair]
+    economic_significance: Healthcare facilities are a stable market for building power and environmental equipment; medical devices themselves are classified in other manufacturing industries outside NAICS 331, 333, 335 and 336.
+    shared_infrastructure: [Local power and roads, Regional emergency medical systems]
+    resilience_considerations: [Generator maintenance and fuel planning are essential for hospitals, Occupational health surveillance for noise, silica, metal fumes and heat]
+    cooperation_opportunities: [Occupational health partnerships, Coordinated emergency planning between plants and local hospitals]
+    public_research: [niosh, cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, census-naics, niosh, applied-insight-editorial]
+
+  - sector: information-technology
+    flows:
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "semiconductors, software, cloud services and IT hardware", description: "Vehicles, machinery and electrical equipment contain semiconductors and embedded software, and plants run on business systems, engineering software and cloud services supplied by the IT sector."}
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "power, cooling and cable for data centers", description: "Data centers and network facilities use transformers, switchgear, generators, batteries, cooling equipment and cable made by critical manufacturing industries."}
+    direct_dependencies: [Modern products depend on chips and embedded software, Production planning and engineering depend on ERP, PLM, MES and cloud services]
+    indirect_dependencies: [Semiconductor fabrication depends on specialised machinery and materials, Software supply chain compromises can reach plants through vendor updates]
+    economic_significance: Semiconductors and software are a growing share of the value of manufactured products, and data center growth increases demand for electrical and cooling equipment.
+    shared_infrastructure: [Communications networks, Electric power, Shared software and cloud providers]
+    resilience_considerations: [The 2021 automotive chip shortage showed how a small-value component can halt final assembly, Dependence on cloud and SaaS providers should be included in continuity plans]
+    cooperation_opportunities: [Software bills of materials and secure-by-design practices, Demand visibility between chip suppliers and manufacturers]
+    public_research: [cisa-sbom, cisa-secure-by-design, nist-sp-800-161]
+    confidence: high
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, cisa-sbom, cisa-secure-by-design, nist-sp-800-161, applied-insight-editorial]
+
+  - sector: nuclear
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "turbines, generators, pumps, motors, transformers and specialty metals", description: "Nuclear power plants use steam turbines, generators, pumps, motors, transformers and specialty steels and alloys produced by critical manufacturing industries, often to nuclear quality requirements."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "radioactive sources for industrial radiography", description: "Sealed radioactive sources regulated under the nuclear sector are used for radiographic inspection of welds and castings."}
+    direct_dependencies: [Nuclear plants depend on qualified suppliers of large rotating and electrical equipment, Nondestructive testing of some castings and welds depends on licensed radiography sources and services]
+    indirect_dependencies: [Nuclear generation contributes to the electricity supply used by manufacturers]
+    economic_significance: Nuclear projects are a small but demanding market for heavy equipment and specialty metals, with stringent quality assurance requirements.
+    shared_infrastructure: [Electric grid, Heavy-haul transportation for oversized components]
+    resilience_considerations: [Few suppliers can meet nuclear quality requirements for some components, Scrap yards and metal producers commonly screen incoming scrap with radiation detectors to keep lost or abandoned sources out of melts]
+    cooperation_opportunities: [Supplier quality and counterfeit-part prevention programmes, Source security and scrap radiation monitoring practices]
+    public_research: [cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, applied-insight-editorial]
+
+  - sector: transportation-systems
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "vehicles, aircraft, locomotives, railcars and ships", description: "Highway, aviation, rail and maritime transportation run on vehicles, aircraft, engines, locomotives, railcars and vessels made in the transportation equipment subsector, plus replacement parts."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "freight movement and ports", description: "Manufacturers depend on trucking, rail, barge, air cargo and ocean shipping to receive raw materials and parts and deliver finished goods; just-in-time assembly is especially sensitive to delays."}
+    direct_dependencies: [Transportation operators depend on new equipment and aftermarket parts, Assembly plants depend on timely inbound parts deliveries]
+    indirect_dependencies: [Port and canal disruptions ripple into parts availability, Driver and crew availability affects delivery reliability]
+    economic_significance: The transportation sector is both the main customer of the transportation equipment subsector and the logistics backbone for the whole Critical Manufacturing sector.
+    shared_infrastructure: [Highways, rail networks, ports and airports, Fuel and charging infrastructure]
+    resilience_considerations: [Lean inventories make assembly sensitive to logistics delays, Safety certification requirements apply to vehicles and aircraft and their parts]
+    cooperation_opportunities: [Supply chain visibility and shipment tracking, Joint planning for port and border disruptions]
+    public_research: [cisa-sectors, nhtsa, faa-aircraft-cert, census-asm]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-critical-manufacturing, cisa-sectors, nhtsa, faa-aircraft-cert]
+
+  - sector: water-and-wastewater
+    flows:
+      - {direction: from_sector, type: SUPPLIES_CATEGORY, exchanged: "pumps, motors, drives, blowers and electrical equipment", description: "Water and wastewater systems move and treat water with pumps, motors, variable-speed drives, blowers and electrical gear made in the machinery and electrical equipment subsectors."}
+      - {direction: to_sector, type: SUPPLIES_CATEGORY, exchanged: "process and cooling water and wastewater treatment", description: "Metals production, machining and finishing use water for cooling, quenching, washing and parts cleaning, and discharge wastewater to treatment systems."}
+    direct_dependencies: [Utilities depend on pumps, motors and spare parts, Plants depend on water supply and wastewater discharge capacity]
+    indirect_dependencies: [Utility pumping depends on electrical equipment and power reliability]
+    economic_significance: Water utilities are a steady market for pumps, motors and electrical equipment, and water availability is an operating requirement for many metals and finishing processes.
+    shared_infrastructure: [Local water systems, Electric power]
+    resilience_considerations: [Critical pump and motor spares for utilities, Plant wastewater pretreatment and discharge permits]
+    cooperation_opportunities: [Coordinated spare equipment planning, Water reuse and efficiency programmes]
+    public_research: [epa-cwa, cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, epa-cwa, applied-insight-editorial]
+
+supply_chain:
+  nodes:
+    # Raw materials
+    - {key: "material:iron-ore", label: Iron ore, layer: Raw materials, description: "Mined ore that is processed into pellets and reduced to iron in blast furnaces or direct reduction plants."}
+    - {key: "material:metallurgical-coal-and-coke", label: Metallurgical coal and coke, layer: Raw materials, description: "Coal converted to coke, which fuels and reduces iron ore in blast furnaces."}
+    - {key: "material:bauxite-and-alumina", label: Bauxite and alumina, layer: Raw materials, description: "Bauxite ore is refined into alumina, the feedstock for aluminum smelting."}
+    - {key: "material:copper", label: Copper, layer: Raw materials, description: "Mined and refined copper used for wire, cable, motor windings and electrical components."}
+    - {key: "node:battery-minerals", label: Battery minerals, layer: Raw materials, description: "Lithium, nickel, cobalt, manganese and graphite used in battery materials; several appear on the U.S. critical minerals list."}
+    - {key: "material:rare-earth-elements", label: Rare earth elements, layer: Raw materials, description: "Elements used in permanent magnets for electric motors, generators and many electronic devices."}
+    - {key: "node:alloying-and-specialty-metals", label: Alloying and specialty metals, layer: Raw materials, description: "Chromium, manganese, nickel, titanium, tungsten and other metals used in steels, superalloys and tooling."}
+    # Primary processing
+    - {key: "segment:iron-and-steel", label: Iron and steel mills, layer: Primary processing, description: "Integrated mills and electric arc furnace mills that make steel and roll it into plate, sheet, bar, pipe and tube."}
+    - {key: "material:electrical-steel", label: Electrical steel, layer: Primary processing, description: "Specialised silicon steel whose magnetic properties suit transformer cores and motor laminations."}
+    - {key: "segment:aluminum", label: Aluminum production and processing, layer: Primary processing, description: "Smelting alumina into aluminum and rolling, extruding and drawing it into sheet, plate, extrusions and wire."}
+    - {key: "segment:nonferrous-metals", label: Nonferrous metal processing, layer: Primary processing, description: "Smelting, refining, rolling and drawing of copper, titanium, nickel and other nonferrous metals."}
+    - {key: "segment:foundries", label: Foundries, layer: Primary processing, description: "Ferrous and nonferrous foundries that pour molten metal into molds to make castings such as engine blocks, pump housings and valve bodies."}
+    - {key: "node:processed-critical-materials", label: Processed critical materials, layer: Primary processing, description: "Separated rare earths, magnet alloys and battery-grade materials; some processing steps are classified in chemical or other industries outside this sector."}
+    # Components
+    - {key: "product:forgings", label: Forgings, layer: Components, description: "Shaped metal parts such as crankshafts, shafts and rings; much forging is classified in fabricated metal products (NAICS 332) and purchased by this sector."}
+    - {key: "product:bearings", label: Bearings, layer: Components, description: "Ball and roller bearings used in nearly all rotating machinery, vehicles and turbines."}
+    - {key: "product:gears-and-power-transmission", label: Gears and power transmission, layer: Components, description: "Gears, gearboxes, couplings and drives that transmit mechanical power."}
+    - {key: "product:copper-wire-and-cable", label: Wire and cable, layer: Components, description: "Copper and aluminum wire, insulated energy and communication cable, and fiber optic cable."}
+    - {key: "product:semiconductors-in-manufacturing", label: Semiconductors and electronic components, layer: Components, description: "Chips and electronic components made in NAICS 334 (outside this sector) and built into vehicles, machinery and electrical equipment."}
+    - {key: "product:lithium-ion-batteries", label: Battery cells and packs, layer: Components, description: "Rechargeable battery cells and packs for vehicles, energy storage and equipment."}
+    # Systems and subassemblies
+    - {key: "product:electric-motors", label: Electric motors and drives, layer: Systems and subassemblies, description: "Motors and variable-speed drives that power pumps, fans, compressors, conveyors and machines."}
+    - {key: "product:generators", label: Generators, layer: Systems and subassemblies, description: "Electrical generators coupled to turbines and engines, and standalone generator sets for backup power."}
+    - {key: "product:aircraft-engines", label: Aircraft engines, layer: Systems and subassemblies, description: "Turbine and piston engines and their parts, made with superalloys, titanium and precision castings and forgings."}
+    - {key: "product:avionics-and-flight-controls", label: Avionics and flight controls, layer: Systems and subassemblies, description: "Flight control, navigation and aircraft systems integrated into airframes."}
+    - {key: "product:automotive-electronics-and-sensors", label: Automotive electronics and sensors, layer: Systems and subassemblies, description: "Electronic control units, sensors and wiring harnesses integrated into vehicles."}
+    - {key: "product:ev-traction-systems", label: Electric drive systems, layer: Systems and subassemblies, description: "Traction motors, inverters and battery systems for electric and hybrid vehicles."}
+    # Final products (OEM)
+    - {key: "segment:motor-vehicles-and-parts", label: Motor vehicles, layer: Final products (OEM), description: "Light vehicles, heavy trucks, buses and specialty vehicle bodies assembled by original equipment manufacturers."}
+    - {key: "segment:aerospace", label: Aircraft and aerospace products, layer: Final products (OEM), description: "Commercial and general aviation aircraft, spacecraft and their major structures."}
+    - {key: "segment:rail-and-shipbuilding", label: Rail equipment and ships, layer: Final products (OEM), description: "Locomotives, railcars, ships and boats."}
+    - {key: "segment:agricultural-construction-mining-machinery", label: Agricultural, construction and mining machinery, layer: Final products (OEM), description: "Tractors, combines, excavators, loaders and mining equipment."}
+    - {key: "segment:industrial-and-metalworking-machinery", label: Industrial and metalworking machinery, layer: Final products (OEM), description: "Machine tools, robots, food and packaging machinery and other production equipment used by manufacturers."}
+    - {key: "segment:grid-electrical-equipment", label: Grid electrical equipment, layer: Final products (OEM), description: "Power transformers, switchgear and circuit breakers for generation, transmission, distribution and large buildings."}
+    - {key: "segment:engines-turbines-power-transmission", label: Turbines and power generation equipment, layer: Final products (OEM), description: "Gas, steam, hydraulic and wind turbines and turbine generator sets."}
+    - {key: "node:building-equipment-and-appliances", label: Building equipment and appliances, layer: Final products (OEM), description: "HVAC and refrigeration equipment, elevators, lighting and household appliances."}
+    # Distribution and aftermarket
+    - {key: "node:dealers-and-distributors", label: Dealers and distributors, layer: Distribution and aftermarket, description: "Vehicle and equipment dealers, electrical distributors and industrial supply houses that sell, deliver and support products."}
+    - {key: "category:aftermarket-and-mro", label: Aftermarket parts and MRO, layer: Distribution and aftermarket, description: "Replacement parts, maintenance, repair and overhaul services that keep products running for decades."}
+    # End users / other sectors
+    - {key: "sector:energy", label: Energy sector, layer: End users / other sectors, description: "Utilities, generators and oil and gas operators that buy grid, generation and pipeline equipment."}
+    - {key: "sector:transportation-systems", label: Transportation systems sector, layer: End users / other sectors, description: "Carriers and operators in highway, aviation, rail and maritime transportation."}
+    - {key: "sector:defense-industrial-base", label: Defense industrial base, layer: End users / other sectors, description: "Defense producers that share suppliers and industries with critical manufacturing."}
+    - {key: "sector:food-and-agriculture", label: Food and agriculture sector, layer: End users / other sectors, description: "Farms and food processors that use agricultural and processing machinery."}
+    - {key: "sector:commercial-facilities", label: Commercial facilities and households, layer: End users / other sectors, description: "Buildings and households that use HVAC, elevators, lighting and appliances."}
+    - {key: "node:manufacturing-plants", label: Manufacturing plants, layer: End users / other sectors, description: "Factories in all industries, including this sector itself, that buy machine tools, robots, motors and production equipment."}
+    # Recovery and recycling
+    - {key: "category:recycling-and-recovery", label: Scrap collection and recycling, layer: Recovery and recycling, description: "Collection, dismantling, shredding and sorting of end-of-life vehicles, appliances, equipment and manufacturing scrap."}
+    - {key: "material:ferrous-scrap", label: Ferrous scrap, layer: Recovery and recycling, description: "Recovered iron and steel, the main feedstock of electric arc furnace steelmaking."}
+    - {key: "node:nonferrous-and-battery-recycling", label: Nonferrous and battery recycling, layer: Recovery and recycling, description: "Recovery of aluminum, copper and other nonferrous metals and of materials from spent batteries."}
+    # Supporting services
+    - {key: "node:electricity-and-fuels", label: Electricity and natural gas, layer: Supporting services, description: "Power for furnaces, smelters, motors and plant systems, and natural gas for heating and heat treatment."}
+    - {key: "sector:chemical", label: Chemical sector inputs, layer: Supporting services, description: "Industrial gases, coatings, plastics, adhesives, lubricants and process chemicals."}
+    - {key: "category:industrial-automation-vendors", label: Automation, software and IT, layer: Supporting services, description: "Control systems, robots, engineering software, business systems, semiconductors and cloud services."}
+    - {key: "category:logistics-and-distribution", label: Freight and logistics, layer: Supporting services, description: "Rail, truck, barge, ocean and air freight, warehouses and ports."}
+    - {key: "category:workforce-and-training", label: Workforce and training, layer: Supporting services, description: "Machinists, welders, technicians, engineers, operators and the programmes that train them."}
+    - {key: "category:research-and-standards", label: Research and standards, layer: Supporting services, description: "Universities, public research institutes and standards bodies."}
+    - {key: "sector:government-services-and-facilities", label: Government services, layer: Supporting services, description: "Regulation, certification, trade policy, public data and emergency services."}
+
+  links:
+    # Raw materials -> Primary processing
+    - {from: "material:iron-ore", to: "segment:iron-and-steel", exchanged: "iron ore pellets", description: "Iron ore is reduced to iron in blast furnaces or direct reduction plants and refined into steel.", confidence: high, evidence_status: documented, sources: [usgs-mcs]}
+    - {from: "material:metallurgical-coal-and-coke", to: "segment:iron-and-steel", exchanged: "coke", description: "Coke fuels the blast furnace and reduces iron ore to iron in integrated steelmaking.", confidence: high, evidence_status: widely_accepted, sources: [usgs-mcs, applied-insight-editorial]}
+    - {from: "material:metallurgical-coal-and-coke", to: "segment:foundries", exchanged: "foundry coke", description: "Some iron foundries melt metal in coke-fired cupola furnaces.", confidence: medium, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "material:bauxite-and-alumina", to: "segment:aluminum", exchanged: "alumina", description: "Alumina is reduced to aluminum metal by electrolysis in smelters.", confidence: high, evidence_status: documented, sources: [usgs-mcs]}
+    - {from: "material:copper", to: "segment:nonferrous-metals", exchanged: "refined copper cathode", description: "Refined copper is cast, rolled and drawn into rod, wire, sheet and tube.", confidence: high, evidence_status: documented, sources: [usgs-mcs]}
+    - {from: "node:alloying-and-specialty-metals", to: "segment:iron-and-steel", exchanged: "ferroalloys and alloying elements", description: "Chromium, manganese, nickel and other elements are added to make stainless, alloy and electrical steels.", confidence: high, evidence_status: documented, sources: [usgs-mcs]}
+    - {from: "node:alloying-and-specialty-metals", to: "segment:nonferrous-metals", exchanged: "titanium, nickel and other specialty metals", description: "Specialty metals are processed into titanium products and nickel-based superalloys.", confidence: high, evidence_status: documented, sources: [usgs-mcs]}
+    - {from: "node:battery-minerals", to: "node:processed-critical-materials", exchanged: "lithium, nickel, cobalt, manganese and graphite", description: "Battery minerals are refined into battery-grade compounds and electrode materials.", confidence: high, evidence_status: documented, sources: [usgs-mcs, doe-critical-materials]}
+    - {from: "material:rare-earth-elements", to: "node:processed-critical-materials", exchanged: "rare earth concentrates and oxides", description: "Rare earths are separated, reduced to metals and alloyed for permanent magnets.", confidence: high, evidence_status: documented, sources: [usgs-mcs, doe-critical-materials]}
+    - {from: "segment:iron-and-steel", to: "material:electrical-steel", exchanged: "specialised silicon steel strip", description: "Some steel mills produce grain-oriented and non-oriented electrical steels.", confidence: high, evidence_status: widely_accepted, sources: [doe-critical-materials, applied-insight-editorial]}
+    # Primary processing -> Components
+    - {from: "segment:iron-and-steel", to: "product:forgings", exchanged: "steel bar, billet and ingot", description: "Forging shops shape steel bar and billet into high-strength parts.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: "segment:iron-and-steel", to: "product:bearings", exchanged: "bearing-quality steel", description: "Bearings are made from clean, hardenable alloy steels.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:iron-and-steel", to: "product:gears-and-power-transmission", exchanged: "alloy steel bar and forgings", description: "Gears and shafts are machined and heat treated from alloy steel.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:nonferrous-metals", to: "product:copper-wire-and-cable", exchanged: "copper rod and wire", description: "Copper rod is drawn into wire and insulated into energy and communication cable.", confidence: high, evidence_status: documented, sources: [census-naics]}
+    - {from: "segment:aluminum", to: "product:copper-wire-and-cable", exchanged: "aluminum rod and conductor", description: "Aluminum is used for overhead power line conductors and some building wire.", confidence: medium, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "node:processed-critical-materials", to: "product:lithium-ion-batteries", exchanged: "cathode, anode and electrolyte materials", description: "Battery-grade materials are coated into electrodes and assembled into cells.", confidence: high, evidence_status: widely_accepted, sources: [doe-critical-materials]}
+    - {from: "node:processed-critical-materials", to: "product:electric-motors", exchanged: "permanent magnets", description: "Rare earth permanent magnets are used in many high-efficiency motors.", confidence: high, evidence_status: widely_accepted, sources: [doe-critical-materials]}
+    # Primary processing / Components -> Systems
+    - {from: "material:electrical-steel", to: "product:electric-motors", exchanged: "motor laminations", description: "Stacks of electrical steel laminations form motor stators and rotors.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "material:electrical-steel", to: "segment:grid-electrical-equipment", exchanged: "transformer core steel", description: "Grain-oriented electrical steel forms the cores of power and distribution transformers.", confidence: high, evidence_status: widely_accepted, sources: [doe-critical-materials, applied-insight-editorial]}
+    - {from: "product:copper-wire-and-cable", to: "product:electric-motors", exchanged: "magnet wire", description: "Insulated copper magnet wire forms motor and generator windings.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: "product:copper-wire-and-cable", to: "product:generators", exchanged: "winding wire", description: "Generators use copper windings in stators and rotors.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:copper-wire-and-cable", to: "segment:grid-electrical-equipment", exchanged: "conductor for transformer windings and switchgear", description: "Transformers and switchgear use copper or aluminum conductors.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:copper-wire-and-cable", to: "product:automotive-electronics-and-sensors", exchanged: "wire for harnesses", description: "Vehicle wiring harnesses connect electronic control units, sensors and actuators.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:semiconductors-in-manufacturing", to: "product:automotive-electronics-and-sensors", exchanged: "microcontrollers, power devices and sensors", description: "Vehicle electronic control units are built around chips; their shortage in 2021 halted vehicle production.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:semiconductors-in-manufacturing", to: "product:ev-traction-systems", exchanged: "power semiconductors", description: "Inverters convert battery power for traction motors using power semiconductors.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:semiconductors-in-manufacturing", to: "product:avionics-and-flight-controls", exchanged: "electronic components", description: "Avionics depend on qualified electronic components.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:lithium-ion-batteries", to: "product:ev-traction-systems", exchanged: "battery packs", description: "Battery packs store the energy for electric drive systems.", confidence: high, evidence_status: widely_accepted, sources: [doe-critical-materials]}
+    - {from: "product:electric-motors", to: "product:ev-traction-systems", exchanged: "traction motors", description: "Electric motors drive the wheels of electric and hybrid vehicles.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:nonferrous-metals", to: "product:aircraft-engines", exchanged: "titanium and nickel superalloys", description: "Engine fans, compressors and hot sections use titanium and nickel-based superalloys.", confidence: high, evidence_status: widely_accepted, sources: [usgs-mcs]}
+    - {from: "segment:foundries", to: "product:aircraft-engines", exchanged: "precision castings", description: "Investment castings are used for turbine blades and other engine parts.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:forgings", to: "product:aircraft-engines", exchanged: "disks, shafts and rings", description: "Rotating engine parts are made from forgings.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:bearings", to: "product:generators", exchanged: "bearings", description: "Generators and other rotating machines depend on bearings.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    # Primary processing / Components / Systems -> Final products
+    - {from: "segment:iron-and-steel", to: "segment:motor-vehicles-and-parts", exchanged: "flat-rolled and coated sheet, bar", description: "Vehicle bodies and frames are stamped and formed from steel sheet.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: "segment:aluminum", to: "segment:motor-vehicles-and-parts", exchanged: "aluminum sheet, extrusions and castings", description: "Aluminum is used in vehicle bodies, wheels and engine and structural parts.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:aluminum", to: "segment:aerospace", exchanged: "aerospace aluminum plate and sheet", description: "Airframes use high-strength aluminum alloys alongside composites and titanium.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:iron-and-steel", to: "segment:rail-and-shipbuilding", exchanged: "plate and structural steel", description: "Ship hulls and railcars are built largely from steel plate and shapes.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:iron-and-steel", to: "segment:agricultural-construction-mining-machinery", exchanged: "plate, bar and wear-resistant steel", description: "Heavy machinery frames, buckets and booms are fabricated from steel plate.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:foundries", to: "segment:motor-vehicles-and-parts", exchanged: "engine, brake and suspension castings", description: "Engine blocks, cylinder heads, brake parts and housings are cast.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: "segment:foundries", to: "segment:agricultural-construction-mining-machinery", exchanged: "heavy castings", description: "Housings, counterweights and drivetrain parts are cast.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:foundries", to: "segment:engines-turbines-power-transmission", exchanged: "turbine casings and components", description: "Turbines use large castings for casings and precision castings for blades.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:forgings", to: "segment:engines-turbines-power-transmission", exchanged: "rotors, shafts and rings", description: "Turbine and generator rotors and shafts are made from large forgings.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:bearings", to: "segment:industrial-and-metalworking-machinery", exchanged: "bearings", description: "Machine tool spindles and production machinery rely on precision bearings.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:gears-and-power-transmission", to: "segment:agricultural-construction-mining-machinery", exchanged: "transmissions and final drives", description: "Heavy machinery uses gearboxes, transmissions and final drives.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:gears-and-power-transmission", to: "segment:engines-turbines-power-transmission", exchanged: "gearboxes", description: "Many wind turbines and industrial drives use gearboxes.", confidence: medium, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:electric-motors", to: "segment:industrial-and-metalworking-machinery", exchanged: "motors and drives", description: "Machine tools, robots and conveyors are driven by electric motors and servo drives.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:electric-motors", to: "node:building-equipment-and-appliances", exchanged: "electric motors", description: "HVAC equipment, elevators and appliances contain electric motors.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:generators", to: "segment:engines-turbines-power-transmission", exchanged: "generators for turbine generator sets", description: "Turbines are coupled with generators to produce electricity.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: "product:aircraft-engines", to: "segment:aerospace", exchanged: "engines", description: "Engines are integrated into aircraft by airframe manufacturers.", confidence: high, evidence_status: widely_accepted, sources: [faa-aircraft-cert]}
+    - {from: "product:avionics-and-flight-controls", to: "segment:aerospace", exchanged: "avionics and flight control systems", description: "Avionics and flight controls are integrated into airframes and certified as part of the aircraft.", confidence: high, evidence_status: widely_accepted, sources: [faa-aircraft-cert]}
+    - {from: "product:automotive-electronics-and-sensors", to: "segment:motor-vehicles-and-parts", exchanged: "control units, sensors and harnesses", description: "Electronics are installed by tier-one suppliers and at final assembly.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:ev-traction-systems", to: "segment:motor-vehicles-and-parts", exchanged: "electric drive systems", description: "Electric drive systems power battery-electric and hybrid vehicles.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    # Final products -> Distribution / End users
+    - {from: "segment:motor-vehicles-and-parts", to: "node:dealers-and-distributors", exchanged: "new vehicles", description: "Vehicles are sold and serviced through dealer networks.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:agricultural-construction-mining-machinery", to: "node:dealers-and-distributors", exchanged: "new machinery", description: "Farm and construction machinery is sold, rented and serviced through dealers.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "node:building-equipment-and-appliances", to: "node:dealers-and-distributors", exchanged: "HVAC equipment, lighting and appliances", description: "Building equipment reaches contractors and households through distributors and retailers.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "node:dealers-and-distributors", to: "sector:transportation-systems", exchanged: "vehicles and service", description: "Fleets and carriers buy vehicles through dealers and rely on them for warranty service.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "node:dealers-and-distributors", to: "sector:food-and-agriculture", exchanged: "farm machinery and parts", description: "Farms rely on local dealers for machinery, parts and repair.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "node:dealers-and-distributors", to: "sector:commercial-facilities", exchanged: "building equipment and appliances", description: "Contractors install HVAC, lighting and appliances in buildings and homes.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "segment:aerospace", to: "sector:transportation-systems", exchanged: "aircraft", description: "Airlines and air cargo operators fly aircraft from aerospace manufacturers.", confidence: high, evidence_status: documented, sources: [cisa-critical-manufacturing]}
+    - {from: "segment:rail-and-shipbuilding", to: "sector:transportation-systems", exchanged: "locomotives, railcars and vessels", description: "Railroads and maritime operators use locomotives, railcars and ships.", confidence: high, evidence_status: documented, sources: [cisa-critical-manufacturing]}
+    - {from: "segment:aerospace", to: "sector:defense-industrial-base", exchanged: "aircraft and aerospace systems", description: "Many aerospace producers and suppliers serve both commercial and defense customers.", confidence: high, evidence_status: widely_accepted, sources: [cisa-sectors]}
+    - {from: "segment:rail-and-shipbuilding", to: "sector:defense-industrial-base", exchanged: "naval vessels", description: "Shipyards build naval vessels for defense customers.", confidence: high, evidence_status: widely_accepted, sources: [cisa-sectors]}
+    - {from: "segment:grid-electrical-equipment", to: "sector:energy", exchanged: "transformers, switchgear and breakers", description: "Utilities depend on transformers and switchgear to transmit and distribute power.", confidence: high, evidence_status: documented, sources: [cisa-critical-manufacturing, eia]}
+    - {from: "segment:engines-turbines-power-transmission", to: "sector:energy", exchanged: "turbines and generator sets", description: "Power plants and wind farms are built around turbines and generators.", confidence: high, evidence_status: documented, sources: [cisa-critical-manufacturing, eia]}
+    - {from: "segment:industrial-and-metalworking-machinery", to: "node:manufacturing-plants", exchanged: "machine tools, robots and production equipment", description: "Factories in every industry buy machine tools, robots and production machinery.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: "segment:grid-electrical-equipment", to: "node:manufacturing-plants", exchanged: "plant electrical distribution", description: "Plants receive and distribute power through transformers and switchgear.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    # Aftermarket
+    - {from: "category:aftermarket-and-mro", to: "sector:transportation-systems", exchanged: "replacement parts and overhaul", description: "Vehicles, aircraft and rail equipment need replacement parts and periodic overhaul throughout long service lives.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "category:aftermarket-and-mro", to: "sector:energy", exchanged: "turbine and transformer service and spares", description: "Power equipment is maintained, repaired and refurbished over decades.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "product:bearings", to: "category:aftermarket-and-mro", exchanged: "replacement bearings", description: "Bearings are routine wear parts replaced through maintenance.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    # End of life -> Recovery and recycling
+    - {from: "sector:transportation-systems", to: "category:recycling-and-recovery", exchanged: "end-of-life vehicles, railcars and ships", description: "Retired vehicles and equipment are dismantled and shredded for metal recovery.", confidence: high, evidence_status: widely_accepted, sources: [epa-rcra, applied-insight-editorial]}
+    - {from: "sector:commercial-facilities", to: "category:recycling-and-recovery", exchanged: "end-of-life appliances and equipment", description: "Discarded appliances and building equipment are collected for metal recovery after removal of refrigerants and hazardous parts.", confidence: high, evidence_status: widely_accepted, sources: [epa-rcra]}
+    - {from: "node:manufacturing-plants", to: "category:recycling-and-recovery", exchanged: "production scrap and turnings", description: "Stamping offcuts, machining chips and rejected parts return to scrap processors.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "category:recycling-and-recovery", to: "material:ferrous-scrap", exchanged: "sorted and shredded iron and steel", description: "Processors sort, shred and grade ferrous scrap for melting.", confidence: high, evidence_status: widely_accepted, sources: [usgs-mcs]}
+    - {from: "category:recycling-and-recovery", to: "node:nonferrous-and-battery-recycling", exchanged: "aluminum, copper and battery streams", description: "Nonferrous metals and batteries are separated for specialised recovery.", confidence: high, evidence_status: widely_accepted, sources: [usgs-mcs, epa-rcra]}
+    - {from: "material:ferrous-scrap", to: "segment:iron-and-steel", exchanged: "scrap feedstock", description: "Electric arc furnaces melt ferrous scrap as their main feedstock, and integrated mills use some scrap as well.", confidence: high, evidence_status: documented, sources: [usgs-mcs]}
+    - {from: "material:ferrous-scrap", to: "segment:foundries", exchanged: "scrap and returns", description: "Iron and steel foundries melt scrap and their own returns.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "node:nonferrous-and-battery-recycling", to: "segment:aluminum", exchanged: "recycled aluminum", description: "Secondary aluminum production remelts scrap with much less energy than smelting from alumina.", confidence: high, evidence_status: widely_accepted, sources: [usgs-mcs]}
+    - {from: "node:nonferrous-and-battery-recycling", to: "node:processed-critical-materials", exchanged: "recovered battery materials", description: "Recycling recovers lithium, nickel, cobalt and other materials from spent batteries and scrap.", confidence: medium, evidence_status: widely_accepted, sources: [doe-critical-materials]}
+    # Supporting services
+    - {from: "node:electricity-and-fuels", to: "segment:aluminum", exchanged: "electricity for smelting", description: "Aluminum smelting is one of the most electricity-intensive industrial processes.", confidence: high, evidence_status: documented, sources: [eia, doe-amo]}
+    - {from: "node:electricity-and-fuels", to: "segment:iron-and-steel", exchanged: "electricity and natural gas", description: "Electric arc furnaces run on electricity; reheating and annealing furnaces commonly use natural gas.", confidence: high, evidence_status: documented, sources: [eia, doe-amo]}
+    - {from: "node:electricity-and-fuels", to: "segment:foundries", exchanged: "power for melting and heat treatment", description: "Induction melting and heat treatment depend on electricity and gas.", confidence: high, evidence_status: widely_accepted, sources: [doe-amo]}
+    - {from: "sector:chemical", to: "segment:iron-and-steel", exchanged: "oxygen, argon, nitrogen and process chemicals", description: "Steelmaking uses oxygen for refining and inert gases for shielding and stirring.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "sector:chemical", to: "segment:motor-vehicles-and-parts", exchanged: "plastics, rubber, coatings and fluids", description: "Vehicles contain polymers, tires, paints, adhesives and fluids.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "sector:chemical", to: "node:processed-critical-materials", exchanged: "reagents and electrolytes", description: "Refining and battery materials production use acids, solvents and reagents.", confidence: medium, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "category:industrial-automation-vendors", to: "segment:motor-vehicles-and-parts", exchanged: "robots, PLCs, MES and engineering software", description: "Vehicle assembly is heavily automated and coordinated by manufacturing execution and planning systems.", confidence: high, evidence_status: documented, sources: [nist-sp-800-82r3, nist-ir-8183]}
+    - {from: "category:industrial-automation-vendors", to: "segment:iron-and-steel", exchanged: "process control systems", description: "Mills run on distributed and programmable control systems and data historians.", confidence: high, evidence_status: documented, sources: [nist-sp-800-82r3]}
+    - {from: "category:logistics-and-distribution", to: "segment:motor-vehicles-and-parts", exchanged: "just-in-time inbound parts", description: "Assembly plants depend on frequent, scheduled deliveries from many suppliers.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "category:logistics-and-distribution", to: "segment:iron-and-steel", exchanged: "bulk rail, barge and ship movement", description: "Ore, coke, scrap and steel products move by rail, barge, ship and truck.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: "category:workforce-and-training", to: "segment:aerospace", exchanged: "skilled machinists, technicians and inspectors", description: "Aerospace production depends on certified skills in machining, assembly and inspection.", confidence: high, evidence_status: widely_accepted, sources: [nist-mep, bls-ces]}
+    - {from: "category:workforce-and-training", to: "segment:industrial-and-metalworking-machinery", exchanged: "machinists, welders and maintenance technicians", description: "Machinery builders depend on skilled trades.", confidence: high, evidence_status: widely_accepted, sources: [nist-mep]}
+    - {from: "category:research-and-standards", to: "node:processed-critical-materials", exchanged: "materials research and substitution", description: "Public research programmes study substitutes, recycling and new processing routes for critical materials.", confidence: high, evidence_status: documented, sources: [doe-critical-materials, manufacturing-usa]}
+    - {from: "category:research-and-standards", to: "segment:industrial-and-metalworking-machinery", exchanged: "standards and advanced manufacturing research", description: "Machine safety standards and advanced manufacturing institutes support equipment makers.", confidence: high, evidence_status: documented, sources: [manufacturing-usa, iec-62061-iso-13849]}
+    - {from: "sector:government-services-and-facilities", to: "segment:aerospace", exchanged: "type, production and airworthiness certification", description: "Aviation authorities certify aircraft designs, production systems and parts.", confidence: high, evidence_status: documented, sources: [faa-aircraft-cert]}
+    - {from: "sector:government-services-and-facilities", to: "segment:motor-vehicles-and-parts", exchanged: "vehicle safety standards and recalls", description: "Motor vehicles and equipment must meet federal safety standards, and safety defects are handled through recalls.", confidence: high, evidence_status: documented, sources: [nhtsa]}
+
+  strategies:
+    - slug: dual-qualified-suppliers
+      name: Dual-qualified suppliers
+      summary: Qualifying at least two approved sources for important parts and materials so production can shift if one fails.
+      details:
+        how_it_helps: If one supplier is interrupted, orders move to an already approved alternative instead of waiting months for a new source to pass qualification.
+        trade_offs: [Qualification of safety-critical or certified parts takes time, testing and sometimes regulatory approval, Splitting volume can raise unit costs, Two suppliers may still share the same raw material or sub-tier source]
+    - slug: strategic-buffer-stock
+      name: Strategic buffer stock
+      summary: Holding extra inventory of hard-to-replace parts, materials or finished goods at chosen points in the chain.
+      details:
+        how_it_helps: Buffers cover the gap between a disruption and recovery, which matters most for lean, just-in-time assembly where a single missing part can stop a line.
+        trade_offs: [Ties up capital and floor space, Parts can become obsolete when designs change, Buffers hide problems if they are not monitored]
+    - slug: supplier-mapping-to-sub-tiers
+      name: Supplier mapping to sub-tiers
+      summary: Identifying suppliers beyond tier one, down to castings, chips, magnets and raw materials, to find hidden shared dependencies.
+      details:
+        how_it_helps: Many disruptions start several tiers away. Mapping shows where apparently separate suppliers depend on the same sub-tier source or region.
+        trade_offs: [Suppliers may treat their own sources as confidential, Maps go out of date quickly, Mapping data is commercially sensitive and must be protected]
+    - slug: design-for-substitution
+      name: Design for substitution
+      summary: Designing products so that components, materials or chips can be swapped for alternatives with limited redesign.
+      details:
+        how_it_helps: Flexible designs let engineers move to an available part or material when the preferred one is scarce, such as an alternative microcontroller or a magnet design using fewer critical materials.
+        trade_offs: [Can add engineering cost or reduce performance, Substitutes in certified products may require requalification, Some materials have no practical substitute]
+    - slug: regional-diversification
+      name: Regional diversification
+      summary: Spreading production and sourcing across different regions so one natural hazard, trade action or logistics bottleneck does not affect every source.
+      details:
+        how_it_helps: Geographic spread reduces the chance that an earthquake, flood, canal blockage or trade measure interrupts all supply at once.
+        trade_offs: [Smaller, distributed operations can lose economies of scale, Managing more locations adds complexity, Regional sources may still depend on the same global raw materials]
+    - slug: recycled-content-and-scrap-loops
+      name: Recycled content and scrap loops
+      summary: Recovering metals from production scrap and end-of-life products and returning them to domestic production.
+      details:
+        how_it_helps: Scrap-based steel and secondary aluminum reduce dependence on mined and imported inputs, and closed loops with suppliers keep valuable alloys in use.
+        trade_offs: [Scrap quality and contamination limit some uses, Recovery of some critical materials is still developing, Collection depends on product lifetimes and markets]
+    - slug: long-lead-equipment-planning
+      name: Long-lead equipment planning
+      summary: Identifying equipment with very long replacement times, such as large transformers, turbines and specialised machine tools, and planning spares, standard designs or shared reserves.
+      details:
+        how_it_helps: Recovery time is often set by delivery of one custom item. Planning ahead can turn a very long outage into a much shorter one.
+        trade_offs: [Spares are expensive and need preserved storage, Custom designs limit interchangeability, Shared reserve arrangements require coordination among owners]
+    - slug: supplier-cyber-requirements
+      name: Supplier cybersecurity requirements
+      summary: Setting baseline cybersecurity expectations for suppliers and vendors with remote access, software or controlled technical data.
+      details:
+        how_it_helps: Ransomware and compromises at a single supplier have stopped manufacturers' production; baseline controls, secure remote access and incident notification reduce that exposure.
+        trade_offs: [Smaller suppliers may lack resources and need support, Requirements must be proportionate and verifiable, Overlapping customer requirements create burden unless aligned to common frameworks such as the NIST CSF, NIST SP 800-171 or CMMC]
