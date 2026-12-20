@@ -1,0 +1,775 @@
+table: regulatory_documents
+# Laws, regulations, programs and voluntary standards relevant to the Critical Manufacturing sector
+# (CISA Sector 04). Status information checked on 2026-12-19 against official pages where they could
+# be reached; dates the editors could not confirm are left null. Plain-language summaries only —
+# standards are summarised, never reproduced. Nothing here is legal advice; applicability depends on
+# the facts of each operation and must be confirmed against the official text and with qualified
+# counsel or compliance professionals.
+sources:
+  - {slug: ecfr, name: Electronic Code of Federal Regulations, publisher: U.S. Government Publishing Office / Office of the Federal Register, url: "https://www.ecfr.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-ir-8183r2-ipd, name: "NIST IR 8183 Rev. 2 (initial public draft): Cybersecurity Framework 2.0 Manufacturing Profile", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/ir/8183/r2/ipd", license: U.S. Government work (public domain), access_method: manual, notes: "CSRC page checked 2026-12-19: draft dated 2025-09-29; comment period closed 2025-11-17; no final Rev. 2 page found."}
+  - {slug: nist-sp-800-82r4-ipd, name: "NIST SP 800-82 Rev. 4 (initial public draft): Guide to Operational Technology (OT) Security", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd", license: U.S. Government work (public domain), access_method: manual, notes: "CSRC page checked 2026-12-19: draft dated 2026-09-21; comments were due 2026-11-30."}
+  - {slug: ecfr-32-cfr-170, name: "32 CFR Part 170 — Cybersecurity Maturity Model Certification (CMMC) Program", publisher: Office of the Federal Register (eCFR), url: "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170", license: U.S. Government work (public domain), access_method: manual}
+items:
+  # ================================================================ cybersecurity frameworks and programs
+  - slug: nist-csf-2
+    name: NIST Cybersecurity Framework (CSF) 2.0
+    category: Cybersecurity framework
+    summary: A voluntary framework from NIST that helps any organisation — including manufacturers of every size — understand, prioritise and communicate how it manages cybersecurity risk, organised around six functions - Govern, Identify, Protect, Detect, Respond and Recover.
+    issuing_authority: National Institute of Standards and Technology (NIST)
+    jurisdiction: United States (federal; voluntary, used internationally)
+    doc_type: voluntary_standard
+    publication_date: "2024-02-26"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary framework. Not a regulation, but referenced by many sector programs, contracts and other frameworks.
+    official_url: "https://www.nist.gov/cyberframework"
+    versions:
+      - {label: Version 1.0, date: "2014", change_summary: "Original Framework for Improving Critical Infrastructure Cybersecurity with five functions."}
+      - {label: Version 1.1, date: "2018", change_summary: "Refined guidance, including on supply chain risk management and identity management."}
+      - {label: Version 2.0, date: "2024-02-26", change_summary: "Broadened scope to all organisations, added the Govern function and expanded supply chain risk management guidance."}
+    details:
+      scope: Enterprise-wide cybersecurity risk management, covering both information technology and operational technology.
+      applicability: Voluntary for private-sector manufacturers. Often used as a common language with customers, insurers and boards. Sector-specific profiles, such as the NIST Manufacturing Profile, tailor it to manufacturing.
+      relevant_controls:
+        - Governance, risk strategy and supply chain risk management (Govern)
+        - Asset management and risk assessment (Identify)
+        - Access control, training, data and platform security (Protect)
+        - Continuous monitoring and adverse event analysis (Detect)
+        - Incident management, analysis and communication (Respond)
+        - Recovery planning and execution (Recover)
+    sources: [nist-csf-2]
+    related: ["regulation:nist-ir-8183-manufacturing-profile", "regulation:nist-sp-800-82", "regulation:cisa-cpgs", "control:executive-accountability", "control:cyber-risk-management", "control:asset-inventory", "control:incident-response-plans"]
+    last_verified: 2026-12-19
+
+  - slug: nist-sp-800-82
+    name: NIST SP 800-82 — Guide to Operational Technology (OT) Security
+    category: Cybersecurity framework
+    summary: NIST guidance on securing operational technology such as PLCs, SCADA, distributed control systems, robots and building systems, while respecting their safety, reliability and performance needs. Useful for any manufacturer that runs automated production.
+    issuing_authority: National Institute of Standards and Technology (NIST)
+    jurisdiction: United States (federal; voluntary guidance)
+    doc_type: guidance
+    publication_date: "2023-09-28"
+    revision_date: null
+    effective_date: null
+    legal_status: "Voluntary guidance. Revision 3 (September 2023) is the current final version. NIST released an initial public draft of Revision 4 on 2026-09-21 (comments were due 2026-11-30); it is a draft only and not final as of 2026-12-19."
+    official_url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
+    versions:
+      - {label: Revision 2, date: "2015-06-03", change_summary: "Guide to Industrial Control Systems (ICS) Security."}
+      - {label: Revision 3, date: "2023-09-28", change_summary: "Retitled to Operational Technology security; broadened scope beyond ICS and added an OT overlay of security controls."}
+      - {label: Revision 4 initial public draft (not final), date: "2026-09-21", change_summary: "Draft update released for public comment; content may change before final publication."}
+    details:
+      scope: Operational technology systems, including industrial control systems used in discrete and process manufacturing.
+      applicability: Voluntary for manufacturers. Widely used to plan OT security programs and network architectures.
+      relevant_controls:
+        - OT risk management and security program development
+        - Network segmentation and defence-in-depth architecture
+        - OT asset inventory and monitoring
+        - Secure remote access for vendors and staff
+        - Incident response and recovery considering safety
+    sources: [nist-sp-800-82r3, nist-sp-800-82r4-ipd]
+    related: ["regulation:nist-csf-2", "regulation:isa-iec-62443", "technology:plc", "technology:scada", "technology:industrial-networks", "control:it-ot-separation", "control:network-segmentation", "control:industrial-network-monitoring"]
+    last_verified: 2026-12-19
+
+  - slug: nist-sp-800-171
+    name: NIST SP 800-171 — Protecting Controlled Unclassified Information
+    category: Cybersecurity framework
+    summary: Security requirements for protecting controlled unclassified information (CUI) on non-federal systems. Manufacturers that handle CUI for U.S. government contracts, especially defense contracts, are commonly required to meet these requirements.
+    issuing_authority: National Institute of Standards and Technology (NIST)
+    jurisdiction: United States (federal)
+    doc_type: guidance
+    publication_date: "2024-05-14"
+    revision_date: null
+    effective_date: null
+    legal_status: "NIST publication. Revision 3 (May 2024) is the current version. Becomes binding through contract clauses and programs (for example DFARS clauses and CMMC); check the specific contract and program rules for which revision applies."
+    official_url: "https://csrc.nist.gov/pubs/sp/800/171/r3/final"
+    versions:
+      - {label: Revision 2, date: "2020", change_summary: "Earlier set of security requirements; referenced by many existing contracts and by CMMC Level 2."}
+      - {label: Revision 3, date: "2024-05-14", change_summary: "Restructured and updated requirements to align with NIST SP 800-53 Rev. 5; added organisation-defined parameters."}
+    details:
+      scope: Confidentiality of CUI in non-federal systems and organisations.
+      applicability: Applies through contracts and agreements with federal agencies. Many defense-sector manufacturers and their suppliers handle CUI such as controlled technical drawings.
+      relevant_controls:
+        - Access control and identification and authentication
+        - Audit and accountability
+        - Configuration management
+        - Incident response
+        - Media protection and system and communications protection
+        - Supply chain risk management (Revision 3)
+    sources: [nist-sp-800-171]
+    related: ["regulation:cmmc", "sector:defense-industrial-base", "guidance:intellectual-property-protection", "control:multifactor-authentication", "control:least-privilege", "control:centralized-security-logging"]
+    last_verified: 2026-12-19
+
+  - slug: cmmc
+    name: Cybersecurity Maturity Model Certification (CMMC) Program
+    category: Defense contracting
+    summary: A U.S. Department of Defense program that verifies whether defense contractors and subcontractors — including many manufacturers — protect federal contract information and controlled unclassified information, using self-assessments or third-party assessments depending on the level required.
+    issuing_authority: U.S. Department of Defense
+    jurisdiction: United States (federal)
+    doc_type: program
+    publication_date: "2024-10-15"
+    revision_date: null
+    effective_date: "2024-12-16"
+    legal_status: "Phased implementation. The CMMC program rule (32 CFR Part 170) took effect 16 December 2024. The DFARS acquisition rule (48 CFR) that puts CMMC requirements into contracts took effect 10 November 2025, starting a multi-phase rollout. Which level applies depends on the solicitation and contract."
+    official_url: "https://dodcio.defense.gov/CMMC/"
+    versions:
+      - {label: Program rule (32 CFR Part 170), date: "2024-10-15", change_summary: "Final rule establishing the CMMC program and its levels; effective 16 December 2024."}
+      - {label: DFARS acquisition rule (48 CFR), date: "2025-11-10", change_summary: "Effective date of the rule implementing CMMC requirements in DoD contracts; phased implementation began."}
+    details:
+      scope: Protection of federal contract information and controlled unclassified information in contractor information systems.
+      applicability: Defense contractors and subcontractors at all tiers whose contracts include CMMC requirements. Level 2 aligns with NIST SP 800-171 requirements. Check the current official text and the contract.
+      relevant_controls:
+        - Scoping systems that process, store or transmit covered information
+        - Implementing NIST SP 800-171 requirements where Level 2 applies
+        - Self-assessments, certifications and affirmations as required
+        - Flow-down of requirements to subcontractors
+    sources: [dod-cmmc, ecfr-32-cfr-170, ecfr]
+    related: ["regulation:nist-sp-800-171", "sector:defense-industrial-base", "segment:aerospace", "control:supplier-governance", "guidance:intellectual-property-protection"]
+    last_verified: 2026-12-19
+
+  - slug: cisa-cpgs
+    name: CISA Cross-Sector Cybersecurity Performance Goals (CPGs)
+    category: Cybersecurity framework
+    summary: A prioritised set of voluntary baseline cybersecurity practices from CISA, intended to help critical infrastructure owners and operators — including manufacturers — reduce the most common and impactful risks.
+    issuing_authority: Cybersecurity and Infrastructure Security Agency (CISA)
+    jurisdiction: United States (federal; voluntary)
+    doc_type: guidance
+    publication_date: "2022"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary. CISA has updated the goals since first release; check the CISA page for the current version.
+    official_url: "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals"
+    versions:
+      - {label: Initial release, date: "2022", change_summary: "First publication of the cross-sector goals, mapped to the NIST CSF."}
+    details:
+      scope: Baseline IT and OT cybersecurity practices for critical infrastructure of all sizes.
+      applicability: Voluntary for manufacturers. Especially useful for small and medium manufacturers starting a program.
+      relevant_controls:
+        - Asset inventory and account security such as multifactor authentication
+        - Separating IT and OT networks
+        - Logging, backups and incident response planning
+        - Vulnerability management and secure configuration
+        - Supply chain and third-party risk
+    sources: [cisa-cpg]
+    related: ["regulation:nist-csf-2", "sector:critical-manufacturing", "control:asset-inventory", "control:multifactor-authentication", "control:it-ot-separation", "control:secure-backups"]
+    last_verified: 2026-12-19
+
+  - slug: isa-iec-62443
+    name: ISA/IEC 62443 series
+    category: Industrial cybersecurity standard
+    summary: A family of international consensus standards for the cybersecurity of industrial automation and control systems, covering asset owners, system integrators and product suppliers.
+    issuing_authority: International Society of Automation (ISA) and International Electrotechnical Commission (IEC)
+    jurisdiction: International (voluntary consensus standards)
+    doc_type: voluntary_standard
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary consensus standards. Individual parts are published and revised on different schedules; check ISA and IEC for current editions.
+    official_url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards"
+    versions: []
+    details:
+      scope: Security of industrial automation and control systems across their lifecycle, including programs, system architectures (zones and conduits) and component requirements.
+      applicability: Voluntary. Used by manufacturers as asset owners, by integrators and by suppliers of PLCs, robots, drives and other automation products; sometimes required by customers.
+      relevant_controls:
+        - Security program for asset owners
+        - Risk assessment and zones and conduits design
+        - Security levels for systems and components
+        - Secure product development lifecycle for suppliers
+        - Patch management in industrial environments
+    sources: [isa-62443]
+    related: ["regulation:nist-sp-800-82", "regulation:cisa-secure-by-design", "category:industrial-automation-vendors", "technology:industrial-networks", "control:network-segmentation", "control:risk-based-patch-management"]
+    last_verified: 2026-12-19
+
+  - slug: nist-ir-8183-manufacturing-profile
+    name: NIST IR 8183 — Cybersecurity Framework Manufacturing Profile
+    category: Cybersecurity framework
+    summary: A NIST profile that maps the Cybersecurity Framework to manufacturing business objectives such as human safety, environmental safety, quality of product and production goals, helping manufacturers prioritise security activities.
+    issuing_authority: National Institute of Standards and Technology (NIST)
+    jurisdiction: United States (federal; voluntary guidance)
+    doc_type: guidance
+    publication_date: "2017"
+    revision_date: "2020"
+    effective_date: null
+    legal_status: "Voluntary guidance. Revision 1 (October 2020, aligned with CSF 1.1) is the latest final version. An initial public draft of Revision 2, aligned with CSF 2.0, was released 2025-09-29; no final Revision 2 was found as of 2026-12-19."
+    official_url: "https://csrc.nist.gov/pubs/ir/8183/r1/final"
+    versions:
+      - {label: Original, date: "2017", change_summary: "First Manufacturing Profile based on CSF 1.0."}
+      - {label: Revision 1, date: "2020", change_summary: "Updated to align with CSF 1.1."}
+      - {label: Revision 2 initial public draft (not final), date: "2025-09-29", change_summary: "Draft update aligning the profile with CSF 2.0; comment period closed 2025-11-17."}
+    details:
+      scope: Cybersecurity risk management for manufacturing systems, both discrete and process.
+      applicability: Voluntary. Designed for manufacturers of all sizes; complements NIST SP 800-82 implementation guidance.
+      relevant_controls:
+        - Mapping CSF outcomes to manufacturing mission objectives
+        - Prioritising controls by impact on safety, quality and production
+        - Low, moderate and high impact implementation levels
+    sources: [nist-ir-8183, nist-ir-8183r2-ipd]
+    related: ["regulation:nist-csf-2", "regulation:nist-sp-800-82", "sector:critical-manufacturing", "control:cyber-risk-management"]
+    last_verified: 2026-12-19
+
+  - slug: cisa-secure-by-design
+    name: CISA Secure by Design
+    category: Cybersecurity framework
+    summary: A CISA initiative that urges technology makers — including suppliers of industrial automation, software and connected products — to take ownership of their customers' security outcomes by building security into products by default.
+    issuing_authority: Cybersecurity and Infrastructure Security Agency (CISA), with domestic and international partners
+    jurisdiction: United States (federal; voluntary)
+    doc_type: guidance
+    publication_date: "2023"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary guidance and pledge program. Not a regulation.
+    official_url: "https://www.cisa.gov/securebydesign"
+    versions: []
+    details:
+      scope: Design and development practices of technology manufacturers, including OT and industrial product vendors.
+      applicability: Voluntary for product makers. Manufacturers can also use the principles when buying automation and software.
+      relevant_controls:
+        - Secure defaults such as no default passwords
+        - Memory-safe development and vulnerability elimination at scale
+        - Transparency, including vulnerability disclosure and software bills of materials
+        - Security considered in procurement requirements
+    sources: [cisa-secure-by-design, cisa-sbom]
+    related: ["regulation:isa-iec-62443", "category:industrial-automation-vendors", "threat:software-supply-chain-compromise", "control:approved-software-management"]
+    last_verified: 2026-12-19
+
+  # ================================================================ occupational safety
+  - slug: osha-loto-1910-147
+    name: OSHA Control of Hazardous Energy (Lockout/Tagout), 29 CFR 1910.147
+    category: Occupational safety
+    summary: The OSHA standard requiring employers to protect workers from the unexpected start-up of machines or release of stored energy during servicing and maintenance, using energy control procedures, lockout or tagout devices, training and periodic inspections.
+    issuing_authority: Occupational Safety and Health Administration (OSHA)
+    jurisdiction: United States (federal; state plans may apply equivalent rules)
+    doc_type: regulation
+    publication_date: "1989"
+    revision_date: null
+    effective_date: null
+    legal_status: In force.
+    official_url: "https://www.osha.gov/control-hazardous-energy"
+    versions: []
+    details:
+      scope: Servicing and maintenance of machines and equipment in general industry where unexpected energization, start-up or release of stored energy could injure employees.
+      applicability: Most manufacturing employers in general industry. Some activities are excluded or covered by other standards; check the official text.
+      relevant_controls:
+        - Written energy control program and machine-specific procedures
+        - Lockout and tagout devices
+        - Employee training
+        - Periodic inspections of procedures
+    sources: [osha-loto, ecfr]
+    related: ["safety:lockout-tagout", "regulation:osha-machine-guarding-1910-212", "regulation:nfpa-70e", "control:approved-maintenance-procedures"]
+    last_verified: 2026-12-19
+
+  - slug: osha-machine-guarding-1910-212
+    name: OSHA Machine Guarding, 29 CFR 1910.212
+    category: Occupational safety
+    summary: The OSHA general requirement that machines be guarded to protect operators and other workers from hazards such as points of operation, nip points, rotating parts, flying chips and sparks.
+    issuing_authority: Occupational Safety and Health Administration (OSHA)
+    jurisdiction: United States (federal; state plans may apply equivalent rules)
+    doc_type: regulation
+    publication_date: "1971"
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Part of 29 CFR 1910 Subpart O, which also contains machine-specific requirements.
+    official_url: "https://www.osha.gov/machine-guarding"
+    versions: []
+    details:
+      scope: General requirements for all machines in general industry, supplemented by specific requirements for certain machines elsewhere in Subpart O.
+      applicability: Manufacturers operating machinery. Consensus standards on machine safety are often used to show how hazards can be controlled.
+      relevant_controls:
+        - Point-of-operation guarding
+        - Guards attached to the machine where possible
+        - Safeguarding devices and safe distances
+        - Inspection and maintenance of guards
+    sources: [osha-machine-guarding, ecfr]
+    related: ["safety:machine-guarding", "safety:functional-safety-of-machinery", "regulation:osha-loto-1910-147", "regulation:ansi-ria-r15-06"]
+    last_verified: 2026-12-19
+
+  - slug: osha-general-duty-clause
+    name: OSHA General Duty Clause (OSH Act Section 5(a)(1))
+    category: Occupational safety
+    summary: The provision of the Occupational Safety and Health Act of 1970 requiring employers to keep their workplaces free from recognized hazards likely to cause death or serious physical harm, even where no specific OSHA standard applies.
+    issuing_authority: U.S. Congress (enforced by OSHA)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1970"
+    revision_date: null
+    effective_date: null
+    legal_status: In force.
+    official_url: "https://www.osha.gov/laws-regs/oshact/completeoshact"
+    versions: []
+    details:
+      scope: Recognized serious hazards not addressed by a specific standard — in manufacturing, examples have included combustible dust, heat, ergonomic hazards and some robot hazards.
+      applicability: Covered private-sector employers. Whether a hazard is "recognized" and what feasible abatement exists depends on the facts.
+      relevant_controls:
+        - Hazard identification using industry consensus standards and guidance
+        - Feasible means of abatement following the hierarchy of controls
+        - Documentation of risk assessments and corrective actions
+    sources: [osha-combustible-dust, osha-heat, osha-ergonomics]
+    related: ["safety:combustible-metal-dust", "safety:heat-stress", "safety:ergonomics", "safety:industrial-robot-safety", "safety:hierarchy-of-controls"]
+    last_verified: 2026-12-19
+
+  - slug: nfpa-660-combustible-dust
+    name: NFPA 660 — Standard for Combustible Dusts and Particulate Solids
+    category: Fire and explosion safety
+    summary: An NFPA consensus standard that brings together the previous combustible dust standards — including NFPA 484 for combustible metals — into one document covering dust hazard analysis, prevention and protection.
+    issuing_authority: National Fire Protection Association (NFPA)
+    jurisdiction: International consensus standard (adopted by reference in some U.S. jurisdictions)
+    doc_type: voluntary_standard
+    publication_date: "2025"
+    revision_date: null
+    effective_date: null
+    legal_status: "Voluntary consensus standard (2025 edition). Becomes mandatory where adopted by a jurisdiction or required by an insurer or contract; OSHA may refer to NFPA standards as evidence of recognized hazards and feasible controls."
+    official_url: "https://www.nfpa.org/codes-and-standards/nfpa-660-standard-development/660"
+    versions:
+      - {label: 2025 edition, date: "2025", change_summary: "First edition; consolidates NFPA 61, 484, 652, 654, 655 and 664 into a single standard."}
+    details:
+      scope: Facilities and processes that manufacture, process, blend, convey, repackage, generate or handle combustible dusts or particulate solids, including combustible metals.
+      applicability: Metal processing, finishing, grinding and powder operations, including additive manufacturing with metal powders. Applicability depends on local adoption and the hazard analysis.
+      relevant_controls:
+        - Dust hazard analysis
+        - Housekeeping and control of dust accumulation
+        - Ignition source control
+        - Explosion prevention and protection for equipment such as dust collectors
+        - Management of change and training
+    sources: [nfpa, osha-combustible-dust]
+    related: ["safety:combustible-metal-dust", "regulation:osha-general-duty-clause", "incident:hoeganaes-iron-dust-2011", "incident:al-solutions-metal-dust-2010", "incident:hayes-lemmerz-aluminum-dust-2003"]
+    last_verified: 2026-12-19
+
+  - slug: nfpa-70e
+    name: NFPA 70E — Standard for Electrical Safety in the Workplace
+    category: Occupational safety
+    summary: An NFPA consensus standard describing safe work practices to protect workers from shock, electrocution and arc flash, widely used by employers to meet OSHA electrical safety obligations.
+    issuing_authority: National Fire Protection Association (NFPA)
+    jurisdiction: United States (consensus standard)
+    doc_type: voluntary_standard
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary consensus standard, revised periodically; check NFPA for the current edition. OSHA electrical standards are mandatory, and NFPA 70E is commonly used to show how to comply with them.
+    official_url: "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+    versions: []
+    details:
+      scope: Electrical safety-related work practices, maintenance and training for employee workplaces.
+      applicability: Any manufacturer whose workers may be exposed to electrical hazards.
+      relevant_controls:
+        - Electrical safety program
+        - Establishing an electrically safe work condition
+        - Shock and arc flash risk assessment
+        - Energized electrical work permits
+        - Training and protective equipment
+    sources: [nfpa-70e, osha-electrical]
+    related: ["safety:electrical-safety-and-arc-flash", "regulation:osha-loto-1910-147", "facility:transformer-and-switchgear-plant"]
+    last_verified: 2026-12-19
+
+  - slug: osha-psm-1910-119
+    name: OSHA Process Safety Management, 29 CFR 1910.119
+    category: Occupational safety
+    summary: The OSHA standard requiring a management system to prevent catastrophic releases of highly hazardous chemicals. It applies to manufacturing processes that involve listed chemicals above threshold quantities or certain flammable liquids and gases.
+    issuing_authority: Occupational Safety and Health Administration (OSHA)
+    jurisdiction: United States (federal; state plans may apply equivalent rules)
+    doc_type: regulation
+    publication_date: "1992-02-24"
+    revision_date: null
+    effective_date: null
+    legal_status: In force.
+    official_url: "https://www.osha.gov/process-safety-management"
+    versions: []
+    details:
+      scope: Processes involving listed highly hazardous chemicals at or above threshold quantities, and certain processes involving flammable liquids or gases.
+      applicability: Some metals, battery, surface-finishing and refrigeration operations in critical manufacturing may be covered depending on chemicals and quantities. Check the official text.
+      relevant_controls:
+        - Process safety information and process hazard analysis
+        - Operating procedures and training
+        - Mechanical integrity
+        - Management of change
+        - Incident investigation and compliance audits
+    sources: [osha-psm, ecfr]
+    related: ["safety:process-safety-management", "sector:chemical", "control:engineering-change-management", "control:cyber-process-safety-coordination"]
+    last_verified: 2026-12-19
+
+  - slug: osha-silica-standard
+    name: OSHA Respirable Crystalline Silica, 29 CFR 1910.1053
+    category: Occupational health
+    summary: The OSHA general industry standard limiting worker exposure to respirable crystalline silica and requiring exposure assessment, controls, medical surveillance and training. Highly relevant to foundries.
+    issuing_authority: Occupational Safety and Health Administration (OSHA)
+    jurisdiction: United States (federal; state plans may apply equivalent rules)
+    doc_type: regulation
+    publication_date: "2016-03-25"
+    revision_date: null
+    effective_date: null
+    legal_status: In force.
+    official_url: "https://www.osha.gov/silica-crystalline"
+    versions: []
+    details:
+      scope: Occupational exposures to respirable crystalline silica in general industry and maritime (construction is covered by a separate standard).
+      applicability: Foundries, refractory work, abrasive blasting and other operations that generate silica dust.
+      relevant_controls:
+        - Exposure assessment
+        - Engineering and work practice controls
+        - Written exposure control plan
+        - Respiratory protection where needed
+        - Medical surveillance and hazard communication
+    sources: [osha-silica, ecfr]
+    related: ["safety:respirable-crystalline-silica", "segment:foundries", "facility:ferrous-foundry", "facility:nonferrous-foundry"]
+    last_verified: 2026-12-19
+
+  - slug: osha-hexavalent-chromium
+    name: OSHA Chromium (VI), 29 CFR 1910.1026
+    category: Occupational health
+    summary: The OSHA general industry standard limiting exposure to hexavalent chromium, which can arise in welding stainless steel, chrome plating and some coatings.
+    issuing_authority: Occupational Safety and Health Administration (OSHA)
+    jurisdiction: United States (federal; state plans may apply equivalent rules)
+    doc_type: regulation
+    publication_date: "2006-02-28"
+    revision_date: null
+    effective_date: null
+    legal_status: In force.
+    official_url: "https://www.osha.gov/hexavalent-chromium"
+    versions: []
+    details:
+      scope: Occupational exposure to chromium (VI) in general industry; separate standards cover construction and shipyards.
+      applicability: Welding, cutting and grinding of chromium-containing alloys, electroplating, and some pigment and coating operations.
+      relevant_controls:
+        - Exposure determination and monitoring
+        - Engineering controls and work practices
+        - Regulated areas and hygiene facilities where required
+        - Medical surveillance
+        - Recordkeeping
+    sources: [osha-hexchrome, ecfr]
+    related: ["safety:hexavalent-chromium", "material:chromium", "regulation:epa-neshap-metals"]
+    last_verified: 2026-12-19
+
+  # ================================================================ environmental
+  - slug: epa-neshap-metals
+    name: EPA air toxics standards (NESHAP) for metals manufacturing
+    category: Environmental law
+    summary: National Emission Standards for Hazardous Air Pollutants issued by EPA under the Clean Air Act that apply to specific source categories, including several in metals production, foundries, plating and surface coating.
+    issuing_authority: U.S. Environmental Protection Agency (EPA)
+    jurisdiction: United States (federal; often implemented by state and local agencies)
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Standards for individual source categories are issued, reviewed and amended on different schedules; check EPA's NESHAP pages and the eCFR for the current text for each category.
+    official_url: "https://www.epa.gov/stationary-sources-air-pollution/national-emission-standards-hazardous-air-pollutants-neshap-9"
+    versions: []
+    details:
+      scope: Emissions of hazardous air pollutants from listed stationary source categories, mostly codified in 40 CFR Parts 61 and 63.
+      applicability: Depends on the source category, whether the facility is a major or area source, and permit conditions. Examples of relevant categories include iron and steel, foundries, aluminum production, electroplating and surface coating of metal parts.
+      relevant_controls:
+        - Emission controls and work practice standards
+        - Monitoring, testing and recordkeeping
+        - Reporting to permitting authorities
+    sources: [epa-caa, ecfr]
+    related: ["segment:primary-metals", "facility:integrated-steel-mill", "facility:aluminum-smelter", "facility:ferrous-foundry", "regulation:osha-hexavalent-chromium"]
+    last_verified: 2026-12-19
+
+  - slug: epa-tri-epcra-313
+    name: Toxics Release Inventory (EPCRA Section 313)
+    category: Environmental law
+    summary: A federal reporting program requiring facilities in covered industries that manufacture, process or otherwise use listed toxic chemicals above thresholds to report annually on releases and waste management. Many critical manufacturing facilities report.
+    issuing_authority: U.S. Environmental Protection Agency (EPA)
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "1986"
+    revision_date: null
+    effective_date: null
+    legal_status: In force. The list of covered chemicals and some reporting requirements change over time; check EPA's TRI program pages.
+    official_url: "https://www.epa.gov/toxics-release-inventory-tri-program"
+    versions:
+      - {label: Emergency Planning and Community Right-to-Know Act, date: "1986", change_summary: "Created the community right-to-know framework, including Section 313 toxic chemical release reporting."}
+    details:
+      scope: Annual reporting of releases and waste management of listed toxic chemicals by facilities in covered industry sectors that meet employee and chemical thresholds.
+      applicability: Manufacturing facilities in covered NAICS codes, including many in NAICS 331, 333, 335 and 336, depending on chemicals and quantities.
+      relevant_controls:
+        - Chemical tracking and threshold determinations
+        - Release and waste quantity estimation
+        - Pollution prevention reporting
+    sources: [epa-tri, epa-epcra]
+    related: ["industry:331", "industry:333", "industry:335", "industry:336", "guidance:hazardous-materials-response"]
+    last_verified: 2026-12-19
+
+  # ================================================================ trade and export controls
+  - slug: ear-export-administration-regulations
+    name: Export Administration Regulations (EAR)
+    category: Export controls
+    summary: U.S. Commerce Department regulations controlling the export, re-export and in-country transfer of commercial and "dual-use" items, software and technology, including many machine tools, electronics, aerospace parts and advanced materials.
+    issuing_authority: U.S. Department of Commerce, Bureau of Industry and Security (BIS)
+    jurisdiction: United States (federal; extraterritorial reach for U.S.-origin items)
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Amended frequently, including changes to controlled items and to lists of restricted parties; check BIS and the eCFR (15 CFR Parts 730–774) for current text.
+    official_url: "https://www.bis.gov/regulations/ear"
+    versions: []
+    details:
+      scope: Items on the Commerce Control List and other items subject to the EAR, including technology and software, and transfers of controlled technology to foreign persons.
+      applicability: Manufacturers that export products, share technical data with foreign persons or suppliers, or use controlled items. Classification and licensing questions need qualified export compliance support.
+      relevant_controls:
+        - Export classification of products, software and technology
+        - Restricted party screening
+        - Technology control plans and access controls
+        - Recordkeeping and export compliance training
+    sources: [bis-ear, ecfr]
+    related: ["regulation:itar", "guidance:export-controlled-areas", "guidance:intellectual-property-protection", "product:cnc-machine-tools", "product:semiconductors-in-manufacturing"]
+    last_verified: 2026-12-19
+
+  - slug: itar
+    name: International Traffic in Arms Regulations (ITAR)
+    category: Export controls
+    summary: U.S. State Department regulations controlling the export and temporary import of defense articles and defense services on the U.S. Munitions List, and related technical data. Relevant to aerospace and defense manufacturers and their suppliers.
+    issuing_authority: U.S. Department of State, Directorate of Defense Trade Controls (DDTC)
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: In force under the Arms Export Control Act. Amended periodically; check DDTC and the eCFR (22 CFR Parts 120–130) for current text.
+    official_url: "https://www.pmddtc.state.gov/ddtc_public"
+    versions: []
+    details:
+      scope: Defense articles, defense services and related technical data on the U.S. Munitions List.
+      applicability: Manufacturers and exporters of defense articles, including many aerospace and defense suppliers, which generally must register with DDTC. Applicability depends on product classification.
+      relevant_controls:
+        - Registration and licensing as required
+        - Jurisdiction and classification determinations
+        - Technology control plans and foreign person access controls
+        - Recordkeeping and voluntary disclosure processes
+    sources: [ddtc-itar, ecfr]
+    related: ["regulation:ear-export-administration-regulations", "guidance:export-controlled-areas", "segment:aerospace", "sector:defense-industrial-base"]
+    last_verified: 2026-12-19
+
+  - slug: section-232-steel-aluminum
+    name: Section 232 tariffs on steel and aluminum
+    category: Trade policy
+    summary: Import duties on steel and aluminum imposed by presidential proclamation under Section 232 of the Trade Expansion Act of 1962, which allows trade action when imports are found to threaten national security. They affect both U.S. metals producers and the manufacturers that buy metals.
+    issuing_authority: President of the United States, following investigations by the U.S. Department of Commerce
+    jurisdiction: United States (federal)
+    doc_type: program
+    publication_date: "2018"
+    revision_date: null
+    effective_date: "2018"
+    legal_status: "In effect. Tariff levels, covered products (including derivative products), country treatment and exclusion processes have changed several times since 2018 and must be checked at the official source before use."
+    official_url: "https://www.bis.gov/about-bis/bis-leadership-and-offices/SIES/section-232-investigations"
+    versions:
+      - {label: Initial steel and aluminum tariffs, date: "2018", change_summary: "Presidential proclamations imposed tariffs on imports of steel and aluminum following Commerce Section 232 investigations."}
+    details:
+      scope: Imports of covered steel and aluminum articles and certain derivative products.
+      applicability: Importers of covered products; indirectly affects metals prices and sourcing decisions across all four critical manufacturing subsectors. Do not rely on any rate shown elsewhere in this atlas without checking current official notices.
+      relevant_controls:
+        - Tracking official proclamations and Federal Register notices
+        - Classification and country-of-origin determinations
+        - Supplier and sourcing risk assessment
+    sources: [ustr-section-232, census-trade]
+    related: ["segment:primary-metals", "segment:iron-and-steel", "segment:aluminum", "product:flat-rolled-steel", "product:aluminum-sheet-and-extrusions", "guidance:supplier-risk-management"]
+    last_verified: 2026-12-19
+
+  # ================================================================ product safety and certification
+  - slug: faa-14-cfr-part-21
+    name: FAA Certification Procedures for Products and Articles (14 CFR Part 21)
+    category: Product certification
+    summary: Federal Aviation Administration rules on how aircraft, engines, propellers and parts are certified and produced, including type certificates, production approvals and airworthiness certificates.
+    issuing_authority: Federal Aviation Administration (FAA)
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: In force. Amended from time to time; check the eCFR for current text.
+    official_url: "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-21"
+    versions: []
+    details:
+      scope: Design and production approvals and airworthiness certification for aeronautical products and articles.
+      applicability: Aircraft, engine and propeller manufacturers and producers of approved parts and articles. Applicability depends on the approval held or sought.
+      relevant_controls:
+        - Quality systems for production approval holders
+        - Design data control and configuration management
+        - Supplier control and conformity
+        - Reporting of failures, malfunctions and defects
+    sources: [faa-aircraft-cert, ecfr]
+    related: ["segment:aerospace", "regulation:as9100", "facility:aerospace-assembly-plant", "facility:aerospace-components-plant", "threat:counterfeit-and-nonconforming-parts"]
+    last_verified: 2026-12-19
+
+  - slug: fmvss-nhtsa
+    name: Federal Motor Vehicle Safety Standards (FMVSS)
+    category: Product certification
+    summary: Minimum safety performance standards for motor vehicles and certain equipment, issued by NHTSA. Manufacturers self-certify that their vehicles and covered equipment comply.
+    issuing_authority: National Highway Traffic Safety Administration (NHTSA)
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: In force under the National Traffic and Motor Vehicle Safety Act. Individual standards are amended from time to time; check NHTSA and the eCFR (49 CFR Part 571).
+    official_url: "https://www.nhtsa.gov/laws-regulations/fmvss"
+    versions: []
+    details:
+      scope: Crash avoidance, crashworthiness and post-crash survivability performance of motor vehicles and covered equipment.
+      applicability: Manufacturers and importers of motor vehicles and covered equipment. Related NHTSA rules cover defect reporting and recalls.
+      relevant_controls:
+        - Compliance testing and certification
+        - Configuration and change control for safety-relevant designs
+        - Defect monitoring and recall processes
+        - Supplier quality management
+    sources: [nhtsa, ecfr]
+    related: ["segment:motor-vehicles-and-parts", "regulation:iatf-16949", "facility:vehicle-assembly-plant", "product:light-vehicles", "product:automotive-electronics-and-sensors"]
+    last_verified: 2026-12-19
+
+  # ================================================================ management system and industry standards
+  - slug: iso-9001
+    name: ISO 9001 — Quality management systems
+    category: Management system standard
+    summary: The international standard for quality management systems, used by manufacturers of every size to consistently meet customer and regulatory requirements. It is the base for sector standards such as IATF 16949 and AS9100.
+    issuing_authority: International Organization for Standardization (ISO)
+    jurisdiction: International (voluntary consensus standard)
+    doc_type: voluntary_standard
+    publication_date: "2015"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary; certification is often required by customers. Check ISO for the current edition and amendments.
+    official_url: "https://www.iso.org/standard/62085.html"
+    versions:
+      - {label: ISO 9001:2015, date: "2015", change_summary: "Adopted the common high-level structure for ISO management system standards and emphasised risk-based thinking."}
+    details:
+      scope: Quality management systems for organisations providing products and services.
+      applicability: Voluntary. Widely used throughout manufacturing supply chains.
+      relevant_controls:
+        - Context, leadership and planning including risks and opportunities
+        - Control of externally provided processes, products and services
+        - Control of nonconforming outputs
+        - Internal audit, management review and corrective action
+    sources: [iso-9001]
+    related: ["regulation:iatf-16949", "regulation:as9100", "technology:quality-management-systems", "threat:counterfeit-and-nonconforming-parts"]
+    last_verified: 2026-12-19
+
+  - slug: iatf-16949
+    name: IATF 16949 — Automotive quality management system
+    category: Management system standard
+    summary: The automotive industry's quality management system standard, used with ISO 9001, that many vehicle makers require of their production and service parts suppliers.
+    issuing_authority: International Automotive Task Force (IATF)
+    jurisdiction: International (industry standard)
+    doc_type: voluntary_standard
+    publication_date: "2016"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary industry standard; certification is commonly a customer requirement in automotive supply chains.
+    official_url: "https://www.iatfglobaloversight.org/"
+    versions:
+      - {label: IATF 16949:2016, date: "2016", change_summary: "Replaced ISO/TS 16949 as the automotive quality management system standard."}
+    details:
+      scope: Quality management system requirements for organisations producing automotive production and relevant service parts.
+      applicability: Automotive suppliers, as required by customers. Used alongside customer-specific requirements.
+      relevant_controls:
+        - Product safety and risk analysis
+        - Supplier development and monitoring
+        - Control of production processes and measurement systems
+        - Problem solving and continual improvement
+    sources: [iatf-16949]
+    related: ["regulation:iso-9001", "regulation:fmvss-nhtsa", "segment:motor-vehicles-and-parts", "facility:automotive-parts-plant", "category:tier-1-system-suppliers"]
+    last_verified: 2026-12-19
+
+  - slug: as9100
+    name: AS9100 — Aerospace quality management system
+    category: Management system standard
+    summary: The aviation, space and defense industry's quality management system standard, built on ISO 9001 with additional requirements for safety, configuration management and counterfeit part prevention.
+    issuing_authority: SAE International (on behalf of the International Aerospace Quality Group)
+    jurisdiction: International (industry standard)
+    doc_type: voluntary_standard
+    publication_date: "2016"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary industry standard; certification is commonly required by aerospace and defense customers. Check SAE and IAQG for the current revision.
+    official_url: "https://www.sae.org/standards/content/as9100d/"
+    versions:
+      - {label: AS9100 Revision D, date: "2016", change_summary: "Aligned with ISO 9001:2015 and added requirements on product safety, counterfeit parts prevention and human factors."}
+    details:
+      scope: Quality management systems for organisations that design, develop or provide aviation, space and defense products and services.
+      applicability: Aerospace and defense manufacturers and suppliers, as required by customers.
+      relevant_controls:
+        - Configuration management
+        - Product safety
+        - Prevention of counterfeit parts
+        - Operational risk management and supplier control
+        - First article inspection
+    sources: [as9100, sae]
+    related: ["regulation:iso-9001", "regulation:faa-14-cfr-part-21", "segment:aerospace", "threat:counterfeit-and-nonconforming-parts", "facility:aerospace-components-plant"]
+    last_verified: 2026-12-19
+
+  - slug: iso-iec-27001
+    name: ISO/IEC 27001 — Information security management systems
+    category: Management system standard
+    summary: The international standard for establishing, operating and improving an information security management system, used by manufacturers to manage security risks across the enterprise and to demonstrate assurance to customers.
+    issuing_authority: International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC)
+    jurisdiction: International (voluntary consensus standard)
+    doc_type: voluntary_standard
+    publication_date: "2022"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary; certification may be requested by customers. Check ISO for the current edition and amendments.
+    official_url: "https://www.iso.org/standard/27001"
+    versions:
+      - {label: ISO/IEC 27001:2022, date: "2022", change_summary: "Updated edition with a revised annex of controls aligned with ISO/IEC 27002:2022."}
+    details:
+      scope: Information security management systems for any organisation.
+      applicability: Voluntary. Often focused on enterprise IT; OT-specific practices are addressed in more detail by ISA/IEC 62443 and NIST SP 800-82.
+      relevant_controls:
+        - Information security risk assessment and treatment
+        - Statement of applicability for selected controls
+        - Supplier relationships
+        - Incident management and business continuity aspects of security
+    sources: [iso-27001]
+    related: ["regulation:isa-iec-62443", "regulation:nist-csf-2", "control:security-policies", "control:cyber-risk-management"]
+    last_verified: 2026-12-19
+
+  - slug: iso-22301
+    name: ISO 22301 — Business continuity management systems
+    category: Management system standard
+    summary: The international standard for business continuity management systems, helping manufacturers prepare for, respond to and recover from disruptions.
+    issuing_authority: International Organization for Standardization (ISO)
+    jurisdiction: International (voluntary consensus standard)
+    doc_type: voluntary_standard
+    publication_date: "2019"
+    revision_date: null
+    effective_date: null
+    legal_status: Voluntary. Check ISO for the current edition and amendments.
+    official_url: "https://www.iso.org/standard/75106.html"
+    versions:
+      - {label: ISO 22301:2019, date: "2019", change_summary: "Revised edition replacing ISO 22301:2012."}
+    details:
+      scope: Business continuity management systems for any organisation.
+      applicability: Voluntary. Increasingly requested by customers concerned about supply chain resilience.
+      relevant_controls:
+        - Business impact analysis and risk assessment
+        - Business continuity strategies and plans
+        - Exercising and testing
+        - Performance evaluation and improvement
+    sources: [iso-22301]
+    related: ["guidance:business-continuity-planning", "guidance:supplier-risk-management", "control:business-continuity", "control:recovery-exercises"]
+    last_verified: 2026-12-19
+
+  - slug: ansi-ria-r15-06
+    name: ANSI/A3 R15.06 — Industrial robot safety
+    category: Machine safety standard
+    summary: The American national standard for the safety of industrial robots and robot systems, which adopts the international ISO 10218 requirements (the 2025 edition adopts ISO 10218-1:2025 and ISO 10218-2:2025) for robot manufacturers and for integrators and users of robot cells.
+    issuing_authority: Association for Advancing Automation (A3, formerly Robotic Industries Association) / ANSI
+    jurisdiction: United States (voluntary national consensus standard)
+    doc_type: voluntary_standard
+    publication_date: "2012"
+    revision_date: "2025"
+    effective_date: null
+    legal_status: "Voluntary consensus standard. The 2025 edition (ANSI/A3 R15.06-2025, with a Part 3 for users and integrators) replaces ANSI/RIA R15.06-2012, which A3 says will be withdrawn. Often used by OSHA and industry as a reference for recognized robot safety practices. Check A3 for the current edition."
+    official_url: "https://www.automate.org/robotics/industry-insights/ansi-a3-publish-revised-r15-06-industrial-robot-safety-standard"
+    versions:
+      - {label: ANSI/RIA R15.06-2012, date: "2012", change_summary: "National adoption of ISO 10218-1 and ISO 10218-2 (2011)."}
+      - {label: ANSI/A3 R15.06-2025, date: "2025", change_summary: "National adoption of ISO 10218-1:2025 and ISO 10218-2:2025; replaces the 2012 edition. Brings cybersecurity into safety planning and treats collaboration as a property of the application rather than the robot."}
+    details:
+      scope: Safety requirements for industrial robots and for the integration, installation and use of robot systems.
+      applicability: Robot manufacturers, integrators and manufacturers that use robots. Collaborative operation is treated as a property of the application, not of the robot alone.
+      relevant_controls:
+        - Risk assessment for robot applications
+        - Safeguarding and safety-rated control functions
+        - Safe teaching and maintenance practices
+        - Verification and validation of safety functions
+    sources: [ansi-ria-r15-06, osha-robotics]
+    related: ["safety:industrial-robot-safety", "technology:industrial-robots-and-cobots", "regulation:osha-machine-guarding-1910-212", "regulation:osha-general-duty-clause"]
+    last_verified: 2026-12-19

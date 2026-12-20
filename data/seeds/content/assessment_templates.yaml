@@ -1,0 +1,109 @@
+table: assessment_templates
+items:
+  - slug: critical-manufacturing-maturity-v1
+    name: Critical manufacturing security and resilience self-assessment
+    category: Self-assessment
+    summary: A voluntary, private, educational self-assessment for manufacturers across thirteen domains, from OT asset inventory on production lines to supplier requirements, recovery of control programs and industrial safety integration. It is a platform-specific learning tool - not a NIST or CMMC assessment, an audit or a regulatory compliance determination.
+    sources: [nist-csf-2, nist-ir-8183, nist-sp-800-82r3, cisa-cpg, applied-insight-editorial]
+    last_verified: 2026-12-19
+    details:
+      disclaimer: "This maturity model is specific to the Critical Manufacturing Intelligence Atlas and is for education and internal discussion only. It is voluntary and private. It is not an official NIST, CISA, DoD (CMMC), OSHA or EPA assessment, does not certify anything and does not determine legal, regulatory or contractual compliance. Do not enter sensitive operational details such as network addresses, system names, vulnerabilities or controlled information: a level and a short non-sensitive note are all that is needed."
+      scale:
+        - "0 :: Not assessed :: The practice has not been reviewed yet."
+        - "1 :: Initial :: Performed ad hoc, depends on individuals, largely undocumented."
+        - "2 :: Developing :: Partly in place; documented in some areas or plants; inconsistent."
+        - "3 :: Defined :: Documented, approved and applied consistently across sites and production lines."
+        - "4 :: Managed :: Measured, reviewed on a schedule and corrected when it drifts."
+        - "5 :: Continuously improving :: Lessons, exercises and metrics routinely drive improvement."
+      domains:
+        - key: governance
+          name: Governance
+          practices:
+            - {key: gov-1, text: "Senior leadership has assigned accountability for cybersecurity and operational resilience covering both business systems and production operations.", evidence: "Named accountable executive; charter or policy approval record"}
+            - {key: gov-2, text: "Security policies cover enterprise IT and plant-floor operational technology and are reviewed on a schedule.", evidence: "Current policy set with review dates"}
+            - {key: gov-3, text: "Cyber risk is assessed and reported alongside safety, quality, delivery and business risk.", evidence: "Risk register entries; leadership reporting"}
+            - {key: gov-4, text: "Applicable legal, regulatory and customer contractual obligations, including any flowed-down cybersecurity clauses, are identified and tracked.", evidence: "Obligations register with owners"}
+        - key: asset-management
+          name: OT asset inventory and lifecycle
+          practices:
+            - {key: am-1, text: "An inventory of OT assets on each production line - PLCs, HMIs, robots, CNC controllers, drives, safety controllers, engineering workstations and network devices - is maintained alongside IT assets.", evidence: "Inventory with owners, location by line or cell and last-reviewed dates"}
+            - {key: am-2, text: "Every critical production asset has a named owner and a criticality rating based on its effect on safety, quality and output.", evidence: "Ownership and criticality fields populated"}
+            - {key: am-3, text: "End-of-support controllers, operating systems and machine software are identified, with replacement plans or documented risk acceptance.", evidence: "Lifecycle plan; documented risk acceptances"}
+            - {key: am-4, text: "Configuration baselines exist for control programs and machine settings, and changes are recorded.", evidence: "Baseline copies; change records"}
+        - key: identity-security
+          name: Identity and access
+          practices:
+            - {key: id-1, text: "Multifactor authentication protects remote access, privileged accounts and access to engineering tools where feasible.", evidence: "Access policy; configuration review record"}
+            - {key: id-2, text: "Access follows least privilege and is removed promptly when employees, contractors or vendors change roles or leave.", evidence: "Joiner-mover-leaver procedure; sample checks"}
+            - {key: id-3, text: "Shared and default accounts on HMIs, controllers and machine software are inventoried, minimized and controlled.", evidence: "Shared account list; review record"}
+            - {key: id-4, text: "Access rights to production systems are reviewed periodically by asset owners.", evidence: "Completed access review records"}
+        - key: network-protection
+          name: Segmentation of cells and zones
+          practices:
+            - {key: net-1, text: "Enterprise IT and plant networks are separated, with documented and controlled connections, for example through an industrial DMZ.", evidence: "Approved architecture description; conduit list"}
+            - {key: net-2, text: "Plant networks are segmented into zones by production area, cell or function, with safety systems in their own protected zone.", evidence: "Zone definitions; rule review record"}
+            - {key: net-3, text: "Communication between zones is limited to what production requires and is reviewed when lines or equipment change.", evidence: "Rule review records linked to change requests"}
+            - {key: net-4, text: "Network changes follow change management that includes production, maintenance and safety review.", evidence: "Change records with operations sign-off"}
+        - key: ot-security
+          name: Remote vendor access and OT security
+          practices:
+            - {key: ot-1, text: "Every remote access path to production equipment, including vendor-installed modems and routers, is known, justified and routed through a brokered connection.", evidence: "Remote access inventory; architecture note"}
+            - {key: ot-2, text: "Vendor and integrator remote sessions are approved per task, time-bound, use named accounts and are logged or observable by plant staff.", evidence: "Remote access procedure; session records"}
+            - {key: ot-3, text: "Patches and updates for controllers, robots, CNC and machine software are risk-assessed, tested and scheduled with production and the equipment supplier.", evidence: "OT patch procedure; test records"}
+            - {key: ot-4, text: "USB drives, laptops and other transient devices used on the plant floor are controlled and checked before use.", evidence: "Media handling procedure; scanning station records"}
+        - key: monitoring
+          name: Monitoring and detection
+          practices:
+            - {key: mon-1, text: "Security-relevant logs from key IT systems and plant systems such as remote access gateways, engineering workstations and historians are collected and retained.", evidence: "Log source list; retention setting"}
+            - {key: mon-2, text: "Plant network activity is monitored passively for unexpected devices, connections or control program changes.", evidence: "Monitoring coverage description"}
+            - {key: mon-3, text: "Alerts are triaged with defined severity and escalation paths that include production and maintenance leads.", evidence: "Triage procedure; escalation contacts"}
+            - {key: mon-4, text: "Detection coverage is reviewed after incidents, exercises, new lines and significant changes.", evidence: "Review notes; tuning records"}
+        - key: incident-response
+          name: Incident response
+          practices:
+            - {key: ir-1, text: "A documented incident response plan covers business and plant systems and names who can decide to isolate a plant or line.", evidence: "Approved plan with roles and contacts"}
+            - {key: ir-2, text: "Incidents are classified by impact on worker safety, product quality, production, customers and data, including controlled information where applicable.", evidence: "Classification scheme"}
+            - {key: ir-3, text: "Communications with employees, customers, suppliers, regulators and law enforcement are planned, including what to do if email and phones are unavailable.", evidence: "Communications plan; templates; out-of-band contact list"}
+            - {key: ir-4, text: "The plan is exercised at least annually with production, maintenance and safety staff, including a ransomware scenario.", evidence: "Exercise reports and action tracking"}
+        - key: recovery
+          name: Recovery and continuity
+          practices:
+            - {key: rec-1, text: "Backups of PLC, robot and safety controller programs, CNC part programs, HMI and SCADA projects, recipes and machine parameters are kept current and offline or immutable.", evidence: "Backup scope list by line; storage description"}
+            - {key: rec-2, text: "Restoration of control programs and production systems is tested on a schedule and results are recorded.", evidence: "Restore test records"}
+            - {key: rec-3, text: "Recovery time and recovery point objectives are defined for critical lines, products and supporting systems.", evidence: "Business impact analysis"}
+            - {key: rec-4, text: "Manual or degraded operating procedures and a verified safe restart process exist for loss of business or plant systems.", evidence: "Degraded-mode procedures; restart checklist referencing cyber scenarios"}
+        - key: third-party
+          name: Supplier cyber requirements
+          practices:
+            - {key: tp-1, text: "Suppliers, machine builders, integrators and service providers with access to systems, designs or data are inventoried and risk-ranked.", evidence: "Supplier register with risk tier"}
+            - {key: tp-2, text: "Security expectations, incident notification and protection of shared drawings and data are written into purchase orders and contracts, and flowed down where required.", evidence: "Contract clauses; flow-down records"}
+            - {key: tp-3, text: "New equipment purchases include security requirements, such as changeable credentials, documentation of network needs and software component information.", evidence: "Procurement specification template"}
+            - {key: tp-4, text: "Single-source parts, materials, tooling and services are identified with contingency options such as qualified alternates or buffer stock.", evidence: "Dependency review; contingency notes"}
+        - key: workforce
+          name: CUI handling and workforce awareness
+          practices:
+            - {key: wf-1, text: "All staff receive role-appropriate security awareness training, including phishing, social engineering and reporting.", evidence: "Training completion records"}
+            - {key: wf-2, text: "Engineers, technicians and operators are trained on plant-floor security practices such as media control and change control.", evidence: "OT training curriculum"}
+            - {key: wf-3, text: "If the organization handles Controlled Unclassified Information or export-controlled technical data, staff know where it is allowed to be stored and how to handle, mark and share it.", evidence: "Data handling procedure; training records (mark not applicable if no such information is handled)"}
+            - {key: wf-4, text: "Critical roles, such as controls engineers and maintenance leads, have trained deputies and documented procedures.", evidence: "Succession and cross-training records"}
+        - key: physical-security
+          name: Physical security
+          practices:
+            - {key: ps-1, text: "Access to plants, control rooms, server and network rooms, tool rooms and sensitive engineering areas is controlled and reviewed.", evidence: "Access procedure; periodic review"}
+            - {key: ps-2, text: "Visitors, contractors and vendor technicians are registered, briefed and escorted as required.", evidence: "Visitor procedure; logs"}
+            - {key: ps-3, text: "Physical and cyber security teams share information and plan jointly, including shipping and receiving and export-controlled areas where relevant.", evidence: "Joint meeting notes; shared procedures"}
+            - {key: ps-4, text: "Inventory accountability for high-value equipment, tooling and finished goods detects and investigates discrepancies.", evidence: "Reconciliation procedure"}
+        - key: process-safety
+          name: Industrial safety integration
+          practices:
+            - {key: psc-1, text: "Cybersecurity and control-system failure scenarios are considered in machine and process risk assessments where relevant.", evidence: "Risk assessment methodology note"}
+            - {key: psc-2, text: "Management of change covers control program, robot program, safety configuration, network and software changes.", evidence: "MOC procedure scope"}
+            - {key: psc-3, text: "Safety functions such as emergency stops, guard interlocks and safety PLCs are kept independent of ordinary control and protected from unauthorized change.", evidence: "Safety system management procedure; change approvals"}
+            - {key: psc-4, text: "Lockout/tagout and safe work procedures account for remotely or automatically started equipment.", evidence: "Energy control procedures; audit records"}
+        - key: emergency-preparedness
+          name: Emergency preparedness
+          practices:
+            - {key: ep-1, text: "Emergency action plans are current and coordinated with local responders, including hazards such as molten metal, combustible metal dust or battery fires where present.", evidence: "Plan revision date; coordination record"}
+            - {key: ep-2, text: "Drills include scenarios with loss of power, communications or plant system visibility.", evidence: "Drill scenarios and reports"}
+            - {key: ep-3, text: "Business continuity plans cover loss of key suppliers, utilities, logistics and IT services.", evidence: "Continuity plan"}
+            - {key: ep-4, text: "Lessons from drills and real events are tracked to closure.", evidence: "Action tracker"}

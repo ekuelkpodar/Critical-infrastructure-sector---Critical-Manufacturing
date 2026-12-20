@@ -1,0 +1,456 @@
+# Broader Critical Manufacturing ecosystem categories, inside and outside NAICS 331, 333, 335 and 336.
+# Crosswalk codes and titles checked on 2026-12-19 against the official 2022 NAICS code file.
+# A crosswalk entry means "businesses doing this activity are usually classified here"; industries
+# outside the four subsectors also serve many other customers, so their statistics must never be
+# added to Critical Manufacturing totals.
+table: industry_categories
+items:
+- slug: raw-material-suppliers
+  name: Raw material suppliers
+  category: Upstream inputs
+  summary: Mines, mineral processors and suppliers of ores, scrap, coal, coke and industrial gases that feed metals production.
+  details:
+    role: Primary metals and battery makers start from mined and recovered materials. Raw material suppliers provide iron ore, bauxite, copper concentrate, alloying elements, battery minerals, metallurgical coal and industrial gases, much of it from a limited number of regions or imported.
+    examples:
+    - Iron ore and pellet producers
+    - Bauxite, copper and nickel mining
+    - Critical and battery mineral producers
+    - Metallurgical coal and coke suppliers
+    - Industrial gas suppliers
+    - Refractory and electrode suppliers
+    relationship_to_sector_naics: Mining sits outside the Critical Manufacturing NAICS codes, mostly in NAICS 212. Industrial gas production is classified in chemical manufacturing (NAICS 325), not in 331. Their statistics must not be added to sector totals, although they are essential upstream dependencies.
+  crosswalk:
+  - system: NAICS2022
+    code: '212'
+    title: Mining (except Oil and Gas)
+    note: Ore and mineral extraction; serves many industries beyond manufacturing.
+  - system: NAICS2022
+    code: '331110'
+    title: Iron and Steel Mills and Ferroalloy Manufacturing
+    note: Ferroalloy makers inside NAICS 331 also act as alloy suppliers to steelmakers.
+  sources:
+  - census-naics
+  - usgs-mcs
+  - usgs-nmic
+  - doe-critical-materials
+  related:
+  - category:metals-producers
+  - material:iron-ore
+  - material:bauxite-and-alumina
+  - material:lithium
+  - material:rare-earth-elements
+  - material:industrial-gases-for-metals
+  - guidance:critical-minerals-resilience
+  - SUPPLIES_CATEGORY segment:primary-metals
+  last_verified: 2026-12-19
+- slug: metals-producers
+  name: Metals producers
+  category: Upstream inputs
+  summary: Steel mills, aluminum smelters and rollers, nonferrous refiners and foundries that turn raw materials into metal products.
+  details:
+    role: Metals producers make the steel, aluminum, copper, specialty alloys and castings that every other part of the sector uses. They sit at the base of the sector's internal value chain.
+    examples:
+    - Integrated and electric arc furnace steel mills
+    - Aluminum smelters, rolling mills and extruders
+    - Copper and nonferrous refiners and mills
+    - Iron, steel and nonferrous foundries
+    - Pipe, tube and wire producers
+    relationship_to_sector_naics: Metals producers are the Primary Metals subsector itself, NAICS 331. Metal service centers that cut and distribute metal are wholesale trade (NAICS 423), not 331.
+  crosswalk:
+  - system: NAICS2022
+    code: '331'
+    title: Primary Metal Manufacturing
+    note: The core classification for this category.
+  - system: NAICS2022
+    code: '3315'
+    title: Foundries
+    note: Castings producers within NAICS 331.
+  sources:
+  - census-naics
+  - cisa-critical-manufacturing
+  - usgs-mcs
+  related:
+  - BELONGS_TO segment:primary-metals
+  - industry:331
+  - facility:integrated-steel-mill
+  - facility:electric-arc-furnace-mill
+  - facility:aluminum-smelter
+  - category:tier-2-3-component-suppliers
+  last_verified: 2026-12-19
+- slug: tier-2-3-component-suppliers
+  name: Tier 2 and Tier 3 component suppliers
+  category: Supply chain tiers
+  summary: Smaller manufacturers of parts, forgings, castings, fasteners, bearings and electronic components that supply system makers rather than final assemblers.
+  details:
+    role: Lower-tier suppliers make the many individual parts that Tier 1 suppliers combine into systems. They are often small and specialised, sometimes sole sources, and are frequently invisible to the final OEM, which makes them a common point of hidden supply chain risk.
+    examples:
+    - Forging and stamping shops
+    - Precision machine shops
+    - Bearing and gear makers
+    - Fastener and spring makers
+    - Electronic component and connector makers
+    - Heat treating and coating services
+    relationship_to_sector_naics: Many lower-tier suppliers are inside NAICS 331, 333, 335 and 336, but others are classified elsewhere, such as fabricated metal products (NAICS 332), plastics and rubber (NAICS 326) or computer and electronic products (NAICS 334).
+  crosswalk:
+  - system: NAICS2022
+    code: '333613'
+    title: Mechanical Power Transmission Equipment Manufacturing
+    note: Bearings, couplings and similar components inside the sector.
+  - system: NAICS2022
+    code: '33637'
+    title: Motor Vehicle Metal Stamping
+    note: Automotive stampings inside the sector.
+  - system: NAICS2022
+    code: '334'
+    title: Computer and Electronic Product Manufacturing
+    note: Semiconductors and electronic components; outside the sector's four subsectors.
+  sources:
+  - census-naics
+  - nist-mep
+  - nist-sp-800-161
+  - applied-insight-editorial
+  related:
+  - category:tier-1-system-suppliers
+  - category:metals-producers
+  - product:forgings
+  - product:bearings
+  - product:semiconductors-in-manufacturing
+  - facility:forging-plant
+  - facility:precision-machine-shop
+  - threat:counterfeit-and-nonconforming-parts
+  - guidance:supplier-risk-management
+  last_verified: 2026-12-19
+- slug: tier-1-system-suppliers
+  name: Tier 1 system suppliers
+  category: Supply chain tiers
+  summary: Suppliers that design and deliver complete systems or modules - powertrains, electronics, seats, brakes, airframe sections, avionics - directly to final assemblers.
+  details:
+    role: Tier 1 suppliers integrate components from many lower-tier suppliers into systems and deliver them directly to OEM assembly lines, often in sequence and on tight schedules. They carry significant engineering responsibility and are a key node between OEMs and the deeper supply base.
+    examples:
+    - Automotive powertrain and electronics suppliers
+    - Seating and interior suppliers
+    - Brake and steering system suppliers
+    - Aerostructure and engine component suppliers
+    - Avionics and flight control suppliers
+    relationship_to_sector_naics: Most Tier 1 suppliers in this sector are classified in NAICS 3363 (motor vehicle parts) or 3364 (aerospace parts), with some in 333 and 335.
+  crosswalk:
+  - system: NAICS2022
+    code: '3363'
+    title: Motor Vehicle Parts Manufacturing
+    note: Automotive Tier 1 and lower-tier suppliers.
+  - system: NAICS2022
+    code: '336413'
+    title: Other Aircraft Parts and Auxiliary Equipment Manufacturing
+    note: Aerospace systems and assemblies.
+  - system: NAICS2022
+    code: '336412'
+    title: Aircraft Engine and Engine Parts Manufacturing
+    note: Engine makers and engine parts suppliers.
+  sources:
+  - census-naics
+  - iatf-16949
+  - as9100
+  - applied-insight-editorial
+  related:
+  - category:original-equipment-manufacturers
+  - category:tier-2-3-component-suppliers
+  - segment:motor-vehicles-and-parts
+  - segment:aerospace
+  - facility:automotive-parts-plant
+  - facility:aerospace-components-plant
+  - threat:third-party-remote-access
+  - guidance:multi-sourcing-and-dual-sourcing
+  last_verified: 2026-12-19
+- slug: original-equipment-manufacturers
+  name: Original equipment manufacturers
+  category: Supply chain tiers
+  summary: Companies that design, assemble and sell finished machines, vehicles, aircraft, ships and electrical equipment under their own name.
+  details:
+    role: OEMs define product requirements, manage the supply chain, perform final assembly and integration, and are responsible for certification, warranty and support. Their production schedules set the pace for the tiers beneath them.
+    examples:
+    - Vehicle and truck makers
+    - Aircraft and engine makers
+    - Shipbuilders and railcar builders
+    - Agricultural, construction and mining machinery makers
+    - Transformer, switchgear and motor makers
+    - Appliance makers
+    relationship_to_sector_naics: OEMs are inside the sector's four subsectors, mainly NAICS 3361, 3364, 3365, 3366, 3331, 3336 and 3353.
+  crosswalk:
+  - system: NAICS2022
+    code: '3361'
+    title: Motor Vehicle Manufacturing
+    note: Vehicle OEMs.
+  - system: NAICS2022
+    code: '336411'
+    title: Aircraft Manufacturing
+    note: Aircraft OEMs.
+  - system: NAICS2022
+    code: '3331'
+    title: Agriculture, Construction, and Mining Machinery Manufacturing
+    note: Heavy equipment OEMs.
+  - system: NAICS2022
+    code: '3353'
+    title: Electrical Equipment Manufacturing
+    note: Grid and industrial electrical equipment OEMs.
+  sources:
+  - census-naics
+  - cisa-critical-manufacturing
+  related:
+  - category:tier-1-system-suppliers
+  - category:aftermarket-and-mro
+  - facility:vehicle-assembly-plant
+  - facility:aerospace-assembly-plant
+  - facility:heavy-equipment-assembly-plant
+  - facility:shipyard
+  - sector:critical-manufacturing
+  last_verified: 2026-12-19
+- slug: industrial-automation-vendors
+  name: Industrial automation vendors
+  category: Technology and services
+  summary: Makers and integrators of controllers, drives, robots, sensors, safety systems and industrial networking equipment used to run factories.
+  details:
+    role: Automation vendors and system integrators supply the PLCs, CNC controllers, robots, HMIs, drives and networks that operate production. Their products and remote support connections are therefore part of every manufacturer's cyber and safety risk picture.
+    examples:
+    - PLC and industrial control makers
+    - Robot and cobot makers
+    - Motion control and drive suppliers
+    - Sensor and machine vision suppliers
+    - Control system integrators
+    - Industrial network equipment suppliers
+    relationship_to_sector_naics: Relay and industrial control makers are inside NAICS 335314; many robots and machine components fall within NAICS 333; controllers, instruments and sensors are often in NAICS 334; integrators are typically engineering services (NAICS 5413).
+  crosswalk:
+  - system: NAICS2022
+    code: '335314'
+    title: Relay and Industrial Control Manufacturing
+    note: Industrial controls inside the sector.
+  - system: NAICS2022
+    code: '334'
+    title: Computer and Electronic Product Manufacturing
+    note: Many controllers, instruments and sensors; outside the four subsectors.
+  - system: NAICS2022
+    code: '5413'
+    title: Architectural, Engineering, and Related Services
+    note: System integration and controls engineering firms.
+  sources:
+  - census-naics
+  - cisa-ics
+  - cisa-secure-by-design
+  - isa-62443
+  related:
+  - technology:plc
+  - technology:industrial-robots-and-cobots
+  - technology:cnc-controllers
+  - technology:industrial-networks
+  - threat:third-party-remote-access
+  - threat:software-supply-chain-compromise
+  - control:remote-access-governance
+  - category:engineering-and-software-providers
+  last_verified: 2026-12-19
+- slug: engineering-and-software-providers
+  name: Engineering and software providers
+  category: Technology and services
+  summary: Engineering firms and software vendors that provide design, simulation, product lifecycle, manufacturing execution and enterprise systems.
+  details:
+    role: Manufacturers rely on CAD/CAM/CAE, PLM, MES, ERP and quality software and on outside engineering firms to design products and plan production. These systems hold valuable intellectual property and connect design, production and supply chain partners.
+    examples:
+    - CAD, CAM and simulation software vendors
+    - PLM and MES providers
+    - ERP and supply chain software providers
+    - Engineering design and consulting firms
+    - Cloud and managed service providers
+    relationship_to_sector_naics: These providers are outside NAICS 331, 333, 335 and 336. Engineering firms are in NAICS 5413 and research firms in 5417; software publishers are in the information sector.
+  crosswalk:
+  - system: NAICS2022
+    code: '5413'
+    title: Architectural, Engineering, and Related Services
+    note: Engineering design and consulting.
+  - system: NAICS2022
+    code: '5417'
+    title: Scientific Research and Development Services
+    note: Contract research and development.
+  sources:
+  - census-naics
+  - nist-sp-800-171
+  - cisa-secure-by-design
+  related:
+  - technology:cad-cam-cae
+  - technology:plm
+  - technology:mes
+  - technology:erp
+  - threat:intellectual-property-theft
+  - threat:cloud-and-saas-dependency
+  - threat:software-supply-chain-compromise
+  - category:industrial-automation-vendors
+  last_verified: 2026-12-19
+- slug: logistics-and-distribution
+  name: Logistics and distribution
+  category: Distribution and services
+  summary: Carriers, freight forwarders, ports, warehouses, metal service centers and industrial distributors that move materials and parts to plants and finished products to customers.
+  details:
+    role: Just-in-time production depends on reliable inbound and outbound logistics. Distributors and service centers hold inventory and break bulk; rail, truck, barge, ocean and air carriers move bulk materials, parts and oversize equipment such as transformers and turbines.
+    examples:
+    - Metal service centers
+    - Industrial and electrical distributors
+    - Truck, rail, barge and ocean carriers
+    - Freight forwarders and third-party logistics providers
+    - Ports and warehouses
+    - Specialised heavy-haul transport
+    relationship_to_sector_naics: Logistics and distribution businesses are outside the sector's four subsectors, in wholesale trade (NAICS 423) and transportation and warehousing (NAICS 48-49). They also belong to the Transportation Systems Sector.
+  crosswalk:
+  - system: NAICS2022
+    code: '423'
+    title: Merchant Wholesalers, Durable Goods
+    note: Metal service centers and industrial, electrical and machinery distributors.
+  - system: NAICS2022
+    code: '484'
+    title: Truck Transportation
+    note: Road freight of all kinds.
+  sources:
+  - census-naics
+  - cisa-sectors
+  - applied-insight-editorial
+  related:
+  - sector:transportation-systems
+  - guidance:logistics-resilience
+  - guidance:cargo-and-in-transit-security
+  - guidance:shipping-and-receiving-security
+  - incident:ever-given-suez-2021
+  - category:aftermarket-and-mro
+  last_verified: 2026-12-19
+- slug: aftermarket-and-mro
+  name: Aftermarket and MRO
+  category: Distribution and services
+  summary: Businesses that supply spare parts and provide maintenance, repair, overhaul and remanufacturing for machinery, vehicles, aircraft and electrical equipment over their long service lives.
+  details:
+    role: Machines, aircraft, vehicles and grid equipment stay in service for decades. Aftermarket parts, field service and maintenance, repair and overhaul keep them running and are a major source of revenue for OEMs. Parts authenticity and quality are central concerns.
+    examples:
+    - OEM and independent parts distributors
+    - Field service organisations
+    - Aircraft maintenance, repair and overhaul shops
+    - Industrial machinery repair shops
+    - Remanufacturers of engines and components
+    - Transformer and motor repair shops
+    relationship_to_sector_naics: Repair and maintenance businesses are outside NAICS 331/333/335/336 and are classified mainly in NAICS 811; parts distribution is in wholesale trade (NAICS 423). Remanufacturing is often classified with the original manufacturing industry.
+  crosswalk:
+  - system: NAICS2022
+    code: '811310'
+    title: Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance
+    note: Industrial machinery repair.
+  - system: NAICS2022
+    code: '423'
+    title: Merchant Wholesalers, Durable Goods
+    note: Parts distribution.
+  sources:
+  - census-naics
+  - faa-aircraft-cert
+  - applied-insight-editorial
+  related:
+  - category:original-equipment-manufacturers
+  - threat:counterfeit-and-nonconforming-parts
+  - threat:third-party-remote-access
+  - technology:predictive-maintenance
+  - guidance:long-lead-time-equipment-spares
+  last_verified: 2026-12-19
+- slug: recycling-and-recovery
+  name: Recycling and recovery
+  category: Circularity
+  summary: Scrap dealers, processors and recyclers that collect and prepare metal scrap, batteries and end-of-life equipment for remelting and material recovery.
+  details:
+    role: Recycled metal is a primary input for electric arc furnace steel, secondary aluminum and copper, and recovered battery materials are becoming important for critical-minerals supply. Recyclers close the loop between end-of-life products and metals producers.
+    examples:
+    - Ferrous scrap processors
+    - Nonferrous scrap dealers
+    - Vehicle dismantlers and shredders
+    - Battery recyclers
+    - Electronics and equipment recyclers
+    relationship_to_sector_naics: Scrap wholesaling is outside the sector (NAICS 423930); secondary smelting of aluminum and other nonferrous metals is inside NAICS 331.
+  crosswalk:
+  - system: NAICS2022
+    code: '423930'
+    title: Recyclable Material Merchant Wholesalers
+    note: Scrap dealers and processors.
+  - system: NAICS2022
+    code: '331314'
+    title: Secondary Smelting and Alloying of Aluminum
+    note: Inside NAICS 331.
+  - system: NAICS2022
+    code: '331492'
+    title: Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)
+    note: Inside NAICS 331.
+  sources:
+  - census-naics
+  - usgs-mcs
+  - epa-rcra
+  related:
+  - material:ferrous-scrap
+  - facility:electric-arc-furnace-mill
+  - SUPPLIES_CATEGORY segment:primary-metals
+  - segment:batteries-and-energy-storage
+  - guidance:critical-minerals-resilience
+  - category:raw-material-suppliers
+  last_verified: 2026-12-19
+- slug: research-and-standards
+  name: Research and standards
+  category: Knowledge and workforce
+  summary: Universities, national laboratories, manufacturing institutes, standards bodies and extension programs that develop technology, standards and best practice for manufacturers.
+  details:
+    role: Research organisations advance materials, processes and digital manufacturing; standards bodies define quality, safety and cybersecurity practices; and extension programs such as NIST MEP help small and medium manufacturers adopt them.
+    examples:
+    - Universities and engineering schools
+    - National laboratories
+    - Manufacturing USA institutes
+    - Standards development organisations
+    - Manufacturing extension partnerships
+    - Industry consortia
+    relationship_to_sector_naics: These organisations are outside the sector's NAICS codes, mainly in scientific research and development services (NAICS 5417) and educational services (NAICS 611).
+  crosswalk:
+  - system: NAICS2022
+    code: '5417'
+    title: Scientific Research and Development Services
+    note: Research institutes and laboratories.
+  - system: NAICS2022
+    code: '611'
+    title: Educational Services
+    note: Universities and colleges.
+  sources:
+  - nist-mep
+  - manufacturing-usa
+  - doe-amo
+  - nist-ir-8183
+  related:
+  - category:workforce-and-training
+  - regulation:nist-ir-8183-manufacturing-profile
+  - regulation:isa-iec-62443
+  - technology:digital-twins
+  - technology:additive-manufacturing
+  last_verified: 2026-12-19
+- slug: workforce-and-training
+  name: Workforce and training
+  category: Knowledge and workforce
+  summary: Community colleges, apprenticeship programs, training providers and workforce boards that prepare machinists, welders, technicians, engineers and cybersecurity staff.
+  details:
+    role: Skilled people are a critical dependency. Training providers and apprenticeship programs supply machinists, welders, maintenance and controls technicians, engineers and OT security staff, and teach safety and security practices to the existing workforce.
+    examples:
+    - Community and technical colleges
+    - Registered apprenticeship programs
+    - Union and employer training centers
+    - Safety training providers
+    - OT cybersecurity training programs
+    relationship_to_sector_naics: Training organisations are outside the sector's NAICS codes, mainly in educational services (NAICS 611).
+  crosswalk:
+  - system: NAICS2022
+    code: '611'
+    title: Educational Services
+    note: Colleges, technical schools and training providers.
+  sources:
+  - nist-mep
+  - osha-loto
+  - cisa-ics
+  - applied-insight-editorial
+  related:
+  - category:research-and-standards
+  - guidance:workforce-resilience
+  - guidance:security-awareness-physical
+  - threat:phishing-and-social-engineering
+  - safety:hierarchy-of-controls
+  last_verified: 2026-12-19

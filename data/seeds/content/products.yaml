@@ -1,0 +1,2203 @@
+# Manufactured Products and Components Encyclopedia (Critical Manufacturing, CISA Sector 04).
+# Generic, educational descriptions of product categories. No statistics, plant capacities or company facts are stated here.
+# Standards are named, never reproduced. NAICS codes are 2022 NAICS.
+table: products
+items:
+- slug: structural-steel-and-plate
+  name: Structural steel shapes and plate
+  category: Primary Metals
+  naics:
+  - '3311'
+  - '331110'
+  - '331221'
+  summary: Beams, columns, channels, angles and thick steel plate that form the skeletons of buildings, bridges, ships, heavy equipment and energy infrastructure.
+  details:
+    what_it_is: Hot-rolled long products (wide-flange beams, channels, angles, sheet piling) and heavy plate produced by steel mills, either from semi-finished steel cast at the same mill or from purchased slabs and blooms.
+    how_it_is_made:
+    - Steelmaking in a blast furnace and basic oxygen furnace route or in an electric arc furnace
+    - Secondary metallurgy (ladle refining) to adjust chemistry and remove impurities
+    - Continuous casting into blooms, beam blanks or slabs
+    - Reheating and hot rolling through roughing and finishing stands
+    - Controlled cooling, straightening and cutting to length
+    - Testing of mechanical properties and dimensional inspection
+    key_components:
+    - Carbon and low-alloy steel
+    - Microalloying additions such as niobium and vanadium for strength
+    - Mill test reports that document chemistry and properties
+    end_markets:
+    - Commercial and industrial buildings
+    - Bridges and highway structures
+    - Shipbuilding and offshore structures
+    - Heavy machinery frames and booms
+    - Electric transmission towers and wind turbine towers
+    - Rail cars and pressure vessels
+    critical_inputs:
+    - Iron ore or ferrous scrap
+    - Metallurgical coke or electricity for the furnace
+    - Alloying elements such as manganese
+    - Industrial gases such as oxygen and argon
+    - Refractories and graphite electrodes
+    supply_chain_considerations: Heavy plate and large sections are made on specialised mills, so the number of qualified producers for a given size and grade can be limited. Fabricators depend on service centres for inventory, and trade measures such as Section 232 tariffs affect price and sourcing decisions.
+    cybersecurity_considerations: Rolling mills rely on level 1 automation (PLCs and drives) and level 2 process models; protecting these systems and the integrity of mill test data supports both continuity and product traceability. Segmenting mill networks and controlling vendor remote access are common defensive priorities.
+    standards:
+    - ASTM A6/A6M (general requirements for rolled structural steel)
+    - ASTM A36 (carbon structural steel)
+    - ASTM A992 (structural steel shapes)
+    - AISC 360 (Specification for Structural Steel Buildings)
+  sources:
+  - census-naics
+  - ustr-section-232
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:iron-and-steel
+  - BELONGS_TO segment:primary-metals
+  - CLASSIFIED_AS industry:3311
+  - DEPENDS_ON_CATEGORY material:iron-ore
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - DEPENDS_ON_CATEGORY material:metallurgical-coal-and-coke
+  - DEPENDS_ON_CATEGORY material:manganese
+  - USED_IN sector:commercial-facilities
+  - USED_IN sector:transportation-systems
+  - USED_IN sector:energy
+  - facility:integrated-steel-mill
+  - facility:electric-arc-furnace-mill
+  - technology:plc
+  - REGULATED_BY regulation:section-232-steel-aluminum
+  last_verified: &id001 2026-12-19
+- slug: flat-rolled-steel
+  name: Flat-rolled steel (sheet and coil)
+  category: Primary Metals
+  naics:
+  - '3311'
+  - '331110'
+  summary: Thin steel sheet supplied in coils, either hot-rolled, cold-rolled or coated, that is stamped and formed into vehicle bodies, appliances, enclosures and countless other products.
+  details:
+    what_it_is: Steel slabs rolled into long, thin strip and wound into coils. Downstream finishing lines produce cold-rolled, annealed, galvanized (zinc-coated), aluminized or pre-painted sheet with tightly controlled thickness, flatness and surface quality.
+    how_it_is_made:
+    - Steelmaking and continuous casting into slabs
+    - Hot strip mill rolling and coiling
+    - Pickling to remove surface scale
+    - Cold reduction to final thickness
+    - Annealing to restore formability
+    - Hot-dip or electrolytic coating, for example with zinc
+    - Temper rolling, slitting and inspection
+    key_components:
+    - Low-carbon and interstitial-free steels for deep drawing
+    - Advanced high-strength steels for lightweight vehicle structures
+    - Zinc and zinc-alloy coatings for corrosion protection
+    - Organic coatings on pre-painted sheet
+    end_markets:
+    - Automotive body panels and structural parts
+    - Household appliances
+    - HVAC equipment and ductwork
+    - Electrical enclosures
+    - Metal buildings and roofing
+    - Containers and packaging
+    critical_inputs:
+    - Steel slabs from integrated or electric arc furnace mills
+    - Zinc for galvanizing
+    - Process gases and pickling acids
+    - Large and stable electricity and natural gas supply
+    supply_chain_considerations: Automotive and appliance grades must be qualified by each customer, and switching suppliers can require new trials. Coating lines and cold mills are capital intensive, so outages at a single line can tighten supply for specific grades.
+    cybersecurity_considerations: Thickness and flatness control systems, surface inspection cameras and coil tracking link plant-floor automation with order and quality systems. Protecting the integrity of quality records and coil genealogy, and segmenting finishing-line control networks, help prevent both disruption and nonconforming shipments.
+    standards:
+    - ASTM A1011 (hot-rolled carbon steel sheet and strip)
+    - ASTM A1008 (cold-rolled carbon steel sheet)
+    - ASTM A653 (zinc-coated steel sheet by the hot-dip process)
+    - IATF 16949 (automotive quality management, applied by automotive suppliers)
+  sources:
+  - census-naics
+  - ustr-section-232
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:iron-and-steel
+  - CLASSIFIED_AS industry:3311
+  - DEPENDS_ON_CATEGORY material:iron-ore
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - DEPENDS_ON_CATEGORY material:zinc
+  - USED_IN sector:transportation-systems
+  - facility:integrated-steel-mill
+  - facility:electric-arc-furnace-mill
+  - facility:rolling-and-extrusion-mill
+  - technology:machine-vision
+  - technology:mes
+  - REGULATED_BY regulation:section-232-steel-aluminum
+  last_verified: *id001
+- slug: steel-pipe-and-tube
+  name: Steel pipe and tube
+  category: Primary Metals
+  naics:
+  - '3312'
+  - '331210'
+  summary: Welded and seamless steel pipe and tube used to move oil, gas and water, to build structures and to make mechanical parts.
+  details:
+    what_it_is: Hollow steel products made either by forming and welding flat steel (welded pipe) or by piercing and rolling a solid round (seamless pipe), then sized, heat treated, threaded or coated for the intended service.
+    how_it_is_made:
+    - 'Welded route: slitting coil or plate, forming into a tube and joining the seam by electric resistance or submerged arc welding'
+    - 'Seamless route: heating a solid round, piercing and elongating it over a mandrel'
+    - Sizing and straightening
+    - Heat treatment where required
+    - Non-destructive testing of the weld or body and hydrostatic testing
+    - End finishing, threading and protective coating
+    key_components:
+    - Carbon and alloy steel strip, plate or rounds
+    - Weld seams and their inspection records
+    - External corrosion coatings and internal linings
+    - Threaded connections and couplings
+    end_markets:
+    - Oil and gas production (casing and tubing)
+    - Pipelines for oil, gas and refined products
+    - Water and wastewater systems
+    - Building structures and fencing
+    - Mechanical tubing for vehicles and machinery
+    - Boilers and heat exchangers
+    critical_inputs:
+    - Hot-rolled coil, plate or round billets
+    - Welding consumables
+    - Coating materials
+    - Inspection and testing equipment
+    supply_chain_considerations: Demand follows drilling and pipeline construction cycles, which can swing quickly. Some sizes and grades for sour or high-pressure service have few qualified mills, and purchasers often require mill qualification and traceability to the heat of steel.
+    cybersecurity_considerations: Non-destructive testing systems and traceability databases record weld and body inspection results; protecting the integrity and availability of these records is important for pipe used in regulated pipelines and critical services.
+    standards:
+    - API 5L (line pipe)
+    - API 5CT (casing and tubing)
+    - ASTM A53 (welded and seamless steel pipe)
+    - ASTM A106 (seamless carbon steel pipe for high-temperature service)
+  sources:
+  - census-naics
+  - ustr-section-232
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:iron-and-steel
+  - CLASSIFIED_AS industry:3312
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - DEPENDS_ON_CATEGORY material:iron-ore
+  - USED_IN sector:energy
+  - USED_IN sector:water-and-wastewater
+  - facility:rolling-and-extrusion-mill
+  - facility:electric-arc-furnace-mill
+  - technology:quality-management-systems
+  - REGULATED_BY regulation:section-232-steel-aluminum
+  last_verified: *id001
+- slug: aluminum-sheet-and-extrusions
+  name: Aluminum sheet, plate and extrusions
+  category: Primary Metals
+  naics:
+  - '3313'
+  - '331315'
+  - '331318'
+  summary: Flat-rolled aluminum and shaped extruded profiles that provide light weight and corrosion resistance for vehicles, aircraft, packaging, buildings and electrical products.
+  details:
+    what_it_is: 'Wrought aluminum products: sheet, plate and foil produced by rolling, and profiles produced by pushing heated aluminum billets through a shaped die. Alloys and tempers are chosen for strength, formability and corrosion behaviour.'
+    how_it_is_made:
+    - Melting primary aluminum and sorted scrap and adjusting alloy chemistry
+    - Casting rolling ingots or extrusion billets
+    - Hot rolling and cold rolling for sheet and plate, or extrusion through dies for profiles
+    - Solution heat treatment and ageing for heat-treatable alloys
+    - Stretching, cutting, finishing and surface treatment such as anodizing
+    - Inspection and mechanical testing
+    key_components:
+    - Wrought alloys in the major alloy series
+    - Heat treatment tempers that set final properties
+    - Surface finishes and coatings
+    - Extrusion dies (tooling)
+    end_markets:
+    - Aerospace structures (plate and sheet)
+    - Automotive closures, structures and battery enclosures
+    - Beverage cans and food packaging
+    - Building and construction systems such as windows and curtain walls
+    - Electrical bus bars and enclosures
+    - Heat exchangers
+    critical_inputs:
+    - Primary aluminum from smelters
+    - Aluminum scrap
+    - Alloying elements such as magnesium, silicon, copper, manganese and zinc
+    - Electricity and natural gas
+    supply_chain_considerations: Aerospace and automotive grades require customer qualification. Recycled content is important and depends on scrap collection and sorting. Trade measures such as Section 232 tariffs on aluminum influence price and sourcing.
+    cybersecurity_considerations: Rolling mills and extrusion presses use automated controls and recipe management; protecting recipe and heat-treatment data integrity and segmenting plant networks support product quality and continuity.
+    standards:
+    - Aluminum Association alloy and temper designation system
+    - ASTM B209 (aluminum and aluminum-alloy sheet and plate)
+    - ASTM B221 (aluminum and aluminum-alloy extruded products)
+    - SAE AMS aerospace material specifications
+  sources:
+  - census-naics
+  - usgs-mcs
+  - ustr-section-232
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:aluminum
+  - CLASSIFIED_AS industry:3313
+  - DEPENDS_ON_CATEGORY material:bauxite-and-alumina
+  - DEPENDS_ON_CATEGORY material:magnesium
+  - USED_IN sector:transportation-systems
+  - facility:rolling-and-extrusion-mill
+  - facility:aluminum-smelter
+  - technology:mes
+  - REGULATED_BY regulation:section-232-steel-aluminum
+  last_verified: *id001
+- slug: copper-wire-and-cable
+  name: Copper wire, rod and cable
+  category: Primary Metals
+  naics:
+  - '3314'
+  - '331420'
+  - '335929'
+  summary: Drawn copper wire and insulated cable that carry electric power and signals in buildings, grids, vehicles, motors and electronics.
+  details:
+    what_it_is: Copper refined to high purity, cast into rod and drawn into wire of many sizes. Wire is used bare, stranded into conductors, or insulated and jacketed to make building wire, power cable, magnet wire and automotive harness wire.
+    how_it_is_made:
+    - Refining copper to high purity by electrolytic processes
+    - Continuous casting and rolling of copper rod
+    - Wire drawing through successively smaller dies
+    - Annealing to restore ductility
+    - Stranding into conductors
+    - Extruding insulation and jackets or applying enamel coatings (magnet wire)
+    - Electrical and dimensional testing
+    key_components:
+    - High-conductivity copper
+    - Insulation and jacket polymers
+    - Enamel coatings for magnet wire
+    - Shielding and armour layers in power cable
+    end_markets:
+    - Building wiring and construction
+    - Electric utility distribution cable
+    - Motors, generators and transformers (magnet wire)
+    - Vehicle wiring harnesses, especially in electric vehicles
+    - Data centres and telecommunications
+    - Industrial equipment
+    critical_inputs:
+    - Refined copper cathode and recycled copper
+    - Polymer compounds for insulation
+    - Drawing dies and lubricants
+    - Electricity
+    supply_chain_considerations: Demand from electrification (grid expansion, electric vehicles, data centres) competes for the same copper supply. Copper is identified as a critical material for energy in DOE's critical materials assessment. Recycling of copper scrap is an established and important secondary source.
+    cybersecurity_considerations: Wire and cable plants use extrusion and drawing line controls with in-line measurement; maintaining test data integrity and certification records supports product safety listings. Standard OT practices such as asset inventory and network segmentation apply.
+    standards:
+    - ASTM B3 (soft or annealed copper wire)
+    - ASTM B8 (concentric-lay-stranded copper conductors)
+    - UL 83 (thermoplastic-insulated wires and cables)
+    - NFPA 70 National Electrical Code (installation)
+  sources:
+  - census-naics
+  - usgs-mcs
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:nonferrous-metals
+  - CLASSIFIED_AS industry:3314
+  - CLASSIFIED_AS industry:3359
+  - DEPENDS_ON_CATEGORY material:copper
+  - USED_IN sector:energy
+  - USED_IN sector:communications
+  - facility:rolling-and-extrusion-mill
+  - technology:quality-management-systems
+  last_verified: *id001
+- slug: metal-castings
+  name: Metal castings
+  category: Primary Metals
+  naics:
+  - '3315'
+  - '331511'
+  - '331513'
+  - '331523'
+  - '331524'
+  summary: Parts made by pouring molten iron, steel, aluminum or other metals into moulds, from engine blocks and pump housings to turbine components and valve bodies.
+  details:
+    what_it_is: Near-net-shape metal parts produced by foundries. Sand casting, investment casting, die casting and permanent mould casting allow complex internal passages and shapes that would be costly to machine from solid metal.
+    how_it_is_made:
+    - Pattern and tooling design, often with casting simulation software
+    - Mould and core making in sand, ceramic shells or steel dies
+    - Melting and treating the metal in cupola, induction or reverberatory furnaces
+    - Pouring or injecting the metal
+    - Cooling, shake-out and removal of gates and risers
+    - Heat treatment, cleaning and machining
+    - Inspection, including dimensional checks and non-destructive testing
+    key_components:
+    - Gray, ductile and malleable irons
+    - Carbon, alloy and stainless steels
+    - Aluminum, magnesium and zinc die-casting alloys
+    - Copper-base alloys
+    - Sand, binders and ceramic shell materials
+    end_markets:
+    - Engine blocks, cylinder heads and transmission cases
+    - Pump and valve bodies
+    - Agricultural, construction and mining machinery components
+    - Turbine blades and vanes (investment castings)
+    - Water and sewer infrastructure
+    - Railcar couplers and trucks
+    critical_inputs:
+    - Ferrous and nonferrous scrap and ingot
+    - Foundry sand and binders
+    - Alloying elements
+    - Electricity and natural gas
+    - Refractories
+    supply_chain_considerations: Many castings are single-sourced because tooling is owned by one foundry and qualification is lengthy, so a foundry disruption can stop downstream assembly. Foundry capacity and skilled workforce availability are recurring resilience concerns for OEMs.
+    cybersecurity_considerations: Casting simulation files, patterns and part models are valuable intellectual property; protecting CAD/CAE data, controlling access for customers and suppliers, and maintaining backups of process recipes are key defensive practices.
+    standards:
+    - ASTM A48 (gray iron castings)
+    - ASTM A536 (ductile iron castings)
+    - AS9100 (aerospace quality management, applied by aerospace foundries)
+    - IATF 16949 (automotive quality management)
+  sources:
+  - census-naics
+  - osha-silica
+  - osha-combustible-dust
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:foundries
+  - CLASSIFIED_AS industry:3315
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - DEPENDS_ON_CATEGORY material:bauxite-and-alumina
+  - USED_IN sector:water-and-wastewater
+  - facility:ferrous-foundry
+  - facility:nonferrous-foundry
+  - technology:cad-cam-cae
+  - safety:molten-metal-safety
+  - safety:respirable-crystalline-silica
+  last_verified: *id001
+- slug: forgings
+  name: Forgings
+  category: Primary Metals
+  naics:
+  - '332111'
+  - '332112'
+  summary: Metal parts shaped by pressing or hammering heated metal, giving high strength and fatigue resistance for crankshafts, landing gear, turbine discs and flanges.
+  details:
+    what_it_is: Components formed by plastic deformation of metal, usually at high temperature, using open dies, closed (impression) dies or ring rolling. Forging refines the metal's grain structure and is used where parts carry high or cyclic loads. Forging itself is classified in NAICS 332 (fabricated metal products), but forgings are a core input to Critical Manufacturing subsectors.
+    how_it_is_made:
+    - Cutting billet or ingot to the required weight
+    - Heating in furnaces to forging temperature
+    - Shaping with hammers, mechanical or hydraulic presses, or ring rollers
+    - Trimming flash and piercing
+    - Heat treatment such as quenching and tempering
+    - Machining and surface treatment
+    - Ultrasonic and other non-destructive inspection
+    key_components:
+    - Carbon, alloy and stainless steels
+    - Nickel-base superalloys and titanium alloys for aerospace
+    - Forging dies and tooling
+    end_markets:
+    - Aircraft engines and landing gear
+    - Automotive crankshafts, connecting rods and axle parts
+    - Oil and gas valves, flanges and wellhead components
+    - Power generation turbine shafts and rotors
+    - Mining and construction equipment
+    - Rail wheels and axles
+    critical_inputs:
+    - Steel, titanium and nickel alloy billet
+    - Die steels
+    - Natural gas and electricity for heating
+    - Quenchants
+    supply_chain_considerations: Very large presses and open-die capacity for the biggest forgings exist in only a few places, and aerospace forgings require long qualification. Lead times for large rotor and shaft forgings can be long, which affects turbine and generator manufacturing.
+    cybersecurity_considerations: Press controls, furnace controls and heat-treatment records are safety- and quality-relevant; protecting them from unauthorized change and keeping traceable records for each part are core defensive considerations.
+    standards:
+    - ASTM A105 (carbon steel forgings for piping applications)
+    - SAE AMS aerospace material specifications
+    - AS9100 (aerospace quality management)
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:primary-metals
+  - DEPENDS_ON_CATEGORY material:titanium
+  - DEPENDS_ON_CATEGORY material:nickel
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - USED_IN sector:transportation-systems
+  - USED_IN sector:energy
+  - facility:forging-plant
+  - safety:noise-and-hearing-conservation
+  - technology:data-historian
+  last_verified: *id001
+- slug: bearings
+  name: Bearings
+  category: Machinery
+  naics:
+  - '332991'
+  summary: Rolling-element and plain bearings that support rotating shafts and reduce friction in nearly every machine, vehicle and turbine.
+  details:
+    what_it_is: Precision components consisting of rings, rolling elements (balls or rollers), cages and seals that allow shafts to turn smoothly under load. Ball and roller bearing manufacturing is classified in NAICS 332991, yet bearings are an essential input to machinery and transportation equipment.
+    how_it_is_made:
+    - Forging or turning bearing rings from bearing-quality steel
+    - Heat treatment to high hardness
+    - Precision grinding and superfinishing of raceways
+    - Manufacture of balls or rollers to tight tolerances
+    - Cage production and assembly with lubricant and seals
+    - Noise, vibration and dimensional inspection
+    key_components:
+    - High-cleanliness bearing steels
+    - Ceramic rolling elements for some applications
+    - Cages in steel, brass or polymer
+    - Seals and lubricants
+    end_markets:
+    - Electric motors and generators
+    - Vehicle wheels, transmissions and electric drive units
+    - Wind turbine main shafts and gearboxes
+    - Industrial gearboxes, pumps and fans
+    - Aircraft engines
+    - Rail axles
+    critical_inputs:
+    - Bearing-quality steel
+    - Chromium and other alloying elements
+    - Grinding wheels and abrasives
+    - Lubricants
+    supply_chain_considerations: Large-diameter bearings, for example for wind turbines, and aerospace-grade bearings have few qualified suppliers. Counterfeit bearings are a known problem in aftermarket channels, so purchasing from authorised distributors and verifying traceability matter.
+    cybersecurity_considerations: Bearings are increasingly fitted with condition-monitoring sensors that send data to predictive maintenance platforms; securing those sensor connections and the cloud or edge systems that receive them is part of defending connected equipment.
+    standards:
+    - ISO 281 (rolling bearings, dynamic load ratings and rating life)
+    - ABMA standards (American Bearing Manufacturers Association)
+    - ISO 492 (rolling bearings, tolerances)
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:engines-turbines-power-transmission
+  - BELONGS_TO segment:machinery
+  - DEPENDS_ON_CATEGORY material:chromium
+  - DEPENDS_ON_CATEGORY material:ferrous-scrap
+  - technology:predictive-maintenance
+  - technology:iiot-sensors
+  - threat:counterfeit-and-nonconforming-parts
+  - facility:precision-machine-shop
+  last_verified: *id001
+- slug: gears-and-power-transmission
+  name: Gears, gearboxes and power transmission equipment
+  category: Machinery
+  naics:
+  - '3336'
+  - '333612'
+  - '333613'
+  summary: Gears, speed reducers, couplings, clutches and drives that transfer and adapt mechanical power from motors and engines to the machines they turn.
+  details:
+    what_it_is: Mechanical power transmission components that change speed, torque and direction of rotation. They range from small precision gearheads on robots to very large gearboxes in mills, mining equipment and wind turbines.
+    how_it_is_made:
+    - Forging or casting gear blanks and housings
+    - Gear cutting by hobbing, shaping or milling
+    - Carburizing, nitriding or induction hardening
+    - Gear grinding for precision and low noise
+    - Assembly with bearings, shafts and seals
+    - Load, noise and vibration testing
+    key_components:
+    - Case-hardening alloy steels
+    - Bearings and shafts
+    - Housings (cast iron, steel or aluminum)
+    - Lubrication systems and seals
+    end_markets:
+    - Industrial machinery and conveyors
+    - Wind turbines
+    - Mining and construction equipment
+    - Vehicle transmissions and axles
+    - Marine propulsion
+    - Robots and machine tools
+    critical_inputs:
+    - Alloy steel bars and forgings
+    - Castings for housings
+    - Bearings
+    - Heat-treatment capacity
+    supply_chain_considerations: Large gearboxes depend on big forgings, castings and specialised grinding machines with long lead times. Heat-treatment capacity can be a hidden bottleneck shared by many gear makers.
+    cybersecurity_considerations: Gear grinding and cutting machines are CNC controlled; protecting part programs and inspection data, and securing the condition-monitoring systems fitted to gearboxes in service, are the main cyber considerations.
+    standards:
+    - AGMA standards (American Gear Manufacturers Association)
+    - ISO 6336 (calculation of load capacity of spur and helical gears)
+    - IEC 61400-4 (wind turbine gearboxes)
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:engines-turbines-power-transmission
+  - CLASSIFIED_AS industry:3336
+  - DEPENDS_ON_CATEGORY material:chromium
+  - DEPENDS_ON_CATEGORY material:nickel
+  - product:forgings
+  - product:bearings
+  - facility:precision-machine-shop
+  - technology:cnc-controllers
+  - technology:predictive-maintenance
+  last_verified: *id001
+- slug: hydraulic-and-pneumatic-systems
+  name: Hydraulic and pneumatic (fluid power) systems
+  category: Machinery
+  naics:
+  - '333995'
+  - '333996'
+  summary: Pumps, motors, cylinders, valves and hoses that use pressurised oil or air to lift, push and position loads in mobile machinery, factories and aircraft.
+  details:
+    what_it_is: Fluid power systems convert mechanical energy into fluid pressure and back into controlled motion. Hydraulics deliver high force in compact packages; pneumatics provide fast, clean motion for automation.
+    how_it_is_made:
+    - Machining pump and valve bodies, spools and cylinder tubes to tight tolerances
+    - Honing cylinder bores and chrome plating or coating rods
+    - Assembly with seals and fittings in clean conditions
+    - Pressure and leakage testing
+    - Integration of electronic controls and sensors for electro-hydraulic systems
+    key_components:
+    - Hydraulic pumps and motors
+    - Cylinders and actuators
+    - Directional, pressure and flow control valves
+    - Hoses, fittings and filters
+    - Electronic controllers and position sensors
+    end_markets:
+    - Construction, agricultural and mining machinery
+    - Machine tools and presses
+    - Aircraft flight control and landing gear actuation
+    - Factory automation and packaging
+    - Material handling equipment
+    critical_inputs:
+    - Precision-machined steel and castings
+    - Elastomer seals
+    - Hydraulic fluids
+    - Electronic components for proportional and servo valves
+    supply_chain_considerations: Valves and pumps for mobile equipment contain many precision parts from specialised suppliers, and a shortage of a single component can halt machinery assembly. Electronic control units add semiconductor dependence.
+    cybersecurity_considerations: Electro-hydraulic controls run firmware that should be protected against unauthorized modification; vendors are increasingly applying secure-by-design principles, signed firmware and secure update processes.
+    standards:
+    - ISO 4413 (hydraulic fluid power, general rules and safety requirements)
+    - ISO 4414 (pneumatic fluid power, general rules and safety requirements)
+    - ISO 4406 (hydraulic fluid cleanliness code)
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:industrial-and-metalworking-machinery
+  - BELONGS_TO segment:machinery
+  - CLASSIFIED_AS industry:3339
+  - product:construction-equipment
+  - product:agricultural-tractors-and-combines
+  - facility:precision-machine-shop
+  - technology:plc
+  - safety:lockout-tagout
+  last_verified: *id001
+- slug: pumps-and-compressors
+  name: Pumps and compressors
+  category: Machinery
+  naics:
+  - '33391'
+  - '333912'
+  - '333914'
+  summary: Machines that move liquids and compress gases for water systems, oil and gas, chemical plants, power stations, HVAC and factories.
+  details:
+    what_it_is: Centrifugal, positive-displacement and specialty pumps, and centrifugal, reciprocating, screw and other compressors. They are among the most widely used machines in industry and in infrastructure.
+    how_it_is_made:
+    - Casting or fabricating casings
+    - Machining impellers, rotors, pistons and shafts
+    - Balancing rotating assemblies
+    - Assembly with seals, bearings and couplings
+    - Performance and mechanical run testing
+    - Packaging with motors, drives and controls
+    key_components:
+    - Casings and impellers
+    - Mechanical seals
+    - Bearings and couplings
+    - Electric motors or engine drivers
+    - Variable-speed drives and control panels
+    end_markets:
+    - Water and wastewater utilities
+    - Oil and gas production, pipelines and refining
+    - Chemical processing
+    - Power generation
+    - Building HVAC and refrigeration
+    - Manufacturing compressed air systems
+    critical_inputs:
+    - Castings and forgings
+    - Stainless and alloy steels
+    - Bearings and seals
+    - Electric motors
+    supply_chain_considerations: Engineered pumps and large compressors are built to order with long lead times, and critical spares such as rotors and seals may need to be held by users. Casting supply is a common constraint.
+    cybersecurity_considerations: Packaged pumps and compressors increasingly ship with embedded controllers and remote monitoring; users should inventory these connected devices, change default credentials and control vendor remote access.
+    standards:
+    - API 610 (centrifugal pumps for petroleum, petrochemical and natural gas industries)
+    - API 617 (centrifugal compressors)
+    - API 618 (reciprocating compressors)
+    - ASME B73 (chemical process pumps)
+    - Hydraulic Institute standards
+  sources:
+  - census-naics
+  - epa-energy-star-industry
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:machinery
+  - CLASSIFIED_AS industry:3339
+  - product:metal-castings
+  - product:electric-motors
+  - USED_IN sector:water-and-wastewater
+  - USED_IN sector:energy
+  - USED_IN sector:chemical
+  - technology:remote-access-systems
+  - technology:predictive-maintenance
+  last_verified: *id001
+- slug: industrial-valves
+  name: Industrial valves
+  category: Machinery
+  naics:
+  - '332911'
+  - '332912'
+  summary: Gate, globe, ball, butterfly, check and control valves that start, stop and regulate flow in pipelines, plants and utilities.
+  details:
+    what_it_is: Mechanical devices that control the flow of liquids and gases. Valve manufacturing is classified in NAICS 3329 (fabricated metal products), but valves are tightly integrated with machinery and are essential to every process industry and utility.
+    how_it_is_made:
+    - Casting or forging valve bodies
+    - Machining seats, discs, balls and stems
+    - Applying hard-facing or coatings
+    - Assembly with packing, seals and actuators
+    - Shell and seat pressure testing
+    - Calibration of control valves with positioners
+    key_components:
+    - Valve bodies and trims
+    - Seats and seals
+    - Manual operators or electric, pneumatic and hydraulic actuators
+    - Smart positioners on control valves
+    end_markets:
+    - Oil and gas pipelines and production
+    - Chemical and refining plants
+    - Power generation
+    - Water and wastewater
+    - Industrial process plants
+    critical_inputs:
+    - Steel and alloy castings and forgings
+    - Elastomers and polymer seats
+    - Actuators and electronic positioners
+    supply_chain_considerations: Valve bodies depend on foundries and forge shops, and specialty alloys for corrosive service have long lead times. Counterfeit or nonconforming valves in the supply chain are a known quality concern addressed through inspection and supplier controls.
+    cybersecurity_considerations: Smart positioners and actuators communicate over industrial networks; protecting configuration settings and limiting who can change them helps prevent unauthorized control changes.
+    standards:
+    - API 6D (pipeline valves)
+    - API 600 (steel gate valves)
+    - ASME B16.34 (valves, flanged, threaded and welding end)
+    - API 598 (valve inspection and testing)
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:machinery
+  - product:metal-castings
+  - product:forgings
+  - USED_IN sector:energy
+  - USED_IN sector:chemical
+  - USED_IN sector:water-and-wastewater
+  - threat:counterfeit-and-nonconforming-parts
+  - technology:industrial-networks
+  last_verified: *id001
+- slug: cnc-machine-tools
+  name: CNC machine tools
+  category: Machinery
+  naics:
+  - '3335'
+  - '333517'
+  summary: 'Computer-controlled lathes, mills, machining centres, grinders and other machines that cut and shape metal parts precisely: the machines that make other machines.'
+  details:
+    what_it_is: Machine tools remove or form material under numerical control. Their accuracy and capability set the limits for producing engines, aircraft parts, moulds, medical devices and almost every precision component.
+    how_it_is_made:
+    - Casting and machining the machine base and structure
+    - Manufacturing precision spindles, ball screws and linear guides
+    - Assembling axes, tool changers and coolant systems
+    - Integrating the CNC controller, servo drives and software
+    - Geometric accuracy calibration and test cuts
+    - Installation and commissioning at the user site
+    key_components:
+    - Machine structure (often cast iron or polymer concrete)
+    - Spindle and spindle motor
+    - Ball screws, linear guides and encoders
+    - CNC controller and servo drives
+    - Tool changer and workholding
+    - Enclosure and machine safety system
+    end_markets:
+    - Aerospace and defense part production
+    - Automotive powertrain and tooling
+    - Medical devices
+    - Energy equipment
+    - Mould and die making
+    - Job shops serving many industries
+    critical_inputs:
+    - Castings and precision bearings
+    - CNC controllers and servo systems
+    - Precision measurement equipment
+    - Skilled machinists and programmers
+    supply_chain_considerations: Controllers, high-precision spindles and some components come from a limited number of global suppliers. Certain machine tools are subject to export controls because of their capability. Lead times for advanced five-axis machines can be long.
+    cybersecurity_considerations: CNC machines are networked to receive part programs and send production data. Defensive practices include segmenting machine networks, controlling program transfers, managing controller software updates, protecting part programs as intellectual property, and supporting legacy controllers that cannot be patched.
+    standards:
+    - ISO 230 series (test code for machine tools)
+    - ISO 6983 (numerical control program format)
+    - ISO 16090 series (machine tool safety, machining centres and milling machines)
+    - MTConnect (machine tool data standard)
+  sources:
+  - census-naics
+  - bis-ear
+  - nist-mep
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:industrial-and-metalworking-machinery
+  - CLASSIFIED_AS industry:3335
+  - technology:cnc-controllers
+  - technology:cad-cam-cae
+  - facility:precision-machine-shop
+  - threat:legacy-and-unsupported-systems
+  - threat:intellectual-property-theft
+  - REGULATED_BY regulation:ear-export-administration-regulations
+  - safety:machine-guarding
+  last_verified: *id001
+- slug: industrial-robots
+  name: Industrial robots and collaborative robots
+  category: Machinery
+  naics:
+  - '333998'
+  summary: Programmable manipulator arms that weld, paint, assemble, handle and inspect parts, including collaborative robots designed to work near people.
+  details:
+    what_it_is: Multi-axis robot arms with controllers, teach pendants and end-of-arm tooling. Industrial robots run in guarded cells; collaborative robots use power and force limiting and other safety functions so that people can share their workspace under a risk assessment.
+    how_it_is_made:
+    - Casting or machining arm links
+    - Manufacturing precision reducers (gear units) and servo motors
+    - Assembling joints, wiring and encoders
+    - Integrating the robot controller, safety functions and teach pendant
+    - Calibration and performance testing
+    - System integration with tooling, vision and guarding by an integrator
+    key_components:
+    - Robot arm with servo motors and precision reducers
+    - Controller and teach pendant
+    - Safety controller and safety functions
+    - End-of-arm tooling such as grippers, welding torches or spray guns
+    - Vision and force sensors
+    end_markets:
+    - Automotive body and paint shops
+    - Electronics assembly
+    - Metal fabrication and welding
+    - Packaging and palletizing
+    - Machine tending
+    - Warehousing and logistics
+    critical_inputs:
+    - Precision reducers and servo motors
+    - Semiconductors for controllers
+    - Rare earth permanent magnets in motors
+    - Integration and programming expertise
+    supply_chain_considerations: Precision reducers, servo motors and controllers are produced by a relatively small number of specialised suppliers. Rare earth magnets in servo motors link robots to critical mineral supply chains.
+    cybersecurity_considerations: Robot controllers accept programs and connections over industrial networks; defensive practices include restricting network access to controllers, managing program changes, protecting safety configuration from unauthorized change and controlling integrator remote access.
+    standards:
+    - ISO 10218-1 and ISO 10218-2 (safety of industrial robots and robot systems)
+    - ISO/TS 15066 (collaborative robots)
+    - ANSI/A3 R15.06 (US adoption of industrial robot safety requirements)
+  sources:
+  - census-naics
+  - osha-robotics
+  - ansi-ria-r15-06
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:industrial-and-metalworking-machinery
+  - CLASSIFIED_AS industry:3339
+  - DEPENDS_ON_CATEGORY material:rare-earth-elements
+  - technology:industrial-robots-and-cobots
+  - technology:machine-vision
+  - safety:industrial-robot-safety
+  - REGULATED_BY regulation:ansi-ria-r15-06
+  - facility:vehicle-assembly-plant
+  - product:semiconductors-in-manufacturing
+  last_verified: *id001
+- slug: agricultural-tractors-and-combines
+  name: Agricultural tractors, combines and implements
+  category: Machinery
+  naics:
+  - '3331'
+  - '333111'
+  summary: Tractors, combines, planters, sprayers and other farm machinery that make modern crop production possible.
+  details:
+    what_it_is: Self-propelled and towed machines for tillage, planting, crop care and harvest. Modern machines combine heavy mechanical systems with engines or electric drives, hydraulics, precision guidance, telematics and onboard computers.
+    how_it_is_made:
+    - Fabricating frames, cabs and implement structures from steel
+    - Machining and assembling engines, transmissions and axles
+    - Painting and corrosion protection
+    - Final assembly with hydraulics, electronics and cabs
+    - Installation and testing of guidance and control software
+    - Field and end-of-line testing
+    key_components:
+    - Diesel engines or alternative powertrains
+    - Transmissions, axles and hydraulics
+    - Cab, displays and electronic control units
+    - GNSS guidance receivers and telematics modules
+    - Implement controllers and sensors
+    end_markets:
+    - Row-crop and livestock farms
+    - Custom harvesting operators
+    - Specialty crop production
+    - Landscaping and municipal operations
+    critical_inputs:
+    - Steel plate and castings
+    - Engines and powertrain components
+    - Hydraulic components
+    - Semiconductors and electronic modules
+    - Tyres
+    supply_chain_considerations: Demand is seasonal, so a component shortage at the wrong time can mean machines miss a planting or harvest window. Electronics and hydraulic component supply have been recurring constraints, and dealer networks hold critical service parts.
+    cybersecurity_considerations: Connected machines use telematics, cloud data platforms and software updates. Defensive considerations include secure update mechanisms, protecting dealer and service tools, safeguarding farm operational data and planning for manual operation if connectivity or software services are unavailable.
+    standards:
+    - ISO 11783 (ISOBUS, tractor and implement communication)
+    - ISO 25119 (functional safety of control systems in agricultural machinery)
+    - ASABE standards (American Society of Agricultural and Biological Engineers)
+    - OECD tractor test codes
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:agricultural-construction-mining-machinery
+  - CLASSIFIED_AS industry:3331
+  - USED_IN sector:food-and-agriculture
+  - product:reciprocating-engines
+  - product:hydraulic-and-pneumatic-systems
+  - product:semiconductors-in-manufacturing
+  - facility:heavy-equipment-assembly-plant
+  - technology:iiot-sensors
+  - threat:software-supply-chain-compromise
+  last_verified: *id001
+- slug: construction-equipment
+  name: Construction equipment
+  category: Machinery
+  naics:
+  - '3331'
+  - '333120'
+  summary: Excavators, loaders, dozers, cranes, graders and compactors that build roads, buildings, pipelines and energy projects.
+  details:
+    what_it_is: Heavy mobile machines for earthmoving, lifting, paving and demolition. Like farm equipment, they combine large steel structures, engines, hydraulics and increasingly sophisticated electronics, telematics and operator-assist systems.
+    how_it_is_made:
+    - Cutting, welding and machining large structures such as booms, frames and buckets
+    - Painting
+    - Assembling engines, hydraulics, undercarriages and cabs
+    - Installing electronics, displays and telematics
+    - Functional and operational testing
+    key_components:
+    - Booms, arms and frames
+    - Engines or electric powertrains
+    - Hydraulic pumps, valves and cylinders
+    - Undercarriages and tyres
+    - Electronic control units, telematics and machine guidance systems
+    end_markets:
+    - Highway and bridge construction
+    - Commercial and residential building
+    - Utility and pipeline construction
+    - Disaster response and debris removal
+    - Quarrying
+    critical_inputs:
+    - Steel plate and structural sections
+    - Castings and forgings
+    - Engines
+    - Hydraulic components
+    - Semiconductors
+    supply_chain_considerations: Large castings, hydraulic components and engines are common bottlenecks. Equipment fleets are critical during emergency response, so availability of parts and service matters beyond construction itself.
+    cybersecurity_considerations: Telematics and machine control systems connect equipment to fleet management platforms and site design data. Securing those connections, protecting update channels and keeping manual operation capability are key defensive considerations.
+    standards:
+    - ISO 20474 series (earth-moving machinery, safety)
+    - ISO 6165 (earth-moving machinery, basic types)
+    - ISO 15143 (earth-moving machinery, worksite data exchange)
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:agricultural-construction-mining-machinery
+  - CLASSIFIED_AS industry:3331
+  - USED_IN sector:transportation-systems
+  - USED_IN sector:emergency-services
+  - DEPENDS_ON_CATEGORY material:iron-ore
+  - product:structural-steel-and-plate
+  - product:hydraulic-and-pneumatic-systems
+  - facility:heavy-equipment-assembly-plant
+  - safety:cranes-and-rigging
+  last_verified: *id001
+- slug: mining-equipment
+  name: Mining machinery and equipment
+  category: Machinery
+  naics:
+  - '3331'
+  - '333131'
+  summary: Drills, haul trucks, loaders, continuous miners, crushers and mills used to extract and process the minerals that every other industry depends on.
+  details:
+    what_it_is: Surface and underground mining machines and mineral processing equipment. Many are very large, built in low volumes and increasingly automated or remotely operated.
+    how_it_is_made:
+    - Fabricating heavy structures and wear-resistant components
+    - Machining large gears, shafts and housings
+    - Assembling powertrains, hydraulics and electrical systems
+    - Integrating automation, guidance and remote operation systems
+    - Testing and shipment, often in modules for assembly at the mine
+    key_components:
+    - Heavy structures and wear liners
+    - Diesel, electric or battery powertrains
+    - Large gearboxes and hydraulics
+    - Automation, collision avoidance and remote operation systems
+    - Electrical systems approved for hazardous locations where required
+    end_markets:
+    - Metal and industrial mineral mines
+    - Coal mines
+    - Aggregates and quarries
+    - Mineral processing plants
+    critical_inputs:
+    - Steel plate and wear-resistant steels
+    - Large castings, forgings and gears
+    - Engines and electric drives
+    - Electronics
+    supply_chain_considerations: Machines are often custom configured with long lead times, and mines hold critical spares because unplanned downtime is costly. Mining equipment underpins the supply of critical minerals for the rest of the economy.
+    cybersecurity_considerations: Autonomous haulage and remote operation centres make cybersecurity a safety issue. Practices include network segmentation, strong authentication for remote operation, secure wireless networks and tested fallback to safe states when communications are lost.
+    standards:
+    - MSHA approval and certification requirements under 30 CFR (for equipment used in mines)
+    - ISO 19296 (mining, mobile machines working underground, machine safety)
+  sources:
+  - census-naics
+  - usgs-nmic
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:agricultural-construction-mining-machinery
+  - CLASSIFIED_AS industry:3331
+  - SUPPLIES_CATEGORY material:iron-ore
+  - SUPPLIES_CATEGORY material:copper
+  - product:gears-and-power-transmission
+  - facility:heavy-equipment-assembly-plant
+  - technology:autonomous-mobile-robots
+  - technology:remote-access-systems
+  - category:raw-material-suppliers
+  last_verified: *id001
+- slug: hvac-equipment
+  name: HVAC and commercial refrigeration equipment
+  category: Machinery
+  naics:
+  - '3334'
+  - '333415'
+  summary: Heating, ventilation, air-conditioning and refrigeration equipment that keeps buildings habitable, data centres cool, food safe and hospitals operating.
+  details:
+    what_it_is: Furnaces, heat pumps, air conditioners, chillers, rooftop units, air handlers, fans and commercial refrigeration systems. Equipment ranges from residential units to large engineered chillers for campuses and data centres.
+    how_it_is_made:
+    - Forming sheet metal cabinets and coils
+    - Manufacturing heat exchangers by brazing copper or aluminum tubes and fins
+    - Assembling compressors, fans, motors and controls
+    - Charging with refrigerant and leak testing
+    - Run testing and quality inspection
+    key_components:
+    - Compressors
+    - Heat exchanger coils
+    - Fans and electric motors
+    - Refrigerant circuits and valves
+    - Electronic controls and building automation interfaces
+    end_markets:
+    - Residential and commercial buildings
+    - Data centres
+    - Hospitals and laboratories
+    - Food retail, cold storage and processing
+    - Industrial process cooling
+    critical_inputs:
+    - Copper and aluminum tube and fin stock
+    - Sheet steel
+    - Compressors and motors
+    - Refrigerants
+    - Electronic controls
+    supply_chain_considerations: The transition to lower-global-warming-potential refrigerants and changing efficiency standards drive product redesign. Compressors, motors and electronic controls are common supply constraints, and demand peaks seasonally.
+    cybersecurity_considerations: Connected HVAC equipment and building automation systems are frequently internet-reachable; defensive practices include removing default credentials, segmenting building systems from business networks and securing remote service access.
+    standards:
+    - ASHRAE 90.1 (energy standard for buildings)
+    - ASHRAE 15 (safety standard for refrigeration systems)
+    - AHRI performance rating standards
+    - UL 60335-2-40 (heat pumps, air-conditioners and dehumidifiers)
+    - DOE appliance and equipment efficiency standards
+  sources:
+  - census-naics
+  - epa-energy-star-industry
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:machinery
+  - CLASSIFIED_AS industry:3334
+  - DEPENDS_ON_CATEGORY material:copper
+  - DEPENDS_ON_CATEGORY material:bauxite-and-alumina
+  - USED_IN sector:commercial-facilities
+  - USED_IN sector:healthcare-and-public-health
+  - USED_IN sector:information-technology
+  - technology:building-and-energy-management
+  - product:electric-motors
+  last_verified: *id001
+- slug: gas-turbines
+  name: Gas turbines
+  category: Machinery
+  naics:
+  - '3336'
+  - '333611'
+  summary: Combustion turbines that generate electricity, drive pipeline compressors and, in aviation form, power aircraft.
+  details:
+    what_it_is: Industrial and aeroderivative gas turbines that burn natural gas or liquid fuel to spin a turbine connected to a generator or compressor. In combined-cycle plants their exhaust heat raises steam for an additional steam turbine.
+    how_it_is_made:
+    - Forging and machining rotor discs and shafts
+    - Investment casting and coating of hot-section blades and vanes in superalloys
+    - Fabricating combustors and casings
+    - Precision assembly and balancing of the rotor
+    - Factory testing
+    - Packaging with generator, controls and auxiliaries
+    key_components:
+    - Compressor section
+    - Combustion system
+    - Turbine hot section with cooled, coated blades
+    - Rotor and bearings
+    - Control system and protection
+    - Fuel and lubrication systems
+    end_markets:
+    - Electric power generation, including peaking and combined-cycle plants
+    - Pipeline compression
+    - Oil and gas production
+    - Industrial combined heat and power
+    - Marine propulsion
+    critical_inputs:
+    - Nickel-base superalloys
+    - Thermal barrier coatings
+    - Large forgings and castings
+    - Precision bearings
+    - Control electronics
+    supply_chain_considerations: Hot-section castings and large forgings come from a small number of qualified suppliers, and manufacturing slots can be committed well in advance. Long-term service agreements and spare parts availability are central to plant reliability.
+    cybersecurity_considerations: Turbine control and protection systems are safety-critical; defensive practices include strict separation of control networks, controlled OEM remote monitoring connections, protection of control logic from unauthorized change and offline configuration backups.
+    standards:
+    - API 616 (gas turbines for petroleum, chemical and gas industry services)
+    - ISO 3977 series (gas turbines, procurement)
+    - ASME PTC 22 (performance test code on gas turbines)
+  sources:
+  - census-naics
+  - eia
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:engines-turbines-power-transmission
+  - CLASSIFIED_AS industry:3336
+  - DEPENDS_ON_CATEGORY material:nickel
+  - DEPENDS_ON_CATEGORY material:cobalt
+  - USED_IN sector:energy
+  - product:generators
+  - product:forgings
+  - product:metal-castings
+  - facility:engine-and-turbine-plant
+  - technology:distributed-control-system
+  last_verified: *id001
+- slug: steam-turbines
+  name: Steam turbines
+  category: Machinery
+  naics:
+  - '3336'
+  - '333611'
+  summary: Turbines driven by high-pressure steam that generate electricity in nuclear, coal, biomass, geothermal, solar thermal and combined-cycle plants and drive large industrial machines.
+  details:
+    what_it_is: Rotating machines in which steam expands through stages of blades to turn a shaft. Sizes range from small industrial drive turbines to very large utility units coupled to generators.
+    how_it_is_made:
+    - Forging and machining very large rotors
+    - Manufacturing blades by forging or machining
+    - Fabricating casings and diaphragms
+    - Rotor assembly, balancing and overspeed testing
+    - Site erection and alignment
+    key_components:
+    - High-, intermediate- and low-pressure sections
+    - Rotor and blades
+    - Casings, valves and seals
+    - Governor and protection systems
+    end_markets:
+    - Nuclear and fossil power plants
+    - Combined-cycle plants
+    - Industrial cogeneration
+    - Mechanical drives for compressors and pumps
+    - Marine propulsion
+    critical_inputs:
+    - Large alloy steel forgings
+    - Blade alloys
+    - Precision machining capacity
+    - Control systems
+    supply_chain_considerations: Very large rotor forgings are produced by few facilities worldwide, which lengthens lead times for new units and major replacements. Plants often keep spare components for critical units.
+    cybersecurity_considerations: Turbine governors and protection systems require strong change control, network separation and secure vendor access, consistent with power-sector and OT security guidance.
+    standards:
+    - API 611 (general-purpose steam turbines)
+    - API 612 (special-purpose steam turbines)
+    - ASME PTC 6 (steam turbine performance test code)
+  sources:
+  - census-naics
+  - eia
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:engines-turbines-power-transmission
+  - CLASSIFIED_AS industry:3336
+  - USED_IN sector:energy
+  - USED_IN sector:nuclear
+  - product:forgings
+  - product:generators
+  - facility:engine-and-turbine-plant
+  - guidance:long-lead-time-equipment-spares
+  last_verified: *id001
+- slug: wind-turbines
+  name: Wind turbines
+  category: Machinery
+  naics:
+  - '3336'
+  - '333611'
+  summary: Towers, nacelles and blades that convert wind energy into electricity, on land and offshore.
+  details:
+    what_it_is: Horizontal-axis turbines with a rotor of composite blades, a nacelle containing a gearbox or direct-drive generator, power electronics and controls, all mounted on a steel tower.
+    how_it_is_made:
+    - Moulding composite blades from glass or carbon fiber and resin
+    - Fabricating steel tower sections
+    - Assembling nacelles with main shaft, bearings, gearbox or direct-drive generator and converters
+    - Installing turbine controllers and SCADA interfaces
+    - Transport and erection at the project site
+    - Commissioning and grid connection
+    key_components:
+    - Blades and hub
+    - Main bearing, gearbox or direct-drive generator
+    - Power converter and transformer
+    - Pitch and yaw systems
+    - Turbine controller and SCADA connection
+    - Steel tower and foundation
+    end_markets:
+    - Utility-scale wind farms
+    - Offshore wind projects
+    - Distributed and community wind
+    critical_inputs:
+    - Glass and carbon fiber composites and resins
+    - Steel plate for towers
+    - Large bearings and castings
+    - Rare earth permanent magnets in some generator designs
+    - Copper and electrical steel
+    supply_chain_considerations: Blades and towers are large and costly to transport, which favours production near projects. Rare earth magnets, large bearings and castings are recognised supply constraints. Installation vessels and ports matter for offshore projects.
+    cybersecurity_considerations: Wind farms are monitored and controlled remotely through SCADA. Defensive considerations include securing remote access for OEMs and operators, segmenting turbine networks and protecting controller firmware.
+    standards:
+    - IEC 61400 series (wind energy generation systems)
+    - IEC 61400-25 (communications for monitoring and control of wind power plants)
+  sources:
+  - census-naics
+  - eia
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:engines-turbines-power-transmission
+  - CLASSIFIED_AS industry:3336
+  - DEPENDS_ON_CATEGORY material:rare-earth-elements
+  - DEPENDS_ON_CATEGORY material:carbon-fiber-composites
+  - DEPENDS_ON_CATEGORY material:electrical-steel
+  - USED_IN sector:energy
+  - product:bearings
+  - product:gears-and-power-transmission
+  - technology:scada
+  - facility:engine-and-turbine-plant
+  last_verified: *id001
+- slug: reciprocating-engines
+  name: Reciprocating engines
+  category: Machinery
+  naics:
+  - '3336'
+  - '333618'
+  - '336310'
+  summary: Diesel, natural gas and gasoline piston engines that power trucks, farm and construction machines, standby generators, locomotives, ships and pumps.
+  details:
+    what_it_is: Internal combustion engines that convert fuel energy into rotation through pistons and a crankshaft. Industrial and off-road engines are classified in NAICS 333618, while automotive engines fall in NAICS 3363.
+    how_it_is_made:
+    - Casting engine blocks and cylinder heads
+    - Forging crankshafts and connecting rods
+    - Precision machining of bores, crankshafts and camshafts
+    - Assembly with fuel injection, turbochargers and aftertreatment
+    - Engine control unit programming
+    - Hot testing on dynamometers
+    key_components:
+    - Block, head and crankshaft
+    - Fuel injection system
+    - Turbocharger
+    - Exhaust aftertreatment
+    - Engine control unit and sensors
+    end_markets:
+    - Heavy trucks and buses
+    - Agricultural, construction and mining equipment
+    - Standby and prime power generator sets
+    - Locomotives and marine vessels
+    - Oil and gas field equipment
+    critical_inputs:
+    - Iron and aluminum castings
+    - Forgings
+    - Precision fuel system components
+    - Platinum group metals for aftertreatment catalysts
+    - Semiconductors for engine controls
+    supply_chain_considerations: Castings, forgings, fuel systems and aftertreatment components are typical bottlenecks. Emission regulations drive redesign and certification cycles.
+    cybersecurity_considerations: Engine control units run calibrations and firmware; protecting the integrity of software and calibrations and securing service tools help prevent unauthorized modification and emissions tampering.
+    standards:
+    - ISO 8528 (reciprocating internal combustion engine driven generating sets)
+    - ISO 3046 (reciprocating internal combustion engines, performance)
+    - SAE J1939 (heavy-vehicle communication network)
+    - EPA engine emission standards
+  sources:
+  - census-naics
+  - sae
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:engines-turbines-power-transmission
+  - CLASSIFIED_AS industry:3336
+  - CLASSIFIED_AS industry:3363
+  - DEPENDS_ON_CATEGORY material:platinum-group-metals
+  - product:metal-castings
+  - product:forgings
+  - product:heavy-trucks
+  - facility:engine-and-turbine-plant
+  - USED_IN sector:emergency-services
+  last_verified: *id001
+- slug: electric-motors
+  name: Electric motors
+  category: Electrical Equipment, Appliance and Component
+  naics:
+  - '3353'
+  - '335312'
+  summary: Induction, permanent-magnet and other motors that turn electricity into motion for pumps, fans, compressors, conveyors, vehicles and appliances.
+  details:
+    what_it_is: Electromechanical machines made of a stator (laminated electrical steel and copper windings) and a rotor. Motors are among the largest users of electricity in industry, and their efficiency matters for energy costs.
+    how_it_is_made:
+    - Stamping laminations from electrical steel and stacking them into cores
+    - Winding copper or aluminum coils and inserting them
+    - Varnish impregnation
+    - Rotor manufacture (die-cast aluminum or copper cage, or permanent magnet assembly)
+    - Machining housings and shafts and fitting bearings
+    - Electrical testing and balancing
+    key_components:
+    - Stator core and windings
+    - Rotor with cage or permanent magnets
+    - Bearings and shaft
+    - Housing and cooling fan
+    - Encoders or sensors on servo motors
+    end_markets:
+    - Industrial pumps, fans and compressors
+    - HVAC equipment and appliances
+    - Electric vehicles
+    - Robotics and machine tools
+    - Commercial and municipal equipment
+    critical_inputs:
+    - Electrical steel
+    - Copper magnet wire
+    - Rare earth permanent magnets for high-efficiency and traction motors
+    - Bearings
+    - Insulation systems
+    supply_chain_considerations: Electrical steel, magnet wire and rare earth magnets are shared bottlenecks across motors, transformers and EVs. Large and custom motors can have long lead times.
+    cybersecurity_considerations: Motors are increasingly paired with variable-frequency drives and condition monitoring that sit on industrial networks; drives and monitoring devices should be inventoried, configured securely and segmented.
+    standards:
+    - NEMA MG 1 (motors and generators)
+    - IEC 60034 series (rotating electrical machines)
+    - DOE electric motor energy conservation standards
+  sources:
+  - census-naics
+  - doe-amo
+  - doe-critical-materials
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:electrical-equipment
+  - CLASSIFIED_AS industry:3353
+  - DEPENDS_ON_CATEGORY material:electrical-steel
+  - DEPENDS_ON_CATEGORY material:copper
+  - DEPENDS_ON_CATEGORY material:rare-earth-elements
+  - product:bearings
+  - facility:motor-and-generator-plant
+  - technology:predictive-maintenance
+  last_verified: *id001
+- slug: generators
+  name: Electric generators
+  category: Electrical Equipment, Appliance and Component
+  naics:
+  - '3353'
+  - '335312'
+  - '333611'
+  summary: Machines that convert mechanical rotation into electricity, from large utility generators coupled to turbines to standby generator sets for hospitals and data centres.
+  details:
+    what_it_is: Synchronous and induction generators of many sizes. Large generators are coupled to steam, gas, hydro or wind turbines; packaged generator sets combine a generator with a reciprocating engine to supply standby or prime power.
+    how_it_is_made:
+    - Manufacturing stator cores from electrical steel and installing insulated windings
+    - Manufacturing rotors with field windings or permanent magnets
+    - Fitting cooling systems (air, hydrogen or water) for large units
+    - Assembly with exciters, bearings and protection
+    - Electrical testing
+    - For generator sets, packaging with engine, controls and enclosure
+    key_components:
+    - Stator and rotor
+    - Excitation system
+    - Cooling system
+    - Bearings
+    - Protection relays and voltage regulators
+    - Generator controls and paralleling switchgear for gensets
+    end_markets:
+    - Utility and independent power plants
+    - Hospitals, data centres and emergency facilities (standby generator sets)
+    - Industrial cogeneration
+    - Marine and rail propulsion
+    - Wind turbines
+    critical_inputs:
+    - Electrical steel
+    - Copper
+    - Insulation systems
+    - Large forgings for big rotors
+    - Engines for generator sets
+    supply_chain_considerations: Large generators depend on big forgings and specialised winding capacity, and demand for standby power from data centres has added pressure. Keeping spare parts for critical units is a common resilience practice.
+    cybersecurity_considerations: Generator controls, voltage regulators and paralleling systems are networked and should be protected from unauthorized changes; remote monitoring of standby generators should use secure, controlled connections.
+    standards:
+    - IEEE C50.12 and C50.13 (synchronous generators)
+    - IEC 60034 series (rotating electrical machines)
+    - NFPA 110 (emergency and standby power systems)
+    - ISO 8528 (engine-driven generating sets)
+  sources:
+  - census-naics
+  - eia
+  - nfpa
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:electrical-equipment
+  - CLASSIFIED_AS industry:3353
+  - DEPENDS_ON_CATEGORY material:electrical-steel
+  - DEPENDS_ON_CATEGORY material:copper
+  - USED_IN sector:energy
+  - USED_IN sector:healthcare-and-public-health
+  - product:reciprocating-engines
+  - product:gas-turbines
+  - facility:motor-and-generator-plant
+  - guidance:energy-resilience
+  last_verified: *id001
+- slug: power-transformers
+  name: Power and distribution transformers
+  category: Electrical Equipment, Appliance and Component
+  naics:
+  - '3353'
+  - '335311'
+  summary: Transformers that step voltage up and down so electricity can travel from power plants across the grid to homes, factories and data centres.
+  details:
+    what_it_is: Static electrical equipment made of a laminated electrical steel core and copper or aluminum windings, typically immersed in insulating oil. Large power transformers are custom engineered for each substation; distribution transformers are produced in high volume.
+    how_it_is_made:
+    - Cutting and stacking grain-oriented electrical steel into the core
+    - Winding and insulating copper or aluminum coils
+    - Assembling core and coils and drying the active part
+    - Installing in a tank with bushings, tap changers and cooling
+    - Filling with insulating fluid
+    - Factory acceptance testing, including electrical tests
+    - Transport and site assembly for large units
+    key_components:
+    - Electrical steel core
+    - Copper or aluminum windings
+    - Insulating paper, pressboard and fluid
+    - Bushings and tap changers
+    - Cooling equipment
+    - Monitoring sensors
+    end_markets:
+    - Electric transmission and distribution utilities
+    - Renewable and conventional generation interconnections
+    - Industrial facilities
+    - Data centres
+    - Rail electrification
+    critical_inputs:
+    - Grain-oriented electrical steel
+    - Copper or aluminum conductor
+    - Insulating materials and fluids
+    - Bushings and tap changers
+    - Heavy transport capacity
+    supply_chain_considerations: Large power transformers have long lead times, are custom built and are difficult to transport, and grain-oriented electrical steel has limited sources. These factors make spare transformer strategies and equipment-sharing programmes important for grid resilience.
+    cybersecurity_considerations: Modern transformers include online monitoring and digital tap-changer controls; securing these devices and the substation networks they connect to is part of grid OT security. In the factory, protecting design data and test records matters.
+    standards:
+    - IEEE C57 series (power and distribution transformers)
+    - IEC 60076 series (power transformers)
+    - DOE distribution transformer energy conservation standards
+  sources:
+  - census-naics
+  - doe-critical-materials
+  - eia
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:grid-electrical-equipment
+  - BELONGS_TO segment:electrical-equipment
+  - CLASSIFIED_AS industry:3353
+  - DEPENDS_ON_CATEGORY material:electrical-steel
+  - DEPENDS_ON_CATEGORY material:copper
+  - USED_IN sector:energy
+  - facility:transformer-and-switchgear-plant
+  - guidance:long-lead-time-equipment-spares
+  last_verified: *id001
+- slug: switchgear-and-circuit-breakers
+  name: Switchgear, circuit breakers and relays
+  category: Electrical Equipment, Appliance and Component
+  naics:
+  - '3353'
+  - '335313'
+  - '335314'
+  summary: Switchgear, breakers, protective relays and industrial controls that safely switch and protect electrical circuits in grids, buildings and factories.
+  details:
+    what_it_is: Assemblies that open and close circuits under normal and fault conditions and isolate equipment for maintenance. Protective relays detect faults and signal breakers to trip; industrial controls start, stop and protect motors.
+    how_it_is_made:
+    - Fabricating enclosures and bus bars
+    - Manufacturing breaker mechanisms and interrupters (vacuum, gas-insulated or air)
+    - Assembling protective relays and electronic trip units
+    - Wiring and integrating control and communication devices
+    - Dielectric, mechanical and functional testing
+    key_components:
+    - Circuit breakers and interrupters
+    - Bus bars
+    - Protective relays and trip units
+    - Instrument transformers
+    - Communication and control modules
+    - Enclosures
+    end_markets:
+    - Electric utility substations
+    - Commercial and industrial buildings
+    - Data centres
+    - Factories and process plants
+    - Renewable energy and storage projects
+    critical_inputs:
+    - Copper and aluminum
+    - Steel enclosures
+    - Electronic components and semiconductors
+    - Insulating materials and gases
+    supply_chain_considerations: Grid modernisation, data centres and electrification have raised demand, and medium- and high-voltage equipment can have long lead times. Electronic relays and trip units depend on semiconductor supply.
+    cybersecurity_considerations: Digital protective relays and intelligent electronic devices are programmable and networked; defensive practices include strong access control for relay settings, segmentation of substation networks, secure engineering access and change management. These devices directly affect electrical safety.
+    standards:
+    - IEEE C37 series (switchgear and protective relays)
+    - IEC 62271 series (high-voltage switchgear and controlgear)
+    - UL 489 (molded-case circuit breakers)
+    - IEC 61850 (communication networks in substations)
+  sources:
+  - census-naics
+  - nfpa-70e
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:grid-electrical-equipment
+  - CLASSIFIED_AS industry:3353
+  - DEPENDS_ON_CATEGORY material:copper
+  - USED_IN sector:energy
+  - USED_IN sector:information-technology
+  - facility:transformer-and-switchgear-plant
+  - safety:electrical-safety-and-arc-flash
+  - threat:unauthorized-control-changes
+  last_verified: *id001
+- slug: lithium-ion-batteries
+  name: Lithium-ion batteries and energy storage systems
+  category: Electrical Equipment, Appliance and Component
+  naics:
+  - '3359'
+  - '335910'
+  summary: Rechargeable battery cells, modules and packs that power electric vehicles, grid storage, tools and electronics.
+  details:
+    what_it_is: Electrochemical cells in which lithium ions move between a cathode (such as nickel-manganese-cobalt or lithium iron phosphate) and a graphite anode. Cells are assembled into modules and packs with battery management systems.
+    how_it_is_made:
+    - 'Electrode manufacturing: mixing active materials into slurries, coating onto metal foils, drying and calendering'
+    - 'Cell assembly: cutting, stacking or winding electrodes with separators and sealing in cans or pouches'
+    - Electrolyte filling
+    - Formation and ageing (first charging cycles) and grading
+    - Module and pack assembly with battery management system, cooling and enclosure
+    - End-of-line testing
+    key_components:
+    - Cathode active materials
+    - Graphite or silicon-containing anodes
+    - Separator and electrolyte
+    - Copper and aluminum current collector foils
+    - Battery management system electronics
+    - Thermal management and enclosure
+    end_markets:
+    - Electric vehicles
+    - Grid-scale and behind-the-meter energy storage
+    - Consumer electronics
+    - Power tools and industrial equipment
+    - Backup power for telecommunications and data centres
+    critical_inputs:
+    - Lithium
+    - Nickel
+    - Cobalt
+    - Manganese
+    - Graphite
+    - Copper and aluminum foil
+    - Electrolyte salts and solvents
+    supply_chain_considerations: Critical mineral processing for battery materials is geographically concentrated, which creates supply chain risk. Cell plants are capital intensive and require long ramp-up periods. Federal policy and trade measures influence where battery supply chains are built.
+    cybersecurity_considerations: Battery management systems run firmware that affects safety; secure firmware updates and protection against tampering are important. Cell plants rely on highly automated lines and MES, so OT segmentation and protection of process recipes matter. Grid storage systems also require secure remote monitoring.
+    standards:
+    - UL 1642 (lithium batteries)
+    - UL 2580 (batteries for use in electric vehicles)
+    - UL 9540 and UL 9540A (energy storage systems and thermal runaway fire propagation testing)
+    - UN 38.3 (transport testing of lithium batteries)
+    - IEC 62660 series (secondary lithium-ion cells for electric road vehicles)
+  sources:
+  - census-naics
+  - doe-critical-materials
+  - usgs-mcs
+  - nfpa
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:batteries-and-energy-storage
+  - CLASSIFIED_AS industry:3359
+  - DEPENDS_ON_CATEGORY material:lithium
+  - DEPENDS_ON_CATEGORY material:nickel
+  - DEPENDS_ON_CATEGORY material:cobalt
+  - DEPENDS_ON_CATEGORY material:manganese
+  - DEPENDS_ON_CATEGORY material:graphite
+  - DEPENDS_ON_CATEGORY material:copper
+  - USED_IN sector:energy
+  - USED_IN sector:transportation-systems
+  - facility:battery-cell-plant
+  - technology:mes
+  - guidance:critical-minerals-resilience
+  last_verified: *id001
+- slug: electric-lighting
+  name: Electric lighting equipment
+  category: Electrical Equipment, Appliance and Component
+  naics:
+  - '3351'
+  - '335131'
+  - '335132'
+  - '335139'
+  summary: Luminaires, lamps and lighting controls for homes, workplaces, streets and vehicles, now dominated by LED technology.
+  details:
+    what_it_is: Lighting fixtures and light sources, including LED luminaires, lamps, drivers and connected lighting controls. LEDs have largely replaced older technologies because of efficiency and longevity.
+    how_it_is_made:
+    - Producing or sourcing LED packages
+    - Assembling LEDs onto circuit boards
+    - Manufacturing drivers (power supplies)
+    - Forming or casting housings and optics
+    - Final assembly with controls and sensors
+    - Photometric and safety testing
+    key_components:
+    - LED packages and circuit boards
+    - Drivers and power electronics
+    - Optics and housings
+    - Lighting controls and sensors
+    - Connected lighting network modules
+    end_markets:
+    - Commercial and industrial buildings
+    - Residential lighting
+    - Street and roadway lighting
+    - Healthcare and emergency lighting
+    - Horticultural lighting
+    critical_inputs:
+    - LED chips (semiconductors)
+    - Electronic components
+    - Aluminum and steel housings
+    - Optical polymers and glass
+    supply_chain_considerations: LED chips and driver electronics are largely sourced globally, so semiconductor supply matters. Efficiency standards and incentive programmes shape product design.
+    cybersecurity_considerations: Networked lighting controls and smart streetlights connect to building and city networks; changing default credentials, segmenting lighting networks and securing firmware updates are key defensive practices.
+    standards:
+    - UL 1598 (luminaires)
+    - IES LM-79 and LM-80 (photometric and LED lumen maintenance measurement)
+    - ENERGY STAR lighting specifications
+    - DOE lighting energy conservation standards
+  sources:
+  - census-naics
+  - epa-energy-star-industry
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:electrical-equipment
+  - CLASSIFIED_AS industry:3351
+  - USED_IN sector:commercial-facilities
+  - product:semiconductors-in-manufacturing
+  - technology:building-and-energy-management
+  last_verified: *id001
+- slug: household-appliances
+  name: Household appliances
+  category: Electrical Equipment, Appliance and Component
+  naics:
+  - '3352'
+  - '335210'
+  - '335220'
+  summary: Refrigerators, washers, dryers, ranges, dishwashers and small appliances that households rely on every day.
+  details:
+    what_it_is: Major and small electrical appliances. Major appliances combine sheet steel cabinets, compressors, motors, heating elements and electronic controls; many are now connected to home networks.
+    how_it_is_made:
+    - Stamping and painting cabinets
+    - Moulding plastic liners and components
+    - Foaming insulation for refrigerators
+    - Assembling compressors, motors, pumps and heating elements
+    - Installing electronic controls and connectivity modules
+    - Functional and safety testing
+    key_components:
+    - Cabinets and liners
+    - Compressors, motors and pumps
+    - Heating elements
+    - Electronic control boards and displays
+    - Wi-Fi or other connectivity modules
+    end_markets:
+    - Households
+    - Multi-family housing
+    - Small commercial users
+    critical_inputs:
+    - Flat-rolled steel
+    - Plastics
+    - Compressors and motors
+    - Semiconductors and electronic components
+    - Refrigerants and insulation chemicals
+    supply_chain_considerations: Appliance plants depend on steady supply of steel, compressors and electronic controls. Semiconductor shortages and logistics disruptions have affected appliance output in the past. Efficiency standards influence design cycles.
+    cybersecurity_considerations: Connected appliances are consumer IoT devices. Secure-by-design practices such as unique credentials, signed firmware updates, vulnerability disclosure and minimum support periods help protect users. Appliance plants also face standard OT and ransomware risks.
+    standards:
+    - UL 60335 and IEC 60335 series (household and similar electrical appliances, safety)
+    - ENERGY STAR appliance specifications
+    - DOE appliance energy conservation standards
+  sources:
+  - census-naics
+  - cisa-secure-by-design
+  - epa-energy-star-industry
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:electrical-equipment
+  - CLASSIFIED_AS industry:3352
+  - product:flat-rolled-steel
+  - product:electric-motors
+  - product:semiconductors-in-manufacturing
+  - GUIDED_BY regulation:cisa-secure-by-design
+  last_verified: *id001
+- slug: light-vehicles
+  name: Light vehicles (cars and light trucks)
+  category: Transportation Equipment
+  naics:
+  - '3361'
+  - '336110'
+  summary: 'Passenger cars, SUVs, pickups and vans: complex products assembled from thousands of parts supplied through deep, multi-tier supply chains.'
+  details:
+    what_it_is: Automobiles and light-duty motor vehicles assembled by OEMs. Vehicles may use internal combustion, hybrid, battery-electric or fuel cell powertrains and contain many electronic control units connected by in-vehicle networks.
+    how_it_is_made:
+    - Stamping steel and aluminum body panels
+    - Body-in-white assembly by robotic welding and joining
+    - Painting in multi-stage paint shops
+    - Powertrain assembly (engine, transmission or electric drive and battery)
+    - General assembly of interior, chassis, electrical and electronic systems
+    - Software flashing, end-of-line testing and quality audits
+    key_components:
+    - Body structure and closures
+    - Powertrain (engine and transmission, or battery and electric drive)
+    - Chassis, suspension and brakes
+    - Electrical architecture and electronic control units
+    - Infotainment and connectivity
+    - Safety systems such as airbags and driver assistance
+    end_markets:
+    - Personal transportation
+    - Commercial and government fleets
+    - Rental and ride-hailing fleets
+    critical_inputs:
+    - Flat-rolled steel and aluminum
+    - Plastics and glass
+    - Semiconductors
+    - Batteries and critical minerals for electrified vehicles
+    - Tyres
+    - Thousands of supplier-made components
+    supply_chain_considerations: Just-in-time and just-in-sequence production means that a shortage of one part can stop an assembly line, as the 2021 semiconductor shortage illustrated. Supplier tiers are deep and often not fully visible to OEMs.
+    cybersecurity_considerations: 'Vehicles are cyber-physical products: secure software updates, protection of in-vehicle networks and coordinated vulnerability disclosure are product security priorities. Assembly plants and their suppliers are targets for ransomware, and tightly coupled supply chains can spread disruption.'
+    standards:
+    - FMVSS (Federal Motor Vehicle Safety Standards, 49 CFR Part 571)
+    - ISO 26262 (road vehicles, functional safety)
+    - ISO/SAE 21434 (road vehicles, cybersecurity engineering)
+    - SAE J3016 (levels of driving automation)
+    - IATF 16949 (automotive quality management)
+  sources:
+  - census-naics
+  - nhtsa
+  - sae
+  - iatf-16949
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:motor-vehicles-and-parts
+  - BELONGS_TO segment:transportation-equipment
+  - CLASSIFIED_AS industry:3361
+  - DEPENDS_ON_CATEGORY material:iron-ore
+  - DEPENDS_ON_CATEGORY material:bauxite-and-alumina
+  - DEPENDS_ON_CATEGORY material:lithium
+  - product:flat-rolled-steel
+  - product:semiconductors-in-manufacturing
+  - product:automotive-electronics-and-sensors
+  - USED_IN sector:transportation-systems
+  - facility:vehicle-assembly-plant
+  - REGULATED_BY regulation:fmvss-nhtsa
+  - incident:automotive-chip-shortage-2021
+  last_verified: *id001
+- slug: heavy-trucks
+  name: Heavy-duty trucks and trailers
+  category: Transportation Equipment
+  naics:
+  - '3361'
+  - '336120'
+  - '3362'
+  - '336212'
+  summary: Class 8 tractors, vocational trucks and trailers that move most of the nation's freight and support construction, waste collection and emergency services.
+  details:
+    what_it_is: Heavy-duty trucks, built largely to customer specification, and the truck trailers they pull. They use diesel engines, natural gas, battery-electric or fuel cell powertrains with heavy-duty transmissions, axles and air brake systems.
+    how_it_is_made:
+    - Fabricating frame rails and cabs
+    - Building or sourcing engines, transmissions and axles
+    - Painting
+    - Chassis assembly to customer specification
+    - Installing electrical systems, telematics and driver assistance
+    - Testing and pre-delivery inspection
+    key_components:
+    - Frame and cab
+    - Engine or electric powertrain
+    - Transmission and axles
+    - Air brake system
+    - Electronic control units on the J1939 network
+    - Telematics and fleet management devices
+    end_markets:
+    - Long-haul and regional freight
+    - Construction and vocational applications
+    - Waste and refuse collection
+    - Fire apparatus and emergency vehicles
+    - Military and government fleets
+    critical_inputs:
+    - Steel and aluminum
+    - Engines and powertrain components
+    - Tyres
+    - Semiconductors and electronics
+    supply_chain_considerations: Build-to-order production depends on timely delivery of engines, transmissions, axles and electronics from relatively few suppliers. Emission and fuel efficiency regulations drive technology changes.
+    cybersecurity_considerations: Trucks rely on telematics and electronic logging devices that connect to fleet systems; securing these connections and the J1939 vehicle network, and protecting dealer service tools, are defensive priorities for manufacturers and fleets.
+    standards:
+    - FMVSS (Federal Motor Vehicle Safety Standards)
+    - SAE J1939 (serial control and communications heavy-duty vehicle network)
+    - EPA and NHTSA heavy-duty vehicle greenhouse gas and fuel efficiency standards
+    - ISO 26262 (road vehicles, functional safety)
+  sources:
+  - census-naics
+  - nhtsa
+  - sae
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:motor-vehicles-and-parts
+  - CLASSIFIED_AS industry:3361
+  - CLASSIFIED_AS industry:3362
+  - product:reciprocating-engines
+  - product:gears-and-power-transmission
+  - USED_IN sector:transportation-systems
+  - USED_IN sector:emergency-services
+  - facility:vehicle-assembly-plant
+  - REGULATED_BY regulation:fmvss-nhtsa
+  last_verified: *id001
+- slug: ev-traction-systems
+  name: Electric vehicle traction systems
+  category: Transportation Equipment
+  naics:
+  - '3363'
+  - '336320'
+  - '336350'
+  summary: Electric drive units, inverters, on-board chargers and battery packs that propel electric vehicles.
+  details:
+    what_it_is: 'The electric powertrain of battery-electric and hybrid vehicles: traction motors, power electronics (inverters and DC-DC converters), reduction gearing, battery pack and thermal management, often integrated into compact drive units.'
+    how_it_is_made:
+    - Manufacturing traction motor stators and rotors, including magnet insertion or copper rotor casting
+    - Assembling power modules and inverters from silicon or silicon carbide semiconductors
+    - Machining and assembling reduction gears and housings
+    - Integrating motor, inverter and gearbox into an electric drive unit
+    - Assembling battery packs from modules with battery management systems
+    - End-of-line electrical and functional testing
+    key_components:
+    - Traction motor
+    - Inverter and power semiconductors
+    - Reduction gearbox
+    - Battery pack and battery management system
+    - On-board charger and DC-DC converter
+    - Thermal management system
+    end_markets:
+    - Battery-electric and hybrid passenger vehicles
+    - Electric buses and trucks
+    - Off-road and industrial electric equipment
+    critical_inputs:
+    - Rare earth permanent magnets
+    - Electrical steel and copper
+    - Silicon carbide and silicon power semiconductors
+    - Lithium-ion cells
+    - Aluminum housings
+    supply_chain_considerations: 'Traction systems depend on several concentrated supply chains at once: rare earth magnets, power semiconductors and battery materials. Automakers are pursuing magnet-reduced designs, localisation and multi-sourcing to manage that risk.'
+    cybersecurity_considerations: Inverters, battery management systems and chargers run safety-relevant software; secure update processes, signed firmware, and secure charging communication are product security priorities. Charging interactions connect vehicles to grid and payment systems.
+    standards:
+    - ISO 6469 series (electrically propelled road vehicles, safety)
+    - SAE J1772 (EV conductive charge coupler)
+    - ISO 15118 (vehicle-to-grid communication interface)
+    - UL 2580 (batteries for electric vehicles)
+    - ISO 26262 (road vehicles, functional safety)
+  sources:
+  - census-naics
+  - doe-critical-materials
+  - sae
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:motor-vehicles-and-parts
+  - CLASSIFIED_AS industry:3363
+  - DEPENDS_ON_CATEGORY material:rare-earth-elements
+  - DEPENDS_ON_CATEGORY material:electrical-steel
+  - DEPENDS_ON_CATEGORY material:lithium
+  - product:lithium-ion-batteries
+  - product:electric-motors
+  - product:semiconductors-in-manufacturing
+  - USED_IN sector:energy
+  - facility:automotive-parts-plant
+  - facility:battery-cell-plant
+  last_verified: *id001
+- slug: automotive-electronics-and-sensors
+  name: Automotive electronics and sensors
+  category: Transportation Equipment
+  naics:
+  - '3363'
+  - '336320'
+  summary: Electronic control units, sensors, cameras, radar, wiring and software that run modern vehicles, from engine management to driver assistance.
+  details:
+    what_it_is: 'The electrical and electronic architecture of vehicles: dozens of electronic control units or centralised compute platforms, sensors, actuators, wiring harnesses and the software that ties them together.'
+    how_it_is_made:
+    - Designing hardware and software against functional safety and cybersecurity processes
+    - Surface-mount assembly of circuit boards
+    - Conformal coating and housing
+    - Flashing software and calibrations
+    - Environmental and electrical validation testing
+    - Wiring harness assembly, often highly manual
+    key_components:
+    - Electronic control units and domain or zonal controllers
+    - Microcontrollers and system-on-chip devices
+    - Radar, camera, lidar and ultrasonic sensors
+    - Wiring harnesses and connectors
+    - Telematics and gateway modules
+    end_markets:
+    - Light vehicles
+    - Heavy trucks and buses
+    - Off-road and agricultural vehicles
+    - Motorcycles and specialty vehicles
+    critical_inputs:
+    - Automotive-qualified semiconductors
+    - Printed circuit boards
+    - Copper wire and connectors
+    - Software from many suppliers
+    supply_chain_considerations: Automotive electronics use semiconductors qualified for harsh environments, often made on mature process technologies with limited capacity, and qualification makes substitution slow. The 2021 chip shortage showed how a single component type can halt vehicle production.
+    cybersecurity_considerations: 'This is the core of vehicle product security: secure boot, secure update, network gateways, intrusion detection, software bills of materials and coordinated vulnerability disclosure are recognised practices. Supplier software must be managed as part of the software supply chain.'
+    standards:
+    - ISO 26262 (road vehicles, functional safety)
+    - ISO/SAE 21434 (road vehicles, cybersecurity engineering)
+    - AEC-Q100 (stress test qualification for automotive integrated circuits)
+    - ISO 11898 (Controller Area Network)
+    - AUTOSAR (automotive software architecture)
+  sources:
+  - census-naics
+  - nhtsa
+  - sae
+  - cisa-sbom
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:motor-vehicles-and-parts
+  - CLASSIFIED_AS industry:3363
+  - product:semiconductors-in-manufacturing
+  - product:copper-wire-and-cable
+  - facility:automotive-parts-plant
+  - threat:software-supply-chain-compromise
+  - incident:automotive-chip-shortage-2021
+  last_verified: *id001
+- slug: aircraft-engines
+  name: Aircraft engines
+  category: Transportation Equipment
+  naics:
+  - '3364'
+  - '336412'
+  summary: Turbofan, turboprop, turboshaft and piston engines that power commercial, business, military and general aviation aircraft.
+  details:
+    what_it_is: Highly engineered propulsion systems whose hot sections operate at extreme temperatures and stresses. Engines are certificated by aviation authorities and supported by long-term maintenance programmes.
+    how_it_is_made:
+    - Forging and machining fan, compressor and turbine discs
+    - Investment casting single-crystal or directionally solidified turbine blades in superalloys
+    - Applying thermal barrier and environmental coatings
+    - Manufacturing composite fan blades and casings
+    - Precision assembly with full traceability
+    - Engine testing in test cells
+    key_components:
+    - Fan and compressor
+    - Combustor
+    - High- and low-pressure turbines
+    - Full authority digital engine control (FADEC)
+    - Accessory gearbox and fuel system
+    - Nacelle and thrust reverser (often supplied separately)
+    end_markets:
+    - Commercial airliners and regional aircraft
+    - Business jets
+    - Military aircraft
+    - Helicopters
+    - General aviation
+    critical_inputs:
+    - Nickel and cobalt superalloys
+    - Titanium alloys
+    - Ceramic matrix and polymer composites
+    - Rhenium and other specialty elements
+    - Precision forgings and castings
+    supply_chain_considerations: Castings and forgings for engine parts come from a small number of qualified suppliers, and qualification takes years. Raw material and part shortages have constrained aerospace production. Counterfeit and nonconforming parts are a known risk controlled through traceability and authorised sourcing.
+    cybersecurity_considerations: FADEC software is developed to aviation assurance processes. Factory systems hold export-controlled technical data, so protection of intellectual property, controlled unclassified information and supplier access is essential.
+    standards:
+    - 14 CFR Part 33 (airworthiness standards, aircraft engines)
+    - 14 CFR Part 21 (certification procedures for products and articles)
+    - AS9100 (aerospace quality management)
+    - SAE AMS aerospace material specifications
+  sources:
+  - census-naics
+  - faa-aircraft-cert
+  - as9100
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:aerospace
+  - CLASSIFIED_AS industry:3364
+  - DEPENDS_ON_CATEGORY material:nickel
+  - DEPENDS_ON_CATEGORY material:cobalt
+  - DEPENDS_ON_CATEGORY material:titanium
+  - product:forgings
+  - product:metal-castings
+  - USED_IN sector:transportation-systems
+  - USED_IN sector:defense-industrial-base
+  - facility:aerospace-components-plant
+  - REGULATED_BY regulation:faa-14-cfr-part-21
+  - REGULATED_BY regulation:itar
+  - threat:intellectual-property-theft
+  last_verified: *id001
+- slug: aircraft-structures-and-airframes
+  name: Aircraft structures and airframes
+  category: Transportation Equipment
+  naics:
+  - '3364'
+  - '336411'
+  - '336413'
+  summary: Fuselages, wings, empennage and other structural assemblies that form the body of an aircraft.
+  details:
+    what_it_is: Primary and secondary aircraft structures made from aluminum alloys, titanium and carbon fiber composites, assembled with precision fastening and bonding under strict quality control and certification.
+    how_it_is_made:
+    - Machining large aluminum and titanium parts from plate and forgings
+    - Forming sheet metal skins
+    - Laying up and curing carbon fiber composite parts in autoclaves or out-of-autoclave processes
+    - Drilling and fastening assemblies with automated systems
+    - Sealing, painting and installing systems
+    - Inspection, including non-destructive testing and first article inspection
+    key_components:
+    - Fuselage sections and skins
+    - Wings, spars and ribs
+    - Empennage
+    - Landing gear
+    - Fasteners and sealants
+    - Wiring and systems installed during assembly
+    end_markets:
+    - Commercial aircraft
+    - Business and general aviation
+    - Military aircraft
+    - Rotorcraft
+    - Spacecraft and launch vehicle structures
+    critical_inputs:
+    - Aerospace aluminum plate and sheet
+    - Titanium
+    - Carbon fiber and resin systems
+    - Specialty fasteners
+    - Forgings
+    supply_chain_considerations: Airframe programs depend on deep tiers of suppliers for machined parts, fasteners and composites, and a single late part can delay aircraft delivery. Long qualification and certification processes make rapid supplier switching difficult.
+    cybersecurity_considerations: Airframe manufacturing relies on PLM systems, digital models and supplier portals; protecting design data, managing supplier access and meeting requirements for controlled unclassified information on defense programs are central.
+    standards:
+    - 14 CFR Part 25 (airworthiness standards, transport category airplanes)
+    - 14 CFR Part 21 (certification procedures)
+    - AS9100 (aerospace quality management)
+    - AS9102 (aerospace first article inspection)
+  sources:
+  - census-naics
+  - faa-aircraft-cert
+  - as9100
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:aerospace
+  - CLASSIFIED_AS industry:3364
+  - DEPENDS_ON_CATEGORY material:carbon-fiber-composites
+  - DEPENDS_ON_CATEGORY material:titanium
+  - product:aluminum-sheet-and-extrusions
+  - USED_IN sector:transportation-systems
+  - facility:aerospace-assembly-plant
+  - facility:aerospace-components-plant
+  - technology:plm
+  - REGULATED_BY regulation:faa-14-cfr-part-21
+  - REGULATED_BY regulation:as9100
+  last_verified: *id001
+- slug: avionics-and-flight-controls
+  name: Avionics and flight control systems
+  category: Transportation Equipment
+  naics:
+  - '3364'
+  - '336413'
+  - '334511'
+  summary: Flight computers, displays, navigation, communication and fly-by-wire control systems that let pilots and aircraft fly safely.
+  details:
+    what_it_is: Electronic systems onboard aircraft, developed under rigorous design assurance processes. Flight control systems translate pilot or autopilot commands into movement of control surfaces through actuators. Some avionics are classified in NAICS 334 (computer and electronic products).
+    how_it_is_made:
+    - Developing software and hardware under aviation design assurance processes
+    - Manufacturing circuit boards and line-replaceable units
+    - Environmental qualification testing
+    - Integration and system testing in laboratories
+    - Aircraft installation and flight testing
+    key_components:
+    - Flight management and flight control computers
+    - Cockpit displays
+    - Navigation and communication radios
+    - Air data and inertial sensors
+    - Actuators and control surface servos
+    - Data buses
+    end_markets:
+    - Commercial and business aircraft
+    - Military aircraft
+    - Rotorcraft
+    - Unmanned aircraft systems
+    critical_inputs:
+    - Semiconductors, some with long lifecycle requirements
+    - Printed circuit boards
+    - Certified software and tools
+    - Precision sensors and actuators
+    supply_chain_considerations: Avionics use components that must be available for long product lives, so obsolescence management and protection against counterfeit electronic parts are major concerns.
+    cybersecurity_considerations: Aircraft systems security is addressed through airworthiness security processes; in manufacturing, protecting source code, design data and test environments, and securing the software supply chain, are key.
+    standards:
+    - RTCA DO-178C (software considerations in airborne systems)
+    - RTCA DO-254 (design assurance for airborne electronic hardware)
+    - RTCA DO-160 (environmental conditions and test procedures for airborne equipment)
+    - RTCA DO-326A (airworthiness security process specification)
+    - SAE AS5553 (counterfeit electronic parts avoidance)
+  sources:
+  - census-naics
+  - faa-aircraft-cert
+  - sae
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:aerospace
+  - CLASSIFIED_AS industry:3364
+  - product:semiconductors-in-manufacturing
+  - USED_IN sector:transportation-systems
+  - USED_IN sector:defense-industrial-base
+  - facility:aerospace-components-plant
+  - threat:counterfeit-and-nonconforming-parts
+  - threat:software-supply-chain-compromise
+  - REGULATED_BY regulation:faa-14-cfr-part-21
+  last_verified: *id001
+- slug: locomotives-and-railcars
+  name: Locomotives and railcars
+  category: Transportation Equipment
+  naics:
+  - '3365'
+  - '336510'
+  summary: Locomotives, freight cars and passenger rail vehicles that carry bulk commodities, containers and passengers across the rail network.
+  details:
+    what_it_is: 'Railroad rolling stock: diesel-electric, battery or electric locomotives; freight cars such as hoppers, tank cars, boxcars and flatcars; and passenger cars and transit vehicles.'
+    how_it_is_made:
+    - Fabricating car bodies and underframes from steel or aluminum
+    - Casting or sourcing trucks (bogies), couplers and wheels
+    - Assembling locomotive engines, traction alternators, motors and controls
+    - Painting and lining (for example tank car linings)
+    - Installing brakes and safety appliances
+    - Inspection and testing
+    key_components:
+    - Car body and underframe
+    - Trucks, wheels and axles
+    - Couplers and draft gear
+    - Air brake system
+    - 'For locomotives: engine or power source, traction motors, power electronics and control systems'
+    - Train control equipment
+    end_markets:
+    - Freight railroads
+    - Shippers and railcar lessors
+    - Passenger and commuter rail
+    - Urban transit agencies
+    critical_inputs:
+    - Steel plate and castings
+    - Forged wheels and axles
+    - Engines and traction equipment
+    - Electronics
+    supply_chain_considerations: Castings such as couplers and side frames, and forged wheels and axles, have relatively few suppliers. Demand is cyclical and linked to commodity shipping.
+    cybersecurity_considerations: Locomotives carry onboard computers and train control systems that interact with wayside and back-office systems; protecting these systems and their update processes is important, consistent with rail and transportation security guidance.
+    standards:
+    - AAR Manual of Standards and Recommended Practices (Association of American Railroads)
+    - 49 CFR Part 229 (railroad locomotive safety standards)
+    - 49 CFR Part 238 (passenger equipment safety standards)
+    - EPA locomotive emission standards
+  sources:
+  - census-naics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:rail-and-shipbuilding
+  - CLASSIFIED_AS industry:3365
+  - product:metal-castings
+  - product:forgings
+  - product:reciprocating-engines
+  - USED_IN sector:transportation-systems
+  - facility:railcar-plant
+  last_verified: *id001
+- slug: ships-and-naval-vessels
+  name: Ships and naval vessels
+  category: Transportation Equipment
+  naics:
+  - '3366'
+  - '336611'
+  summary: Commercial ships, barges, ferries, offshore vessels and naval ships built and repaired in shipyards.
+  details:
+    what_it_is: Large welded steel or aluminum vessels with propulsion, power, navigation and mission systems. Shipbuilding is a project-based, labour-intensive industry, and naval shipbuilding is closely tied to national defense.
+    how_it_is_made:
+    - Cutting and forming steel plate and shapes
+    - Welding panels and blocks (modules)
+    - Outfitting blocks with piping, electrical and machinery
+    - Erecting blocks on the building way or dry dock
+    - Launching
+    - Installing propulsion, power and combat or mission systems
+    - Sea trials and delivery
+    key_components:
+    - Hull structure
+    - Propulsion engines, turbines or electric drives
+    - Shafting and propellers
+    - Power generation and distribution
+    - Navigation and communication systems
+    - Integrated platform management and automation
+    end_markets:
+    - Inland and coastal shipping
+    - Ferries and passenger vessels
+    - Offshore energy
+    - Naval and coast guard fleets
+    - Fishing and workboats
+    critical_inputs:
+    - Steel plate and shapes
+    - Engines, gears and propulsion systems
+    - Copper cable
+    - Electronics and automation systems
+    - Skilled trades
+    supply_chain_considerations: Shipyard capacity, skilled trades and specialised suppliers such as large castings and propulsion components are recognised constraints, particularly for naval programs.
+    cybersecurity_considerations: Ships increasingly use integrated automation and connectivity. Classification societies have introduced cyber resilience requirements for ships, and yards handling defense work must protect controlled information and meet DoD cybersecurity requirements.
+    standards:
+    - IACS Unified Requirements E26 and E27 (cyber resilience of ships and of onboard systems and equipment)
+    - Classification society rules
+    - IMO SOLAS (Safety of Life at Sea) convention
+    - IMO MARPOL convention
+  sources:
+  - census-naics
+  - dod-cmmc
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:rail-and-shipbuilding
+  - CLASSIFIED_AS industry:3366
+  - product:structural-steel-and-plate
+  - product:steam-turbines
+  - product:reciprocating-engines
+  - USED_IN sector:transportation-systems
+  - USED_IN sector:defense-industrial-base
+  - facility:shipyard
+  - REGULATED_BY regulation:cmmc
+  - safety:hot-work-and-welding
+  last_verified: *id001
+- slug: semiconductors-in-manufacturing
+  name: Semiconductors used in manufactured products
+  category: Cross-cutting inputs
+  naics:
+  - '3344'
+  summary: Microcontrollers, power semiconductors, sensors and memory chips that are embedded in vehicles, machinery, electrical equipment and appliances. They are made in NAICS 334 but are an essential input to Critical Manufacturing.
+  details:
+    what_it_is: Integrated circuits and discrete semiconductors used as components in manufactured goods. Many industrial and automotive applications use chips made on mature process technologies, plus power devices in silicon or silicon carbide.
+    how_it_is_made:
+    - Wafer fabrication in clean rooms through repeated deposition, lithography, etching and doping steps
+    - Wafer testing
+    - Back-end assembly, packaging and final test, often in a different country
+    - Qualification for automotive or industrial use
+    - Distribution through authorised channels to manufacturers
+    key_components:
+    - Microcontrollers
+    - Power semiconductors such as MOSFETs, IGBTs and silicon carbide devices
+    - Analog and mixed-signal chips
+    - Sensors
+    - Memory
+    end_markets:
+    - Vehicles and EV traction systems
+    - Industrial controls, PLCs and robots
+    - Electrical equipment such as relays, inverters and chargers
+    - Appliances and lighting
+    - Aerospace and defense systems
+    critical_inputs:
+    - Silicon wafers and silicon carbide substrates
+    - Specialty gases and chemicals
+    - Semiconductor manufacturing equipment
+    - Packaging materials
+    supply_chain_considerations: Chips are a small share of product cost but a single missing chip can stop production of an entire vehicle or machine, as the 2021 automotive chip shortage showed. Long qualification times, concentration of fabrication and packaging, and long product life requirements make substitution slow.
+    cybersecurity_considerations: Counterfeit or nonconforming chips are a security and safety risk addressed through authorised sourcing and inspection. Firmware on embedded chips needs secure update and integrity protection, and software bills of materials help manufacturers track embedded components.
+    standards:
+    - AEC-Q100 (stress test qualification for automotive integrated circuits)
+    - JEDEC standards
+    - SAE AS5553 and AS6081 (counterfeit electronic parts avoidance and detection)
+    - IPC standards (electronics assembly)
+  sources:
+  - census-naics
+  - cisa-sbom
+  - sae
+  - applied-insight-editorial
+  related:
+  - USED_IN sector:critical-manufacturing
+  - sector:information-technology
+  - product:automotive-electronics-and-sensors
+  - product:avionics-and-flight-controls
+  - product:light-vehicles
+  - threat:counterfeit-and-nonconforming-parts
+  - incident:automotive-chip-shortage-2021
+  - incident:renesas-naka-fab-fire-2021
+  - guidance:multi-sourcing-and-dual-sourcing
+  last_verified: *id001

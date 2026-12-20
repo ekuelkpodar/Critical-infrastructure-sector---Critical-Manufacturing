@@ -1,0 +1,1475 @@
+# Educational profiles of generic Critical Manufacturing facility TYPES. Nothing here describes a real site.
+# No locations, layouts, inventories, system details or security postures are included by design.
+table: facility_types
+items:
+- slug: integrated-steel-mill
+  name: Integrated steel mills
+  category: Primary metals
+  summary: Large sites that make iron from ore in blast furnaces, convert it to steel in basic oxygen furnaces, and cast and roll it into finished products.
+  details:
+    purpose: Produce primary steel from iron ore, coke and fluxes, typically including coke-making, ironmaking, steelmaking, casting and rolling at a single site or a closely linked group of sites.
+    economic_role: Integrated mills supply high-quality flat-rolled and plate steel for automotive, appliance, energy and construction customers. They are capital intensive, run continuously and anchor regional supply chains of service centres, processors and transport providers.
+    product_categories:
+    - Hot-rolled, cold-rolled and coated sheet
+    - Plate
+    - Slabs and semi-finished steel
+    - By-products such as slag for cement and construction
+    resource_requirements:
+    - Iron ore pellets
+    - Metallurgical coal or purchased coke
+    - Fluxes such as limestone
+    - Large electricity, natural gas and industrial gas supply
+    - Cooling and process water
+    - Rail, vessel and truck logistics
+    workforce_roles:
+    - Furnace and caster operators
+    - Rolling mill operators
+    - Metallurgists and process engineers
+    - Maintenance, electrical and instrument technicians
+    - Crane operators
+    - Environmental, health and safety staff
+    - Control system and IT/OT staff
+    manufacturing_functions:
+    - Coke-making
+    - Ironmaking in blast furnaces
+    - Basic oxygen steelmaking and ladle refining
+    - Continuous casting
+    - Hot rolling
+    - Cold rolling, annealing and coating
+    - Quality testing and shipping
+    environmental_considerations: Integrated mills manage significant air emissions from coke ovens, sinter and furnaces, as well as wastewater, slags and dusts, under federal and state permits and air toxics rules. They report releases to the Toxics Release Inventory and are major focal points for industrial decarbonisation.
+    safety_practices:
+    - Molten metal safety programmes, including moisture control and protective clothing
+    - Lockout/tagout for complex machinery
+    - Confined space entry controls
+    - Gas safety (for example carbon monoxide from furnace gases)
+    - Crane and rigging safety
+    - Heat stress prevention
+    - Emergency response teams
+    cybersecurity_requirements:
+    - Maintain an inventory of furnace, caster and mill control systems
+    - Segment level 1 and level 2 automation from business networks
+    - Control and monitor vendor remote access
+    - Keep offline backups of PLC logic and process models
+    - Monitor for unauthorized control changes
+    - Exercise manual and safe-shutdown procedures for loss of automation
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - epa-neshap-metals
+    - epa-tri-epcra-313
+    - osha-loto-1910-147
+    - osha-general-duty-clause
+    - nfpa-70e
+    - section-232-steel-aluminum
+    sustainability_opportunities:
+    - Waste heat and furnace gas recovery for power
+    - Hydrogen-based direct reduction research
+    - Carbon capture
+    - Increased scrap use
+    - Slag and by-product reuse
+    - Water recycling
+  sources:
+  - census-naics
+  - epa-tri
+  - osha-loto
+  - nist-sp-800-82r3
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:iron-and-steel
+  - BELONGS_TO industry:3311
+  - product:structural-steel-and-plate
+  - product:flat-rolled-steel
+  - safety:molten-metal-safety
+  - safety:confined-spaces
+  - technology:plc
+  - technology:data-historian
+  - REGULATED_BY regulation:epa-neshap-metals
+  - GUIDED_BY regulation:nist-sp-800-82
+  - incident:german-steel-mill-2014
+  last_verified: &id001 2026-12-19
+- slug: electric-arc-furnace-mill
+  name: Electric arc furnace (EAF) steel mills
+  category: Primary metals
+  summary: Mills that melt recycled steel scrap and iron units with electric arcs, then cast and roll the steel into bars, beams, sheet or plate.
+  details:
+    purpose: Produce steel primarily from ferrous scrap, supplemented by pig iron or direct reduced iron, using electric arc furnaces followed by ladle refining, continuous casting and rolling.
+    economic_role: EAF mills are generally smaller and more flexible than integrated mills and can be located near scrap supply and customers. They produce a large share of construction steel and an increasing share of flat-rolled products.
+    product_categories:
+    - Rebar and merchant bar
+    - Structural shapes
+    - Flat-rolled sheet
+    - Plate
+    - Special bar quality steel
+    resource_requirements:
+    - Ferrous scrap and alternative iron units
+    - Very large and reliable electricity supply
+    - Graphite electrodes
+    - Oxygen and natural gas
+    - Alloying elements
+    - Cooling water
+    - Rail and truck logistics
+    workforce_roles:
+    - Melt shop operators
+    - Scrap yard and crane operators
+    - Rolling mill operators
+    - Electrical and maintenance technicians
+    - Metallurgists
+    - Environmental, health and safety staff
+    - OT and IT staff
+    manufacturing_functions:
+    - Scrap receiving, inspection and sorting
+    - Electric arc melting
+    - Ladle metallurgy
+    - Continuous casting
+    - Hot rolling
+    - Finishing, cutting and bundling
+    - Quality testing
+    environmental_considerations: EAF mills manage dust containing metals (handled as a regulated waste or recycled for zinc), air emissions, noise and slag. Their emissions footprint depends heavily on the electricity source.
+    safety_practices:
+    - Molten metal and explosion prevention, including scrap inspection for sealed containers and moisture
+    - Radiation detection for scrap
+    - Electrical safety for high-power systems
+    - Lockout/tagout
+    - Crane safety
+    - Noise and heat stress controls
+    cybersecurity_requirements:
+    - Inventory furnace, transformer and caster controls
+    - Segment melt shop and rolling mill networks
+    - Coordinate cybersecurity with the electric utility for large loads
+    - Secure remote vendor access
+    - Back up drive and PLC configurations offline
+    - Monitor for abnormal control activity
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - epa-neshap-metals
+    - epa-tri-epcra-313
+    - osha-loto-1910-147
+    - nfpa-70e
+    - section-232-steel-aluminum
+    sustainability_opportunities:
+    - Renewable or low-carbon power purchasing
+    - Demand response with the grid
+    - Increasing recycled content
+    - EAF dust recycling
+    - Slag reuse
+    - Waste heat recovery
+  sources:
+  - census-naics
+  - epa-rcra
+  - osha-electrical
+  - nist-sp-800-82r3
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:iron-and-steel
+  - BELONGS_TO industry:3311
+  - product:structural-steel-and-plate
+  - product:flat-rolled-steel
+  - product:steel-pipe-and-tube
+  - safety:molten-metal-safety
+  - safety:electrical-safety-and-arc-flash
+  - DEPENDS_ON_CATEGORY sector:energy
+  - REGULATED_BY regulation:epa-neshap-metals
+  last_verified: *id001
+- slug: aluminum-smelter
+  name: Primary aluminum smelters
+  category: Primary metals
+  summary: Plants that produce aluminum metal from alumina by electrolysis in long lines of reduction cells (pots).
+  details:
+    purpose: Convert alumina into molten aluminum using the electrolytic reduction process, and cast it into ingot, billet, slab or other forms for downstream processing.
+    economic_role: Smelters supply primary metal for aerospace, automotive, packaging and electrical applications. They are among the most electricity-intensive industrial facilities and are typically located where long-term power supply is available.
+    product_categories:
+    - Primary aluminum ingot
+    - Extrusion billet
+    - Rolling slab
+    - Value-added alloy products
+    resource_requirements:
+    - Alumina
+    - Carbon anodes and cathode materials
+    - Very large, continuous electricity supply
+    - Fluoride bath materials
+    - Cooling water
+    - Port, rail or truck logistics
+    workforce_roles:
+    - Potroom operators
+    - Casthouse operators
+    - Carbon plant operators
+    - Electrical and maintenance technicians
+    - Process and electrochemical engineers
+    - Environmental, health and safety staff
+    manufacturing_functions:
+    - Alumina receiving and handling
+    - Carbon anode production
+    - Electrolytic reduction in pots
+    - Metal tapping and transfer
+    - Casting in the casthouse
+    - Testing and shipping
+    environmental_considerations: Smelters manage fluoride and perfluorocarbon emissions, spent pot lining waste and energy-related emissions. Their carbon footprint is heavily influenced by the electricity source.
+    safety_practices:
+    - Strong magnetic field and high-current electrical safety
+    - Molten metal safety in potrooms and casthouses
+    - Heat stress prevention
+    - Respiratory protection
+    - Lockout/tagout
+    - Crane and mobile equipment safety
+    cybersecurity_requirements:
+    - Protect potline control systems whose loss can freeze cells
+    - Segment potline and casthouse networks
+    - Coordinate with the power supplier on secure communications
+    - Manage remote vendor access
+    - Maintain tested manual operating procedures
+    - Back up control configurations offline
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - epa-neshap-metals
+    - epa-tri-epcra-313
+    - osha-loto-1910-147
+    - nfpa-70e
+    - section-232-steel-aluminum
+    sustainability_opportunities:
+    - Low-carbon electricity supply
+    - Inert anode research
+    - Energy efficiency in cell design
+    - Spent pot lining recycling
+    - Integration with recycled metal
+  sources:
+  - census-naics
+  - usgs-mcs
+  - epa-tri
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:aluminum
+  - BELONGS_TO industry:3313
+  - product:aluminum-sheet-and-extrusions
+  - material:bauxite-and-alumina
+  - safety:molten-metal-safety
+  - DEPENDS_ON_CATEGORY sector:energy
+  - incident:norsk-hydro-ransomware-2019
+  - REGULATED_BY regulation:section-232-steel-aluminum
+  last_verified: *id001
+- slug: rolling-and-extrusion-mill
+  name: Rolling, drawing and extrusion mills
+  category: Primary metals
+  summary: Plants that turn semi-finished metal into sheet, plate, foil, wire, tube and extruded profiles by rolling, drawing or extruding.
+  details:
+    purpose: Convert slabs, ingots, billets and rod from steel, aluminum, copper and other metals into finished mill products with specified dimensions, tempers and surfaces.
+    economic_role: These mills supply manufacturers with the semi-finished forms they stamp, machine, weld and assemble. Many serve specific end markets such as automotive, aerospace, packaging or electrical wire.
+    product_categories:
+    - Steel and aluminum sheet and coil
+    - Aluminum extrusions
+    - Copper rod, wire and strip
+    - Pipe and tube
+    - Foil
+    resource_requirements:
+    - Slab, ingot, billet or rod
+    - Electricity and natural gas
+    - Rolling oils, lubricants and coolants
+    - Process water
+    - Tooling such as rolls and dies
+    - Logistics capacity for heavy coils and bundles
+    workforce_roles:
+    - Mill operators
+    - Furnace and heat-treatment operators
+    - Die and roll shop technicians
+    - Quality inspectors
+    - Maintenance and electrical technicians
+    - Process engineers
+    manufacturing_functions:
+    - Reheating
+    - Hot rolling or extrusion
+    - Cold rolling or drawing
+    - Annealing and heat treatment
+    - Coating or surface finishing
+    - Slitting, cutting and packaging
+    - Inspection and testing
+    environmental_considerations: Mills manage air emissions from furnaces and coating lines, oily wastewater, spent pickling acids and noise. Energy efficiency of furnaces is a major focus.
+    safety_practices:
+    - Machine guarding of rolls and nip points
+    - Lockout/tagout
+    - Coil handling and crane safety
+    - Hearing conservation
+    - Fire prevention around rolling oils
+    - Powered industrial truck safety
+    cybersecurity_requirements:
+    - Inventory drives, PLCs and gauges
+    - Segment mill automation from business networks
+    - Protect recipe, schedule and quality data integrity
+    - Secure vendor remote support
+    - Back up configurations offline
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - epa-tri-epcra-313
+    - osha-loto-1910-147
+    - osha-machine-guarding-1910-212
+    - iso-9001
+    - iatf-16949
+    sustainability_opportunities:
+    - Furnace efficiency and heat recovery
+    - Increased recycled content
+    - Lubricant and acid recycling
+    - Electrification of heating
+  sources:
+  - census-naics
+  - osha-machine-guarding
+  - osha-loto
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:primary-metals
+  - BELONGS_TO industry:3313
+  - BELONGS_TO industry:3314
+  - product:flat-rolled-steel
+  - product:aluminum-sheet-and-extrusions
+  - product:copper-wire-and-cable
+  - safety:machine-guarding
+  - safety:lockout-tagout
+  - safety:noise-and-hearing-conservation
+  last_verified: *id001
+- slug: ferrous-foundry
+  name: Iron and steel foundries
+  category: Primary metals
+  summary: Foundries that pour molten iron or steel into sand or other moulds to make castings for vehicles, machinery, pumps, valves and infrastructure.
+  details:
+    purpose: Produce gray, ductile and malleable iron and steel castings to customer designs, often followed by heat treatment and machining.
+    economic_role: Ferrous foundries supply castings that are hard to replace with other processes, and many castings are single-sourced. Foundries are often small and medium-sized businesses that form a critical tier of the supply chain.
+    product_categories:
+    - Engine and transmission castings
+    - Pump, valve and compressor housings
+    - Machinery and equipment castings
+    - Pipe fittings and infrastructure castings
+    - Railcar castings
+    resource_requirements:
+    - Ferrous scrap, pig iron and alloys
+    - Foundry sand and binders
+    - Electricity and natural gas or coke
+    - Refractories
+    - Patterns and tooling
+    - Skilled moulders and metallurgists
+    workforce_roles:
+    - Melt and pour operators
+    - Moulders and core makers
+    - Pattern makers
+    - Metallurgists
+    - Finishing and grinding operators
+    - Quality inspectors
+    - Maintenance technicians
+    manufacturing_functions:
+    - Pattern and core making
+    - Mould making
+    - Melting and metal treatment
+    - Pouring
+    - Shake-out and cleaning
+    - Heat treatment
+    - Grinding, finishing and inspection
+    environmental_considerations: Foundries manage dust, smoke and air emissions, spent foundry sand (much of which can be beneficially reused), and noise. Silica exposure is a key occupational health issue.
+    safety_practices:
+    - Molten metal safety and moisture control
+    - Respirable crystalline silica exposure controls
+    - Combustible dust management where applicable
+    - Noise and heat stress controls
+    - Machine guarding
+    - Crane and ladle handling safety
+    cybersecurity_requirements:
+    - Protect CAD/CAE and casting simulation files as intellectual property
+    - Segment melt and moulding line controls
+    - Secure customer and supplier file exchange
+    - Keep backups of process recipes
+    - Train staff on phishing and social engineering
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-silica-standard
+    - epa-neshap-metals
+    - epa-tri-epcra-313
+    - osha-loto-1910-147
+    - iso-9001
+    - iatf-16949
+    sustainability_opportunities:
+    - Sand reclamation and beneficial reuse
+    - Induction melting efficiency
+    - Scrap-based melting
+    - Casting simulation to reduce scrap
+  sources:
+  - census-naics
+  - osha-silica
+  - epa-tri
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:foundries
+  - BELONGS_TO industry:3315
+  - product:metal-castings
+  - safety:molten-metal-safety
+  - safety:respirable-crystalline-silica
+  - safety:heat-stress
+  - REGULATED_BY regulation:osha-silica-standard
+  last_verified: *id001
+- slug: nonferrous-foundry
+  name: Nonferrous foundries and die casters
+  category: Primary metals
+  summary: Foundries that cast aluminum, magnesium, zinc, copper-base and other nonferrous alloys, including high-pressure die casting and investment casting.
+  details:
+    purpose: Produce lightweight and complex nonferrous castings such as housings, structural parts and precision aerospace components.
+    economic_role: Nonferrous castings are central to vehicle lightweighting, electrical equipment housings and aerospace engines. Large structural die castings are increasingly used in vehicle bodies.
+    product_categories:
+    - Aluminum engine, transmission and EV housings
+    - Structural die castings
+    - Zinc and magnesium die castings
+    - Copper-base castings
+    - Investment castings for aerospace and turbines
+    resource_requirements:
+    - Aluminum, magnesium, zinc and copper alloys and scrap
+    - Die casting machines and dies
+    - Ceramic shell materials for investment casting
+    - Electricity and natural gas
+    - Release agents and coolants
+    workforce_roles:
+    - Die cast machine operators
+    - Melt operators
+    - Die and tool makers
+    - Process engineers
+    - Quality inspectors
+    - Maintenance technicians
+    manufacturing_functions:
+    - Melting and alloying
+    - Die casting, permanent mould or sand casting
+    - Investment casting (wax pattern, shell, pour)
+    - Trimming and finishing
+    - Heat treatment
+    - Inspection, including X-ray
+    environmental_considerations: Air emissions from melting and fluxing, dross and spent shell handling and wastewater from die cooling are typical concerns. Aluminum and magnesium dust from finishing must be managed as a combustible dust hazard.
+    safety_practices:
+    - Combustible metal dust controls for aluminum and magnesium finishing
+    - Molten metal and water explosion prevention
+    - Machine guarding and safeguarding on die casting cells
+    - Lockout/tagout
+    - Heat stress and noise controls
+    cybersecurity_requirements:
+    - Inventory die casting cell controllers and robots
+    - Segment cell networks
+    - Protect process parameters and die designs
+    - Secure vendor remote access to casting machines
+    - Keep offline backups
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - nfpa-660-combustible-dust
+    - osha-general-duty-clause
+    - epa-neshap-metals
+    - osha-loto-1910-147
+    - iatf-16949
+    - as9100
+    sustainability_opportunities:
+    - Increased recycled alloy content
+    - Energy-efficient melting
+    - Dross recovery
+    - Process monitoring to reduce scrap
+  sources:
+  - census-naics
+  - osha-combustible-dust
+  - csb
+  - nfpa
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:foundries
+  - BELONGS_TO industry:3315
+  - product:metal-castings
+  - safety:combustible-metal-dust
+  - safety:molten-metal-safety
+  - REGULATED_BY regulation:nfpa-660-combustible-dust
+  - incident:hayes-lemmerz-aluminum-dust-2003
+  last_verified: *id001
+- slug: forging-plant
+  name: Forging plants
+  category: Primary metals
+  summary: Plants that shape heated metal using hammers, presses and ring rollers to make strong parts such as crankshafts, gears, flanges and turbine discs.
+  details:
+    purpose: Produce open-die, closed-die and rolled-ring forgings from steel, aluminum, titanium and nickel alloys for demanding applications.
+    economic_role: Forgings supply critical load-bearing parts to aerospace, automotive, energy and defense. Large presses and specialised capabilities are limited, making some forging plants strategic suppliers.
+    product_categories:
+    - Automotive powertrain forgings
+    - Aerospace engine and structural forgings
+    - Oil and gas and power generation forgings
+    - Rolled rings
+    - Hand tools and hardware
+    resource_requirements:
+    - Steel, titanium and nickel alloy billet
+    - Natural gas and electricity for heating
+    - Die steels and die shop capacity
+    - Heat treatment capacity
+    - Skilled operators
+    workforce_roles:
+    - Press and hammer operators
+    - Furnace operators
+    - Die makers
+    - Metallurgists
+    - Heat treat technicians
+    - Non-destructive testing inspectors
+    - Maintenance technicians
+    manufacturing_functions:
+    - Billet cutting
+    - Heating
+    - Forging
+    - Trimming and piercing
+    - Heat treatment
+    - Machining
+    - Inspection and testing
+    environmental_considerations: Furnace emissions, scale, noise and vibration are the main environmental considerations, along with energy use for heating.
+    safety_practices:
+    - Noise and vibration controls
+    - Hot surface and heat stress protection
+    - Machine safeguarding of presses and hammers
+    - Lockout/tagout
+    - Material handling and crane safety
+    cybersecurity_requirements:
+    - Protect press and furnace controls from unauthorized change
+    - Maintain traceable heat-treatment records
+    - Segment plant networks
+    - Protect export-controlled technical data
+    - Secure supplier and customer portals
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-loto-1910-147
+    - osha-machine-guarding-1910-212
+    - as9100
+    - iatf-16949
+    - itar
+    - ear-export-administration-regulations
+    sustainability_opportunities:
+    - Induction heating
+    - Near-net-shape forging to reduce material use
+    - Scrap recycling
+    - Furnace efficiency
+  sources:
+  - census-naics
+  - osha-noise
+  - osha-machine-guarding
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:primary-metals
+  - product:forgings
+  - safety:noise-and-hearing-conservation
+  - safety:machine-guarding
+  - safety:heat-stress
+  - REGULATED_BY regulation:as9100
+  last_verified: *id001
+- slug: precision-machine-shop
+  name: Precision machine shops
+  category: Machinery
+  summary: Shops that machine metal and other materials into precision parts on CNC lathes, mills, grinders and related equipment, often as suppliers to larger manufacturers.
+  details:
+    purpose: Produce machined components to customer drawings and models, ranging from prototypes to production runs, often with secondary operations such as heat treatment coordination, finishing and assembly.
+    economic_role: Machine shops form a broad base of small and medium-sized suppliers serving aerospace, defense, medical, automotive, energy and machinery OEMs. Their capacity and skills are important to industrial resilience.
+    product_categories:
+    - Machined components and assemblies
+    - Tooling, jigs and fixtures
+    - Prototypes
+    - Repair and replacement parts
+    resource_requirements:
+    - CNC machine tools and tooling
+    - Bar, plate, forgings and castings
+    - Cutting fluids
+    - CAD/CAM software
+    - Metrology equipment
+    - Skilled machinists and programmers
+    workforce_roles:
+    - CNC machinists and operators
+    - CNC programmers
+    - Quality inspectors and metrologists
+    - Manufacturing engineers
+    - Tool room staff
+    manufacturing_functions:
+    - Programming from customer models
+    - Setup and machining
+    - Deburring and finishing
+    - Inspection with coordinate measuring machines
+    - Packaging and documentation
+    environmental_considerations: Shops manage used cutting fluids, metal chips and swarf (usually recycled) and solvent use.
+    safety_practices:
+    - Machine guarding and interlocks
+    - Lockout/tagout for setup and maintenance
+    - Combustible metal dust and chip fire precautions when machining magnesium, titanium or aluminum
+    - Noise and eye protection
+    - Ergonomics
+    cybersecurity_requirements:
+    - Protect customer drawings and controlled unclassified information
+    - Implement NIST SP 800-171 controls where required by defense contracts
+    - Segment CNC machines from office networks
+    - Control program transfers and removable media
+    - Use multi-factor authentication for email and remote access
+    - Keep offline backups
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-171
+    - cmmc
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-machine-guarding-1910-212
+    - osha-loto-1910-147
+    - iso-9001
+    - as9100
+    - itar
+    - ear-export-administration-regulations
+    sustainability_opportunities:
+    - Coolant recycling
+    - Chip recycling
+    - Energy-efficient machine tools
+    - Lean manufacturing to reduce scrap
+  sources:
+  - census-naics
+  - nist-mep
+  - nist-sp-800-171
+  - dod-cmmc
+  - osha-machine-guarding
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:industrial-and-metalworking-machinery
+  - product:cnc-machine-tools
+  - technology:cnc-controllers
+  - technology:cad-cam-cae
+  - safety:machine-guarding
+  - REGULATED_BY regulation:cmmc
+  - GUIDED_BY regulation:nist-sp-800-171
+  - category:tier-2-3-component-suppliers
+  last_verified: *id001
+- slug: heavy-equipment-assembly-plant
+  name: Heavy equipment assembly plants
+  category: Machinery
+  summary: Plants that fabricate and assemble agricultural, construction and mining machinery such as tractors, combines, excavators and haul trucks.
+  details:
+    purpose: Fabricate large welded structures and assemble engines, drivetrains, hydraulics, cabs and electronics into finished heavy machines.
+    economic_role: Heavy equipment plants anchor regional supplier networks and supply the machines that build infrastructure, grow food and extract minerals.
+    product_categories:
+    - Tractors and combines
+    - Excavators, loaders and dozers
+    - Mining trucks and loaders
+    - Implements and attachments
+    resource_requirements:
+    - Steel plate and structural sections
+    - Castings and forgings
+    - Engines and powertrains
+    - Hydraulic components
+    - Electronics
+    - Paint and coatings
+    workforce_roles:
+    - Welders and fabricators
+    - Assembly technicians
+    - Paint operators
+    - Test technicians
+    - Manufacturing and quality engineers
+    - Maintenance technicians
+    manufacturing_functions:
+    - Cutting and forming steel
+    - Robotic and manual welding
+    - Machining
+    - Painting
+    - Sub-assembly and final assembly
+    - Software installation and functional testing
+    environmental_considerations: Paint shop emissions, welding fumes and waste management are key considerations, along with energy use for paint curing.
+    safety_practices:
+    - Welding and hot work safety
+    - Crane and rigging for heavy components
+    - Robot cell safeguarding
+    - Lockout/tagout
+    - Ergonomics
+    - Powered industrial truck safety
+    cybersecurity_requirements:
+    - Segment robot, welding and paint shop controls
+    - Secure end-of-line software flashing stations
+    - Protect machine software and keys
+    - Manage supplier and dealer system access
+    - Keep backups and tested recovery plans
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-loto-1910-147
+    - osha-machine-guarding-1910-212
+    - ansi-ria-r15-06
+    - iso-9001
+    - cisa-secure-by-design
+    sustainability_opportunities:
+    - Remanufacturing programmes
+    - Paint shop efficiency
+    - Alternative powertrain products
+    - Renewable energy at sites
+  sources:
+  - census-naics
+  - osha-welding
+  - osha-cranes
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:agricultural-construction-mining-machinery
+  - BELONGS_TO industry:3331
+  - product:agricultural-tractors-and-combines
+  - product:construction-equipment
+  - product:mining-equipment
+  - safety:hot-work-and-welding
+  - safety:cranes-and-rigging
+  - safety:industrial-robot-safety
+  last_verified: *id001
+- slug: engine-and-turbine-plant
+  name: Engine and turbine plants
+  category: Machinery
+  summary: Plants that machine and assemble reciprocating engines, gas and steam turbines and wind turbine nacelles.
+  details:
+    purpose: Manufacture and test prime movers that power vehicles, machinery, generators, ships and the electric grid.
+    economic_role: Engines and turbines are high-value, engineered products with long service lives and large service businesses. Their production depends on castings, forgings and precision machining from deep supplier networks.
+    product_categories:
+    - Reciprocating engines
+    - Gas turbines
+    - Steam turbines
+    - Wind turbine nacelles and components
+    - Generator sets
+    resource_requirements:
+    - Castings and forgings
+    - Superalloys and specialty steels
+    - Precision machine tools
+    - Bearings, seals and electronics
+    - Test cells with fuel and power supply
+    workforce_roles:
+    - Machinists
+    - Assembly technicians
+    - Test cell operators
+    - Balancing and alignment specialists
+    - Manufacturing and quality engineers
+    - Field service engineers
+    manufacturing_functions:
+    - Precision machining
+    - Balancing of rotating parts
+    - Sub-assembly and final assembly
+    - Engine or turbine testing
+    - Packaging with generators and controls
+    environmental_considerations: Test cells generate emissions and noise; plants manage machining fluids and coatings. Turbine and engine efficiency improvements contribute to lower emissions in use.
+    safety_practices:
+    - Lockout/tagout
+    - Crane and rigging for heavy assemblies
+    - Noise controls in test cells
+    - Hot work safety
+    - Fire protection for fuel systems
+    cybersecurity_requirements:
+    - Protect design data and control software
+    - Secure test cell control systems
+    - Segment plant networks
+    - Manage OEM remote monitoring infrastructure securely
+    - Protect export-controlled technical data
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-loto-1910-147
+    - iso-9001
+    - as9100
+    - ear-export-administration-regulations
+    sustainability_opportunities:
+    - Efficiency and emissions improvements in products
+    - Hydrogen-capable engines and turbines
+    - Remanufacturing
+    - Test cell energy recovery
+  sources:
+  - census-naics
+  - osha-cranes
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:engines-turbines-power-transmission
+  - BELONGS_TO industry:3336
+  - product:gas-turbines
+  - product:steam-turbines
+  - product:wind-turbines
+  - product:reciprocating-engines
+  - safety:cranes-and-rigging
+  - safety:noise-and-hearing-conservation
+  last_verified: *id001
+- slug: transformer-and-switchgear-plant
+  name: Transformer and switchgear plants
+  category: Electrical equipment
+  summary: Plants that build power and distribution transformers, switchgear, circuit breakers and protective relays for the electric grid and large facilities.
+  details:
+    purpose: Design, manufacture and test grid electrical equipment that transforms voltage and switches and protects circuits.
+    economic_role: These plants supply equipment that utilities, data centres and industry depend on, much of it custom-engineered with long lead times. Their capacity is central to grid reliability and expansion.
+    product_categories:
+    - Large power transformers
+    - Distribution transformers
+    - Medium- and high-voltage switchgear
+    - Circuit breakers
+    - Protective relays and controls
+    resource_requirements:
+    - Electrical steel
+    - Copper and aluminum conductor
+    - Insulating materials and fluids
+    - Steel for tanks and enclosures
+    - Electronic components
+    - Large test facilities and heavy transport access
+    workforce_roles:
+    - Core and coil winders
+    - Assembly technicians
+    - Electrical test engineers
+    - Design engineers
+    - Quality inspectors
+    - Welders
+    manufacturing_functions:
+    - Core cutting and stacking
+    - Coil winding
+    - Drying and assembly
+    - Tank fabrication
+    - Wiring and integration
+    - High-voltage testing
+    - Shipping
+    environmental_considerations: Plants manage insulating fluids, varnishes, solvents and metal waste. Product efficiency standards reduce energy losses in use.
+    safety_practices:
+    - Electrical safety and arc flash protection during high-voltage testing
+    - Crane and rigging for heavy units
+    - Confined space entry into tanks
+    - Lockout/tagout
+    - Fire protection for insulating fluids
+    cybersecurity_requirements:
+    - Protect design and test data
+    - Secure test laboratory control systems
+    - Apply secure-by-design practices to digital relays and monitoring devices
+    - Manage firmware signing keys
+    - Segment plant networks
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - nfpa-70e
+    - osha-loto-1910-147
+    - iso-9001
+    - cisa-secure-by-design
+    sustainability_opportunities:
+    - Higher-efficiency transformer designs
+    - Biodegradable insulating fluids
+    - Alternatives to high global-warming-potential insulating gases
+    - Recycling of copper and steel
+  sources:
+  - census-naics
+  - doe-critical-materials
+  - osha-electrical
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:grid-electrical-equipment
+  - BELONGS_TO industry:3353
+  - product:power-transformers
+  - product:switchgear-and-circuit-breakers
+  - material:electrical-steel
+  - safety:electrical-safety-and-arc-flash
+  - USED_IN sector:energy
+  last_verified: *id001
+- slug: motor-and-generator-plant
+  name: Motor and generator plants
+  category: Electrical equipment
+  summary: Plants that manufacture electric motors and generators, from small fractional-horsepower motors to large industrial machines and EV traction motors.
+  details:
+    purpose: Produce rotating electrical machines by stamping laminations, winding coils and assembling rotors, stators and housings.
+    economic_role: Motors are used throughout industry, buildings and vehicles, and generators supply standby and prime power. Production depends on electrical steel, copper and, for many designs, permanent magnets.
+    product_categories:
+    - Industrial motors
+    - HVAC and appliance motors
+    - EV traction motors
+    - Generators and alternators
+    - Servo motors
+    resource_requirements:
+    - Electrical steel
+    - Copper magnet wire
+    - Permanent magnets
+    - Bearings
+    - Insulation systems
+    - Castings and machined housings
+    workforce_roles:
+    - Winding technicians
+    - Stamping press operators
+    - Assembly technicians
+    - Test engineers
+    - Quality inspectors
+    - Maintenance technicians
+    manufacturing_functions:
+    - Lamination stamping
+    - Core stacking
+    - Coil winding and insertion
+    - Varnish impregnation
+    - Rotor manufacture
+    - Assembly and electrical testing
+    environmental_considerations: Varnish and resin emissions, stamping scrap and energy use are typical considerations. Higher-efficiency motors reduce lifetime energy use.
+    safety_practices:
+    - Press guarding
+    - Lockout/tagout
+    - Electrical testing safety
+    - Ergonomics for winding tasks
+    - Chemical safety for varnishes
+    cybersecurity_requirements:
+    - Segment automated winding and test lines
+    - Protect design data
+    - Secure drive and controller firmware
+    - Manage supplier access
+    - Back up configurations
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-loto-1910-147
+    - osha-machine-guarding-1910-212
+    - nfpa-70e
+    - iso-9001
+    - iatf-16949
+    sustainability_opportunities:
+    - Premium-efficiency designs
+    - Magnet-reduced or magnet-free designs
+    - Copper and steel recycling
+    - Remanufacturing of large motors
+  sources:
+  - census-naics
+  - doe-amo
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:electrical-equipment
+  - BELONGS_TO industry:3353
+  - product:electric-motors
+  - product:generators
+  - material:electrical-steel
+  - material:rare-earth-elements
+  - safety:machine-guarding
+  last_verified: *id001
+- slug: battery-cell-plant
+  name: Battery cell and pack plants
+  category: Electrical equipment
+  summary: Plants that make lithium-ion battery electrodes and cells and assemble them into modules and packs for vehicles and energy storage.
+  details:
+    purpose: Convert battery materials into finished cells through electrode manufacturing, cell assembly and formation, and integrate cells into modules and packs.
+    economic_role: Battery plants are central to vehicle electrification and grid storage. They are large, highly automated and capital intensive, with long ramp-up periods.
+    product_categories:
+    - Lithium-ion cells
+    - Modules and packs
+    - Energy storage system components
+    resource_requirements:
+    - Cathode and anode active materials
+    - Electrolyte and separators
+    - Copper and aluminum foils
+    - Dry room capacity
+    - Large electricity supply
+    - Skilled technicians
+    workforce_roles:
+    - Process technicians
+    - Automation and controls engineers
+    - Quality and chemistry laboratory staff
+    - Maintenance technicians
+    - Environmental, health and safety staff
+    - Data and MES specialists
+    manufacturing_functions:
+    - Slurry mixing and electrode coating
+    - Drying and calendering
+    - Cell assembly in dry rooms
+    - Electrolyte filling
+    - Formation and ageing
+    - Module and pack assembly
+    - End-of-line testing
+    environmental_considerations: Plants manage solvent recovery, electrolyte handling, battery scrap recycling and significant energy use for dry rooms and formation.
+    safety_practices:
+    - Thermal runaway and fire prevention, including detection and suppression
+    - Hazardous materials handling for electrolytes and solvents
+    - Electrical safety for high-voltage packs
+    - Combustible dust controls where applicable
+    - Emergency planning with local fire services
+    cybersecurity_requirements:
+    - Segment highly automated lines and MES
+    - Protect process recipes and formation data as intellectual property
+    - Secure equipment vendor remote access
+    - Monitor for ransomware
+    - Keep tested backups of MES and line configurations
+    - Secure battery management system firmware development
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - nfpa-70e
+    - osha-general-duty-clause
+    - epa-tri-epcra-313
+    - iatf-16949
+    sustainability_opportunities:
+    - Solvent recovery
+    - Scrap recycling and closed-loop material recovery
+    - Renewable electricity
+    - Dry-electrode and water-based processing research
+  sources:
+  - census-naics
+  - doe-critical-materials
+  - nfpa
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:batteries-and-energy-storage
+  - BELONGS_TO industry:3359
+  - product:lithium-ion-batteries
+  - material:lithium
+  - material:graphite
+  - technology:mes
+  - safety:electrical-safety-and-arc-flash
+  - guidance:fire-prevention-and-response
+  last_verified: *id001
+- slug: vehicle-assembly-plant
+  name: Vehicle assembly plants
+  category: Transportation equipment
+  summary: Large plants where cars, trucks and buses are stamped, welded, painted and assembled from thousands of supplied parts.
+  details:
+    purpose: Assemble finished motor vehicles from body panels, powertrains, electronics and components supplied by many tiers of suppliers.
+    economic_role: Assembly plants anchor large regional supplier networks and run tightly synchronised just-in-time production, so they both depend on and influence many other businesses.
+    product_categories:
+    - Passenger cars and light trucks
+    - Heavy trucks
+    - Buses
+    - Electric vehicles
+    resource_requirements:
+    - Steel and aluminum sheet
+    - Parts and modules from suppliers
+    - Paint and sealers
+    - Electricity and natural gas
+    - Large workforce
+    - Rail and truck logistics
+    workforce_roles:
+    - Production associates
+    - Robot technicians
+    - Paint and body technicians
+    - Quality inspectors
+    - Industrial and manufacturing engineers
+    - Logistics coordinators
+    - Maintenance and controls technicians
+    manufacturing_functions:
+    - Stamping
+    - Body-in-white welding
+    - Painting
+    - Powertrain and battery installation
+    - General assembly
+    - Software flashing
+    - End-of-line testing and audit
+    environmental_considerations: Paint shop emissions and energy use are major considerations, along with water use and waste management.
+    safety_practices:
+    - Robot cell safeguarding
+    - Lockout/tagout
+    - Ergonomics
+    - Powered industrial truck and pedestrian safety
+    - Hazard communication for paints and fluids
+    cybersecurity_requirements:
+    - Segment robot and conveyor controls
+    - Secure end-of-line flashing and key provisioning systems
+    - Plan for supplier cyber incidents that can halt production
+    - Maintain offline backups and recovery plans
+    - Manage third-party access
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-loto-1910-147
+    - ansi-ria-r15-06
+    - fmvss-nhtsa
+    - iatf-16949
+    - cisa-secure-by-design
+    sustainability_opportunities:
+    - Paint shop efficiency
+    - Renewable electricity
+    - Waste reduction and recycling
+    - Water reuse
+  sources:
+  - census-naics
+  - nhtsa
+  - osha-robotics
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:motor-vehicles-and-parts
+  - BELONGS_TO industry:3361
+  - product:light-vehicles
+  - product:heavy-trucks
+  - technology:industrial-robots-and-cobots
+  - safety:industrial-robot-safety
+  - safety:ergonomics
+  - incident:toyota-supplier-cyberattack-2022
+  - incident:honda-ransomware-2020
+  last_verified: *id001
+- slug: automotive-parts-plant
+  name: Automotive parts plants
+  category: Transportation equipment
+  summary: Supplier plants that make components and systems such as stampings, seats, brakes, electronics, wiring harnesses and drive units.
+  details:
+    purpose: Produce parts and modules for vehicle assembly plants and the aftermarket.
+    economic_role: Parts plants form multiple supplier tiers; disruptions at a single supplier can stop OEM production, and these plants are often small or medium-sized with limited security resources.
+    product_categories:
+    - Metal stampings
+    - Seating and interiors
+    - Brake and steering systems
+    - Electronics and wiring harnesses
+    - Powertrain and EV drive components
+    resource_requirements:
+    - Steel, aluminum, plastics and electronics
+    - Tooling and dies
+    - Skilled workforce
+    - Logistics synchronised with OEM schedules
+    workforce_roles:
+    - Production operators
+    - Tool and die makers
+    - Quality engineers
+    - Controls technicians
+    - Logistics staff
+    manufacturing_functions:
+    - Stamping and forming
+    - Moulding
+    - Machining
+    - Assembly
+    - Testing
+    - Sequenced delivery
+    environmental_considerations: Waste management, coatings emissions and energy use are typical considerations.
+    safety_practices:
+    - Press guarding
+    - Lockout/tagout
+    - Ergonomics
+    - Robot safety
+    - Powered industrial truck safety
+    cybersecurity_requirements:
+    - Adopt baseline cybersecurity practices such as multi-factor authentication and offline backups
+    - Segment production networks
+    - Coordinate incident communication with customers
+    - Protect EDI and supplier portals
+    - Maintain recovery plans that consider just-in-time obligations
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-loto-1910-147
+    - osha-machine-guarding-1910-212
+    - iatf-16949
+    sustainability_opportunities:
+    - Lightweighting
+    - Scrap recycling
+    - Energy efficiency
+    - Recycled content
+  sources:
+  - census-naics
+  - iatf-16949
+  - cisa-stopransomware
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:motor-vehicles-and-parts
+  - BELONGS_TO industry:3363
+  - product:automotive-electronics-and-sensors
+  - product:ev-traction-systems
+  - category:tier-1-system-suppliers
+  - threat:ransomware
+  - incident:toyota-supplier-cyberattack-2022
+  last_verified: *id001
+- slug: aerospace-assembly-plant
+  name: Aerospace final assembly plants
+  category: Transportation equipment
+  summary: Plants where aircraft structures, engines and systems are joined, tested and delivered as finished aircraft.
+  details:
+    purpose: Assemble airframe sections, wings, engines and systems into certificated aircraft and conduct ground and flight testing.
+    economic_role: Aerospace assembly plants sit at the top of deep, global supplier networks and operate under aviation certification and quality systems.
+    product_categories:
+    - Commercial aircraft
+    - Business jets
+    - Military aircraft
+    - Rotorcraft
+    resource_requirements:
+    - Airframe sections and parts
+    - Engines
+    - Avionics and systems
+    - Fasteners and sealants
+    - Highly skilled workforce
+    - Large hangars and flight test infrastructure
+    workforce_roles:
+    - Aircraft mechanics and assemblers
+    - Quality inspectors
+    - Systems test technicians
+    - Manufacturing engineers
+    - Flight test staff
+    manufacturing_functions:
+    - Structural join
+    - Systems installation
+    - Functional testing
+    - Painting
+    - Ground and flight testing
+    - Delivery
+    environmental_considerations: Painting, sealants and solvents, fuel handling and noise from testing are key considerations.
+    safety_practices:
+    - Fall protection
+    - Confined space work in fuel tanks and wings
+    - Hazard communication for sealants and coatings
+    - Ergonomics
+    - Fire protection
+    cybersecurity_requirements:
+    - Protect controlled unclassified and export-controlled data
+    - Meet defense contract cybersecurity requirements
+    - Secure PLM and supplier portals
+    - Segment shop-floor systems
+    - Manage insider risk
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-171
+    - cmmc
+    - nist-sp-800-82
+    - faa-14-cfr-part-21
+    - as9100
+    - itar
+    - ear-export-administration-regulations
+    - osha-loto-1910-147
+    sustainability_opportunities:
+    - Sustainable aviation fuel readiness
+    - Lightweight materials
+    - Paint and solvent reduction
+    - Energy efficiency
+  sources:
+  - census-naics
+  - faa-aircraft-cert
+  - as9100
+  - dod-cmmc
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:aerospace
+  - BELONGS_TO industry:3364
+  - product:aircraft-structures-and-airframes
+  - product:aircraft-engines
+  - product:avionics-and-flight-controls
+  - safety:confined-spaces
+  - REGULATED_BY regulation:faa-14-cfr-part-21
+  - REGULATED_BY regulation:itar
+  last_verified: *id001
+- slug: aerospace-components-plant
+  name: Aerospace components plants
+  category: Transportation equipment
+  summary: Plants that produce aerospace parts and subassemblies such as machined structures, composite parts, engine components and avionics.
+  details:
+    purpose: Manufacture certificated or qualified parts to aerospace specifications for OEMs and higher-tier suppliers.
+    economic_role: Component suppliers make up much of the aerospace supply chain and many are small and medium-sized enterprises subject to the same quality and cybersecurity requirements as larger firms.
+    product_categories:
+    - Machined structural parts
+    - Composite parts
+    - Engine components
+    - Avionics and electronics
+    - Fasteners
+    resource_requirements:
+    - Aerospace alloys and composites
+    - Machine tools and autoclaves
+    - Special process capabilities
+    - Skilled workforce
+    workforce_roles:
+    - Machinists
+    - Composite technicians
+    - Special process operators
+    - Quality inspectors
+    - Manufacturing engineers
+    manufacturing_functions:
+    - Machining
+    - Composite layup and curing
+    - Special processes such as heat treatment and coating
+    - Assembly
+    - Inspection and first article inspection
+    environmental_considerations: Composite resins, solvents, coatings and machining fluids require management.
+    safety_practices:
+    - Combustible metal dust controls when machining titanium, aluminum or magnesium
+    - Chemical safety for resins and coatings
+    - Machine guarding
+    - Lockout/tagout
+    cybersecurity_requirements:
+    - Implement NIST SP 800-171 controls for controlled unclassified information
+    - Prepare for CMMC assessments where required
+    - Segment machine networks
+    - Control removable media
+    - Protect export-controlled data
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-171
+    - cmmc
+    - nist-ir-8183-manufacturing-profile
+    - as9100
+    - faa-14-cfr-part-21
+    - itar
+    - ear-export-administration-regulations
+    - osha-machine-guarding-1910-212
+    sustainability_opportunities:
+    - Material utilisation improvements
+    - Recycling of titanium and composite scrap
+    - Energy efficiency
+  sources:
+  - census-naics
+  - nist-sp-800-171
+  - as9100
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:aerospace
+  - BELONGS_TO industry:3364
+  - product:aircraft-engines
+  - product:avionics-and-flight-controls
+  - material:carbon-fiber-composites
+  - safety:combustible-metal-dust
+  - REGULATED_BY regulation:cmmc
+  last_verified: *id001
+- slug: railcar-plant
+  name: Railcar and locomotive plants
+  category: Transportation equipment
+  summary: Plants that build freight cars, passenger rail vehicles and locomotives.
+  details:
+    purpose: Fabricate and assemble railroad rolling stock and install braking, traction and control systems.
+    economic_role: Railcar plants support freight and passenger rail; production is cyclical and depends on castings, wheels and axles from specialised suppliers.
+    product_categories:
+    - Freight railcars
+    - Tank cars
+    - Passenger and transit vehicles
+    - Locomotives
+    resource_requirements:
+    - Steel plate and shapes
+    - Castings, wheels and axles
+    - Engines and traction equipment
+    - Coatings and linings
+    workforce_roles:
+    - Welders and fabricators
+    - Assemblers
+    - Painters
+    - Electrical technicians
+    - Quality inspectors
+    manufacturing_functions:
+    - Fabrication
+    - Welding
+    - Painting and lining
+    - Truck and wheelset assembly
+    - Systems installation
+    - Testing
+    environmental_considerations: Painting and blasting emissions, welding fumes and waste are typical considerations.
+    safety_practices:
+    - Hot work and welding safety
+    - Crane and rigging
+    - Confined spaces in tank cars
+    - Respiratory protection
+    - Lockout/tagout
+    cybersecurity_requirements:
+    - Segment welding and paint controls
+    - Protect design data
+    - Secure locomotive control software development
+    - Manage supplier access
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-82
+    - isa-iec-62443
+    - nist-ir-8183-manufacturing-profile
+    - cisa-cpgs
+    - osha-loto-1910-147
+    - iso-9001
+    sustainability_opportunities:
+    - Lightweight car designs
+    - Low-emission and battery locomotives
+    - Scrap recycling
+  sources:
+  - census-naics
+  - osha-welding
+  - osha-confined-spaces
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:rail-and-shipbuilding
+  - BELONGS_TO industry:3365
+  - product:locomotives-and-railcars
+  - safety:hot-work-and-welding
+  - safety:confined-spaces
+  - safety:cranes-and-rigging
+  last_verified: *id001
+- slug: shipyard
+  name: Shipyards
+  category: Transportation equipment
+  summary: Yards that build, repair and overhaul commercial and naval vessels.
+  details:
+    purpose: Design, construct, outfit, launch, test and maintain ships and boats.
+    economic_role: Shipyards support maritime commerce and national defense and depend on a skilled trades workforce and specialised suppliers.
+    product_categories:
+    - Commercial vessels
+    - Naval ships
+    - Barges and workboats
+    - Ship repair and overhaul
+    resource_requirements:
+    - Steel plate and shapes
+    - Propulsion and power systems
+    - Piping, cable and outfitting materials
+    - Dry docks and heavy lift cranes
+    - Skilled trades
+    workforce_roles:
+    - Shipfitters and welders
+    - Pipefitters and electricians
+    - Crane operators
+    - Naval architects and engineers
+    - Quality and test staff
+    manufacturing_functions:
+    - Steel fabrication
+    - Block construction
+    - Outfitting
+    - Erection and launch
+    - Systems testing
+    - Sea trials
+    environmental_considerations: Blasting and painting, waterway protection and waste management are key considerations.
+    safety_practices:
+    - Hot work and fire watch
+    - Confined and enclosed space entry
+    - Fall protection
+    - Crane and rigging
+    - Respiratory protection
+    cybersecurity_requirements:
+    - Protect controlled unclassified information on defense programs
+    - Meet CMMC requirements where applicable
+    - Segment yard systems
+    - Secure shipboard automation during construction and testing
+    - Manage supplier access
+    regulations:
+    - nist-csf-2
+    - nist-sp-800-171
+    - cmmc
+    - nist-sp-800-82
+    - isa-iec-62443
+    - itar
+    - iso-9001
+    - osha-loto-1910-147
+    sustainability_opportunities:
+    - Energy-efficient hull and propulsion designs
+    - Shore power
+    - Blast media and paint waste reduction
+  sources:
+  - census-naics
+  - dod-cmmc
+  - osha-confined-spaces
+  - applied-insight-editorial
+  related:
+  - BELONGS_TO segment:rail-and-shipbuilding
+  - BELONGS_TO industry:3366
+  - product:ships-and-naval-vessels
+  - safety:hot-work-and-welding
+  - safety:confined-spaces
+  - USED_IN sector:defense-industrial-base
+  - REGULATED_BY regulation:cmmc
+  last_verified: *id001
